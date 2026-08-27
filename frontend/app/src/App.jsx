@@ -1,23 +1,13 @@
 import React, { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import {
   Send,
-  Plus,
   Paperclip,
-  Mic,
   Sparkles,
-  Calendar,
-  GraduationCap,
-  BookOpen,
-  ClipboardList,
-  LifeBuoy,
   RotateCcw,
   Scale,
-  HelpCircle,
   AlertTriangle,
   ShieldCheck,
-  CheckCircle2,
   XCircle,
-  Info,
   ChevronRight,
   Sliders,
   Building2,
@@ -26,14 +16,9 @@ import {
   ArrowRightLeft,
   FileText,
   Search,
-  UserCheck,
-  PhoneCall,
-  ExternalLink,
-  RefreshCw,
   X,
-  Check,
 } from "lucide-react";
-import { evaluateOrientation, scanReleveNotes } from "./api/client";
+import { evaluateOrientation, scanReleveNotes, sendChatMessage } from "./api/client";
 import logoIspm from "./assets/logo-ispm.png";
 
 const LOGO_SRC = logoIspm;
@@ -683,6 +668,20 @@ function Bubble({ msg, onAction }) {
           <>
             <p className="whitespace-pre-wrap">{msg.text}</p>
             {msg.card && <RichCard card={msg.card} onAction={onAction} />}
+            {msg.tools_used && msg.tools_used.length > 0 && !isUser && (
+              <div className="mt-2 flex flex-wrap gap-1">
+                {msg.tools_used.map((t) => (
+                  <span key={t} className="text-[10px] px-1.5 py-0.5 rounded-full" style={{ background: "rgba(110,231,183,0.15)", color: TOKENS.mint }}>
+                    {t}
+                  </span>
+                ))}
+              </div>
+            )}
+            {msg.sources && msg.sources.length > 0 && !isUser && (
+              <div className="mt-1 text-[10px]" style={{ color: TOKENS.textMuted }}>
+                Sources : {msg.sources.join(", ")}
+              </div>
+            )}
             <span
               className="block mt-1.5 text-[10px] tracking-wide"
               style={{ color: isUser ? "rgba(6,21,15,0.55)" : TOKENS.textMuted }}
@@ -1052,7 +1051,7 @@ export default function App() {
     }
   };
 
-  const processUserQuery = (raw) => {
+  const processUserQuery = async (raw) => {
     const text = raw.trim();
     if (!text) return;
 
@@ -1061,115 +1060,36 @@ export default function App() {
     setInput("");
     setIsTyping(true);
 
-    const queryLower = text.toLowerCase();
+    try {
+      const history = messages.map((m) => ({ role: m.role === "bot" ? "assistant" : m.role, text: m.text }));
+      const result = await sendChatMessage(text, history);
 
-    setTimeout(() => {
-      setIsTyping(false);
-
-      // Refusal test for non-existent courses
-      if (
-        queryLower.includes("medecine") ||
-        queryLower.includes("dentaire") ||
-        queryLower.includes("pilotage") ||
-        queryLower.includes("aviation") ||
-        queryLower.includes("coiffure") ||
-        queryLower.includes("astronomie")
-      ) {
-        setMessages((prev) => [
-          ...prev,
-          {
-            id: crypto.randomUUID(),
-            role: "bot",
-            text: "⛔ **Refus d'Invention Pédagogique**",
-            card: { type: "refusal" },
-            time: new Date(),
-          },
-        ]);
-        return;
-      }
-
-      // Comparison check
-      if (queryLower.includes("comparer") || queryLower.includes("vs") || queryLower.includes("différence")) {
-        let code1 = "IGGLIA";
-        let code2 = "ESIIA";
-        Object.keys(OFFICIAL_FILIERES).forEach((c) => {
-          if (queryLower.includes(c.toLowerCase())) {
-            if (code1 === "IGGLIA") code1 = c;
-            else code2 = c;
-          }
-        });
-        setMessages((prev) => [
-          ...prev,
-          {
-            id: crypto.randomUUID(),
-            role: "bot",
-            text: `⚖️ Voici la comparaison demandée :`,
-            card: { type: "comparison", code1, code2 },
-            time: new Date(),
-          },
-        ]);
-        return;
-      }
-
-      // Presentation check
-      const foundCode = Object.keys(OFFICIAL_FILIERES).find((c) => queryLower.includes(c.toLowerCase()));
-      if (foundCode || queryLower.includes("présenter") || queryLower.includes("parcours")) {
-        const target = foundCode || "IGGLIA";
-        setMessages((prev) => [
-          ...prev,
-          {
-            id: crypto.randomUUID(),
-            role: "bot",
-            text: `📚 Présentation officielle de la formation :`,
-            card: { type: "formation", code: target },
-            time: new Date(),
-          },
-        ]);
-        return;
-      }
-
-      // Sources check
-      if (queryLower.includes("source") || queryLower.includes("pédagogique") || queryLower.includes("mesupres")) {
-        setMessages((prev) => [
-          ...prev,
-          {
-            id: crypto.randomUUID(),
-            role: "bot",
-            text: `📜 Voici les sources pédagogiques et réglementaires sur lesquelles s'appuie l'assistant :`,
-            card: { type: "sources" },
-            time: new Date(),
-          },
-        ]);
-        return;
-      }
-
-      // Admin check
-      if (queryLower.includes("admin") || queryLower.includes("scolarité") || queryLower.includes("officiel")) {
-        setMessages((prev) => [
-          ...prev,
-          {
-            id: crypto.randomUUID(),
-            role: "bot",
-            text: `🏛️ Contact officiel du service de scolarité ISPM :`,
-            card: { type: "admin" },
-            time: new Date(),
-          },
-        ]);
-        return;
-      }
-
-      // Default response
       setMessages((prev) => [
         ...prev,
         {
           id: crypto.randomUUID(),
           role: "bot",
-          text: `Je peux vous aider à recueillir votre profil, comparer des parcours, recommander des filières par Machine Learning ou vous orienter vers la scolarité. Que souhaitez-vous faire ?`,
-          card: { type: "missing_info", message: "Souhaitez-vous lancer le questionnaire de profilage progressif pour obtenir vos recommandations ML ?" },
+          text: result.response,
+          sources: result.sources || [],
+          tools_used: result.tools_used || [],
           time: new Date(),
         },
       ]);
-    }, 600);
+    } catch (error) {
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: crypto.randomUUID(),
+          role: "bot",
+          text: "Désolé, je n'ai pas pu traiter ta demande. Vérifie que le serveur est actif et réessayez.",
+          sources: [],
+          tools_used: [],
+          time: new Date(),
+        },
+      ]);
+    } finally {
+      setIsTyping(false);
+    }
   };
 
   const handleFileUpload = async (e) => {
@@ -1182,38 +1102,88 @@ export default function App() {
 
     try {
       const ocrResult = await scanReleveNotes(file);
-      setIsTyping(false);
 
       if (!ocrResult.est_un_releve_de_notes) {
+        setIsTyping(false);
         setMessages((prev) => [...prev, {
           id: crypto.randomUUID(),
           role: "bot",
-          text: `❌ Document non reconnu comme bulletin scolaire officiel.`,
-          card: { type: "refusal" },
+          text: `❌ ${ocrResult.erreur || "Ce document n'est pas un relevé de notes reconnu."}`,
+          sources: [],
+          tools_used: [],
           time: new Date(),
         }]);
         return;
       }
 
-      const rawSerie = (ocrResult.serie || "C").toUpperCase();
-      const profil = {
-        serie: rawSerie,
-        note_malagasy: 12,
-        note_francais: 13,
-        note_anglais: 14,
-        note_hg: 12,
-        note_philo: 11,
-        note_maths: 15,
-        note_spc: 14,
-        note_svt: 13,
-        note_ses: 12,
-        note_eps: 14,
+      const getNote = (namePattern) => {
+        const found = ocrResult.notes?.find((n) => n.matiere?.toLowerCase().includes(namePattern));
+        if (!found) return 10.0;
+        let val = parseFloat(String(found.note || "10").replace(",", "."));
+        let max = found.note_max ? parseFloat(String(found.note_max).replace(",", ".")) : 20.0;
+        if (isNaN(val)) return 10.0;
+        if (!isNaN(max) && max > 20) val = (val / max) * 20.0;
+        return parseFloat(Math.min(Math.max(val, 0.0), 20.0).toFixed(2));
       };
 
-      evaluateProfile(profil);
+      const rawSerie = (ocrResult.serie || "C").toUpperCase();
+      let cleanSerie = "C";
+      if (rawSerie.includes("A1")) cleanSerie = "A1";
+      else if (rawSerie.includes("A2")) cleanSerie = "A2";
+      else if (rawSerie.includes("D")) cleanSerie = "D";
+      else if (rawSerie.includes("C")) cleanSerie = "C";
+      else if (rawSerie.includes("L")) cleanSerie = "L";
+      else if (rawSerie.includes("OSE")) cleanSerie = "OSE";
+      else if (rawSerie.includes("S")) cleanSerie = "S";
+      else if (rawSerie.includes("TECH")) cleanSerie = "TECHNIQUE";
+
+      const profil = {
+        serie: cleanSerie,
+        note_malagasy: getNote("malagasy"),
+        note_francais: getNote("français") || getNote("francais"),
+        note_anglais: getNote("anglais"),
+        note_hg: getNote("histoire") || getNote("géo"),
+        note_philo: getNote("philo"),
+        note_maths: getNote("math"),
+        note_spc: getNote("physique") || getNote("spc") || getNote("chimie"),
+        note_svt: getNote("svt") || getNote("naturelle"),
+        note_ses: getNote("ses") || getNote("éco"),
+        note_eps: getNote("eps") || getNote("sport") || 12.0,
+      };
+
+      const evalResult = await evaluateOrientation(profil);
+      setIsTyping(false);
+
+      const top3 = evalResult.filieres.slice(0, 3);
+      const summaryText =
+        `Relevé de notes analysé avec succès !\n\n` +
+        `Établissement : ${ocrResult.etablissement || "N/A"}\n` +
+        `Série : ${ocrResult.serie || "N/A"} | Mention : ${ocrResult.mention || "N/A"}\n` +
+        `Moyenne pondérée ISPM : ${evalResult.moyenne_ponderee}/20\n\n` +
+        `Top 3 des filières recommandées :\n` +
+        top3.map((f, i) => `${i + 1}. ${f.code_filiere} (${f.nom_filiere}) - ${f.probabilite}% de pertinence\n   ${f.justification}`).join("\n");
+
+      setMessages((prev) => [...prev, {
+        id: crypto.randomUUID(),
+        role: "bot",
+        text: summaryText,
+        card: { type: "recommendation", data: evalResult, certitude: 90 },
+        sources: ["Grille Coefficients ISPM", "MESUPRES"],
+        tools_used: ["ocr_scan", "evaluate_orientation"],
+        time: new Date(),
+      }]);
     } catch (error) {
       setIsTyping(false);
-      evaluateProfile({ serie: "C", note_maths: 15, note_spc: 14, note_svt: 13, note_francais: 13, note_anglais: 14 });
+      setMessages((prev) => [...prev, {
+        id: crypto.randomUUID(),
+        role: "bot",
+        text: `⚠️ Erreur lors de l'analyse : ${error.message || "Impossible de contacter le serveur. Vérifiez que le backend est actif."}`,
+        sources: [],
+        tools_used: [],
+        time: new Date(),
+      }]);
+    } finally {
+      e.target.value = "";
     }
   };
 
