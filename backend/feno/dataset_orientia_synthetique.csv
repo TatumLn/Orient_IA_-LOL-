@@ -1,0 +1,1001 @@
+id_etudiant,serie,note_malagasy,note_francais,note_anglais,note_hg,note_philo,note_maths,note_spc,note_svt,note_ses,note_eps,note_lv2_option,bonification_lv2,moyenne_generale,matieres_preferees,centre_interet_principal,niveau_interet_technique,projet_realise,metier_cible,metier_coherent_avec_serie
+ETU_0001,D,6.61,11.62,11.48,14.04,8.47,8.66,8.5,7.27,,1.36,14.8,4.8,8.85,"Mathematiques, Francais, Physique",Reseaux Systems,3,Analyse de Donnees Excel/Python,Specialiste Media Numerique & IA,True
+ETU_0002,A1,9.55,14.13,11.2,9.48,11.19,16.98,10.45,6.8,,13.38,6.12,0.0,11.11,"Economie, Physique",Developpement Web/Mobile,2,Analyse de Donnees Excel/Python,Chef de Projet (ONG / Entreprises),True
+ETU_0003,L,9.97,8.25,15.32,8.62,8.96,7.42,6.54,10.97,12.54,13.61,,0.0,10.44,Gestion,Finance & Comptabilite,1,Montage Reseau,Specialiste Contentieux & Contrats,True
+ETU_0004,D,14.74,14.82,4.99,12.73,3.34,14.24,7.23,13.24,,8.35,,0.0,11.23,"Physique, Economie, Algorithmique",Marketing & Strategie,3,Application Web/Mobile,Auditeur Financier,True
+ETU_0005,C,11.67,12.26,14.55,11.4,11.6,17.62,14.03,12.57,,12.86,9.43,0.0,13.75,Economie,IA & Data,3,Application Web/Mobile,Specialiste Contentieux & Contrats,True
+ETU_0006,C,5.38,17.1,11.11,11.4,10.24,7.74,13.42,13.68,,19.12,12.91,2.91,11.3,"Mathematiques, Physique, Anglais",Reseaux Systems,4,Application Web/Mobile,Comptable / Chef Comptable,True
+ETU_0007,OSE,9.59,15.41,5.59,12.55,18.17,7.03,8.52,10.85,8.74,5.07,,0.0,10.41,Francais,Developpement Web/Mobile,2,Application Web/Mobile,Manager d'Hotel / Resort,True
+ETU_0008,TECHNIQUE,10.74,4.51,10.92,,,14.0,11.03,,,8.4,,0.0,10.45,"Algorithmique, Economie, Physique",Finance & Comptabilite,4,Montage Reseau,Architecte / Projeteur,True
+ETU_0009,TECHNIQUE,7.54,7.05,6.67,,,0.42,7.69,,,10.48,9.47,0.0,5.95,"Algorithmique, Economie, Anglais",Reseaux Systems,5,Analyse de Donnees Excel/Python,Administrateur de Base de Donnees,True
+ETU_0010,C,15.28,14.6,9.19,12.26,20.0,13.41,13.47,14.07,,12.62,,0.0,14.08,Francais,IA & Data,4,Application Web/Mobile,Consultant en Developpement,True
+ETU_0011,C,9.28,2.39,9.56,14.34,9.33,15.41,10.26,9.58,,7.87,14.53,4.53,10.84,Mathematiques,Cybersecurite,2,Aucun,Responsable de Maintenance Industrielle,True
+ETU_0012,A1,11.65,9.45,14.48,9.92,10.94,10.74,9.07,17.11,,8.13,11.6,1.6,11.14,Francais,Marketing & Strategie,4,Application Web/Mobile,Chef de Projet (ONG / Entreprises),True
+ETU_0013,S,10.99,9.19,5.98,7.82,11.98,9.58,7.53,10.93,13.44,16.73,8.29,0.0,9.94,"Francais, Physique",IA & Data,5,Gestion d'un Projet/Club,Ingenieur Agronome,True
+ETU_0014,OSE,10.8,8.42,8.12,9.58,9.52,8.39,8.58,14.34,17.9,8.76,11.01,1.01,10.96,Francais,Finance & Comptabilite,2,Montage Reseau,Consultant IA,False
+ETU_0015,D,13.15,11.48,8.32,9.77,8.77,8.44,13.47,11.75,,8.07,,0.0,10.89,Physique,Developpement Web/Mobile,5,Gestion d'un Projet/Club,Organisateur d'Evenements (MICE),True
+ETU_0016,OSE,9.21,8.58,14.15,11.3,5.13,11.77,14.51,13.5,8.31,5.8,,0.0,9.79,Gestion,Finance & Comptabilite,5,Aucun,Chef de projet informatique,False
+ETU_0017,S,9.8,17.59,7.51,10.45,11.21,11.09,9.18,14.31,16.85,11.92,,0.0,11.6,Physique,Reseaux Systems,5,Application Web/Mobile,Ingenieur Minier,True
+ETU_0018,OSE,14.54,8.83,8.18,15.26,3.37,16.0,9.44,10.48,8.11,10.33,12.29,2.29,11.24,Francais,Finance & Comptabilite,1,Application Web/Mobile,Gestionnaire de Reserves / Parcs,True
+ETU_0019,TECHNIQUE,7.6,11.28,10.54,,,10.84,7.79,,,10.59,,0.0,9.64,"Physique, Francais",IA & Data,3,Application Web/Mobile,Developpeur Web/Mobile,True
+ETU_0020,D,12.24,9.42,7.92,12.12,6.86,5.77,8.55,7.71,,5.82,9.02,0.0,8.49,Algorithmique,Reseaux Systems,3,Gestion d'un Projet/Club,Analyste Quantitatif (Banques/Assurances),True
+ETU_0021,L,12.85,15.1,12.6,10.24,12.15,11.53,6.66,11.69,10.2,11.46,,0.0,12.2,"Francais, Algorithmique, Physique",Finance & Comptabilite,1,Analyse de Donnees Excel/Python,Consultant en Droit des Affaires,True
+ETU_0022,D,11.48,8.92,12.68,6.76,10.0,10.92,12.3,12.99,,6.56,,0.0,10.86,"Mathematiques, Physique, Gestion",Cybersecurite,3,Analyse de Donnees Excel/Python,Ingenieur Telecom & TIC,True
+ETU_0023,L,12.25,15.91,14.94,15.29,10.11,12.9,14.2,4.34,6.36,3.36,,0.0,12.2,Anglais,Cybersecurite,1,Aucun,Specialiste IoT / IA materielle,False
+ETU_0024,S,10.95,8.82,6.48,8.39,4.13,16.24,6.98,19.6,4.33,15.75,,0.0,11.91,Economie,Developpement Web/Mobile,3,Application Web/Mobile,Ingenieur Petrolier,True
+ETU_0025,C,10.68,8.79,2.99,12.3,6.24,10.02,13.38,10.8,,10.93,18.89,8.89,10.79,Francais,Marketing & Strategie,4,Application Web/Mobile,Consultant IA,True
+ETU_0026,C,11.17,16.09,9.61,10.95,13.53,14.91,12.43,16.21,,7.45,,0.0,13.08,"Economie, Gestion",Reseaux Systems,4,Application Web/Mobile,Consultant en Strategie d'Entreprise,True
+ETU_0027,OSE,9.71,10.47,15.68,10.77,7.49,15.83,12.39,6.87,9.83,7.44,,0.0,10.98,"Gestion, Francais",IA & Data,5,Application Web/Mobile,Ingenieur Telecom & TIC,True
+ETU_0028,D,5.66,13.29,11.01,16.78,10.24,12.48,13.41,4.39,,19.66,,0.0,10.84,Economie,IA & Data,4,Application Web/Mobile,Ingenieur Genie Civil,True
+ETU_0029,L,12.8,9.37,11.04,10.67,10.42,9.15,14.02,8.48,13.42,6.55,,0.0,10.79,"Gestion, Mathematiques, Economie",Marketing & Strategie,4,Aucun,Specialiste IoT / IA materielle,False
+ETU_0030,TECHNIQUE,8.72,6.15,11.14,,,11.74,12.36,,,12.94,,0.0,10.56,"Mathematiques, Algorithmique, Gestion",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Urbaniste,True
+ETU_0031,S,3.37,6.97,3.95,9.27,10.56,18.53,14.48,12.84,13.4,2.76,,0.0,11.43,"Mathematiques, Algorithmique, Gestion",Developpement Web/Mobile,4,Gestion d'un Projet/Club,Ingenieur Procedes Chimiques,True
+ETU_0032,S,8.79,11.91,6.68,7.64,15.78,14.71,12.46,15.99,15.0,8.94,14.03,4.03,12.7,"Economie, Mathematiques",Cybersecurite,5,Gestion d'un Projet/Club,Specialiste IoT / IA materielle,True
+ETU_0033,L,10.23,10.33,6.03,11.13,20.0,9.79,10.66,16.74,12.57,11.26,12.77,2.77,11.73,"Gestion, Economie, Anglais",IA & Data,3,Analyse de Donnees Excel/Python,Consultant IA,False
+ETU_0034,C,11.97,9.14,6.18,6.65,12.38,9.42,17.69,11.43,,12.66,,0.0,11.72,"Economie, Francais, Physique",Developpement Web/Mobile,2,Analyse de Donnees Excel/Python,Ingenieur Petrolier,True
+ETU_0035,A1,11.11,12.43,13.94,6.32,13.83,7.99,13.67,8.15,,8.21,,0.0,10.87,Economie,Finance & Comptabilite,5,Application Web/Mobile,Directeur de Restauration,True
+ETU_0036,D,15.22,9.35,8.93,3.07,5.48,15.63,11.56,14.58,,14.14,,0.0,11.81,"Physique, Francais",Finance & Comptabilite,1,Analyse de Donnees Excel/Python,Ingenieur Electromecanique,False
+ETU_0037,D,7.0,13.42,5.86,9.23,10.26,12.2,7.8,10.19,,10.6,13.89,3.89,9.91,Algorithmique,Finance & Comptabilite,2,Gestion d'un Projet/Club,Directeur de Restauration,True
+ETU_0038,S,6.55,9.24,14.56,6.72,12.66,15.28,12.57,14.48,6.12,13.73,,0.0,12.3,"Mathematiques, Francais, Gestion",Finance & Comptabilite,5,Analyse de Donnees Excel/Python,Chef de projet informatique,True
+ETU_0039,D,9.85,11.24,10.16,8.59,11.9,10.37,14.36,10.9,,11.03,,0.0,11.16,"Physique, Economie, Algorithmique",IA & Data,1,Application Web/Mobile,Analyste Economique,True
+ETU_0040,A2,13.89,14.87,15.85,12.39,17.04,10.94,7.84,10.49,,10.26,,0.0,12.98,Anglais,Reseaux Systems,3,Montage Reseau,Responsable Marketing / Commercial,True
+ETU_0041,C,1.48,9.95,13.32,11.84,2.21,12.46,14.1,9.2,,12.53,7.31,0.0,9.98,Mathematiques,Reseaux Systems,5,Analyse de Donnees Excel/Python,Ingenieur Telecom & TIC,True
+ETU_0042,C,5.77,8.49,10.93,19.46,10.16,16.95,11.39,13.4,,16.7,,0.0,12.59,"Economie, Gestion",Finance & Comptabilite,3,Application Web/Mobile,Conseiller Agricole,True
+ETU_0043,C,12.82,14.04,7.46,10.66,15.0,15.57,16.01,17.6,,15.24,15.11,5.11,14.73,"Gestion, Economie",Reseaux Systems,2,Analyse de Donnees Excel/Python,Manager d'Hotel / Resort,False
+ETU_0044,C,10.36,12.89,10.6,10.6,13.78,11.95,13.79,12.11,,8.98,9.76,0.0,12.09,Mathematiques,IA & Data,4,Gestion d'un Projet/Club,Conducteur de Travaux,True
+ETU_0045,D,14.04,9.81,6.67,2.2,8.97,6.35,19.59,8.22,,8.13,4.92,0.0,10.24,"Physique, Francais, Algorithmique",Cybersecurite,5,Analyse de Donnees Excel/Python,Analyste Economique,True
+ETU_0046,OSE,4.93,12.73,9.64,7.41,8.23,13.31,11.46,10.68,11.35,13.75,,0.0,10.18,"Algorithmique, Economie",Reseaux Systems,5,Gestion d'un Projet/Club,Urbaniste,False
+ETU_0047,D,12.14,12.28,6.13,12.5,19.26,12.14,4.55,11.12,,4.09,,0.0,10.69,"Algorithmique, Anglais, Mathematiques",IA & Data,1,Aucun,Chef de Projet (ONG / Entreprises),True
+ETU_0048,S,20.0,8.36,9.14,11.5,11.67,15.48,19.53,12.97,7.71,5.67,,0.0,14.01,"Physique, Anglais",Marketing & Strategie,5,Aucun,Ingenieur Telecom & TIC,True
+ETU_0049,D,7.94,11.03,13.52,12.41,17.56,11.93,12.73,14.36,,10.72,9.94,0.0,12.44,Gestion,Cybersecurite,4,Application Web/Mobile,Urbaniste,True
+ETU_0050,D,9.56,8.6,12.74,15.99,11.7,7.76,8.35,9.63,,8.42,,0.0,9.8,"Francais, Mathematiques, Anglais",Reseaux Systems,2,Analyse de Donnees Excel/Python,Designer UI/UX,True
+ETU_0051,L,13.53,14.23,12.44,9.08,11.91,11.11,4.17,13.88,8.82,10.95,,0.0,11.85,"Mathematiques, Algorithmique, Anglais",Marketing & Strategie,4,Application Web/Mobile,Architecte / Projeteur,False
+ETU_0052,D,8.51,13.06,12.87,10.33,15.05,10.88,13.42,8.77,,7.97,13.92,3.92,11.28,"Algorithmique, Physique, Anglais",Marketing & Strategie,3,Aucun,Analyste Quantitatif (Banques/Assurances),True
+ETU_0053,TECHNIQUE,13.64,9.78,8.01,,,8.16,10.76,,,9.7,10.67,0.67,10.0,"Algorithmique, Gestion",Reseaux Systems,2,Gestion d'un Projet/Club,Ingenieur Genie Civil,True
+ETU_0054,A1,16.35,13.59,15.13,10.19,17.32,8.13,16.8,10.36,,5.49,4.63,0.0,13.68,"Francais, Physique, Gestion",Developpement Web/Mobile,3,Montage Reseau,Conseiller Juridique,True
+ETU_0055,S,12.48,13.79,13.46,9.37,10.67,9.08,13.23,17.05,8.19,14.08,11.37,1.37,12.68,Mathematiques,Reseaux Systems,2,Gestion d'un Projet/Club,Specialiste IoT / IA materielle,True
+ETU_0056,L,18.44,14.07,14.18,12.89,11.26,14.31,10.9,13.83,9.81,15.11,,0.0,14.02,Mathematiques,Finance & Comptabilite,5,Analyse de Donnees Excel/Python,Consultant en Droit des Affaires,True
+ETU_0057,TECHNIQUE,6.89,8.65,12.67,,,14.45,20.0,,,10.16,,0.0,13.07,"Gestion, Francais",Cybersecurite,5,Application Web/Mobile,Ingenieur Pharmacologue,False
+ETU_0058,S,14.46,9.54,15.35,13.15,10.6,18.24,16.36,20.0,9.07,10.77,17.04,7.04,15.81,"Mathematiques, Gestion",Marketing & Strategie,4,Analyse de Donnees Excel/Python,Ingenieur Agroalimentaire,True
+ETU_0059,OSE,16.24,11.91,8.1,11.63,9.48,4.72,10.32,9.95,14.22,2.68,,0.0,10.42,"Francais, Gestion",Marketing & Strategie,5,Analyse de Donnees Excel/Python,Ingenieur en Statistique Appliquee,True
+ETU_0060,D,11.32,7.82,7.84,9.97,13.98,8.43,3.67,7.4,,11.98,,0.0,8.49,"Economie, Physique, Algorithmique",Finance & Comptabilite,1,Montage Reseau,Chef de Projet Ecotourisme,True
+ETU_0061,D,11.84,12.01,14.11,11.34,9.59,9.81,10.25,10.37,,13.05,11.21,1.21,10.93,"Algorithmique, Gestion, Anglais",IA & Data,1,Montage Reseau,Consultant Environnement & Tourisme,True
+ETU_0062,TECHNIQUE,10.99,12.08,10.03,,,14.3,3.15,,,20.0,,0.0,10.66,"Mathematiques, Physique, Algorithmique",Finance & Comptabilite,2,Application Web/Mobile,Conducteur de Travaux,True
+ETU_0063,S,12.42,7.29,10.39,17.51,13.87,14.42,12.15,13.7,11.19,12.07,,0.0,12.89,"Algorithmique, Physique, Mathematiques",Developpement Web/Mobile,4,Application Web/Mobile,Chef de projet informatique,True
+ETU_0064,S,9.58,8.72,11.56,7.75,13.66,13.08,12.41,15.76,9.38,13.82,5.64,0.0,12.4,Francais,IA & Data,1,Analyse de Donnees Excel/Python,Responsable Qualite & Securite Industrielle,True
+ETU_0065,A1,16.49,17.93,16.03,8.09,19.76,13.94,9.36,1.75,,18.52,6.37,0.0,14.61,"Mathematiques, Algorithmique",Reseaux Systems,2,Gestion d'un Projet/Club,Responsable Marketing / Commercial,True
+ETU_0066,C,5.14,9.62,11.87,9.84,12.44,13.4,10.65,10.89,,7.06,11.72,1.72,10.52,"Anglais, Physique",Finance & Comptabilite,2,Application Web/Mobile,Developpeur Web/Mobile,True
+ETU_0067,S,15.37,8.61,12.3,13.82,8.18,11.03,13.05,12.12,14.53,6.99,11.27,1.27,11.84,"Physique, Anglais",Developpement Web/Mobile,2,Analyse de Donnees Excel/Python,Ingenieur Electronique,True
+ETU_0068,C,13.12,8.05,13.31,8.54,16.87,11.02,14.22,11.15,,18.28,6.05,0.0,12.45,"Francais, Anglais, Economie",Reseaux Systems,5,Montage Reseau,Directeur Financier (CFO),True
+ETU_0069,L,15.2,8.94,15.0,5.08,11.15,17.14,16.48,9.06,11.86,14.71,11.68,1.68,12.01,Algorithmique,Reseaux Systems,1,Montage Reseau,Directeur de Restauration,True
+ETU_0070,A1,13.75,11.13,15.1,14.11,13.33,12.12,17.91,6.4,,6.18,,0.0,12.9,"Anglais, Economie, Francais",Reseaux Systems,4,Application Web/Mobile,Chef de Projet (ONG / Entreprises),True
+ETU_0071,TECHNIQUE,15.09,12.93,9.36,,,6.34,14.87,,,9.45,1.66,0.0,11.37,"Algorithmique, Francais, Mathematiques",Reseaux Systems,5,Application Web/Mobile,Developpeur Web/Mobile,True
+ETU_0072,OSE,8.75,10.97,9.97,12.98,13.85,7.75,5.84,4.07,12.28,6.64,,0.0,10.44,"Mathematiques, Gestion, Algorithmique",Marketing & Strategie,4,Application Web/Mobile,Conseiller Juridique,True
+ETU_0073,D,2.96,15.67,14.29,16.71,11.41,9.24,8.92,8.59,,13.93,9.26,0.0,10.07,"Physique, Anglais",Marketing & Strategie,1,Aucun,Juriste d'Entreprise,True
+ETU_0074,S,8.6,8.69,13.76,7.7,11.73,16.35,3.33,13.18,10.26,9.06,,0.0,10.47,"Anglais, Economie, Physique",Marketing & Strategie,3,Montage Reseau,Developpeur Web/Mobile,True
+ETU_0075,D,11.56,5.84,11.47,10.22,5.32,12.76,15.31,8.41,,4.41,7.92,0.0,10.4,Francais,Finance & Comptabilite,5,Montage Reseau,Ingenieur Genie Logiciel,True
+ETU_0076,OSE,8.54,8.99,15.14,6.05,15.21,3.7,19.95,9.08,6.43,9.69,,0.0,8.45,Francais,Developpement Web/Mobile,2,Montage Reseau,Auditeur Financier,True
+ETU_0077,S,6.84,7.02,10.39,3.64,17.71,9.92,13.38,17.0,7.48,2.44,9.22,0.0,11.01,"Francais, Physique",IA & Data,1,Aucun,Ingenieur Pharmacologue,True
+ETU_0078,C,10.19,11.03,12.56,12.28,1.99,13.21,8.97,12.67,,10.07,,0.0,10.44,Physique,IA & Data,3,Montage Reseau,Guide Ecotouristique,True
+ETU_0079,A1,15.93,8.96,10.09,14.7,11.03,6.84,12.38,14.65,,13.02,13.43,3.43,12.57,"Gestion, Economie",Reseaux Systems,1,Montage Reseau,Manager d'Hotel / Resort,True
+ETU_0080,C,15.09,10.24,6.77,10.37,6.95,13.62,15.99,10.28,,11.77,11.92,1.92,12.59,Francais,Reseaux Systems,4,Application Web/Mobile,Organisateur d'Evenements (MICE),False
+ETU_0081,D,7.32,6.26,14.47,9.28,12.42,17.95,12.91,11.8,,16.1,10.41,0.41,12.15,"Anglais, Algorithmique",Developpement Web/Mobile,5,Montage Reseau,Chef de Projet Industriel,False
+ETU_0082,C,9.22,14.83,10.57,11.58,16.46,14.22,20.0,15.2,,4.34,,0.0,14.34,"Francais, Anglais, Algorithmique",IA & Data,4,Gestion d'un Projet/Club,Ingenieur Genie Civil,True
+ETU_0083,C,11.69,13.36,14.35,7.5,12.02,17.06,10.54,17.96,,16.24,,0.0,13.28,"Physique, Economie",Developpement Web/Mobile,5,Analyse de Donnees Excel/Python,Manager des Ventes,True
+ETU_0084,S,19.69,11.31,0.0,9.49,7.2,17.13,15.36,12.13,9.25,9.12,9.35,0.0,12.82,Mathematiques,Marketing & Strategie,2,Montage Reseau,Ingenieur Electronique,True
+ETU_0085,OSE,8.31,13.4,10.48,15.09,14.41,8.23,13.82,12.89,0.79,13.3,8.13,0.0,9.97,"Algorithmique, Economie",Cybersecurite,1,Aucun,Designer UI/UX,True
+ETU_0086,L,7.4,9.02,12.95,13.48,15.63,11.75,10.67,12.29,7.51,16.4,,0.0,11.53,"Gestion, Mathematiques, Algorithmique",Reseaux Systems,2,Aucun,Juriste d'Entreprise,True
+ETU_0087,D,16.36,12.93,10.14,13.68,15.5,10.85,11.01,8.87,,9.29,10.79,0.79,12.02,Mathematiques,Cybersecurite,4,Gestion d'un Projet/Club,Comptable / Chef Comptable,True
+ETU_0088,OSE,13.35,15.72,9.55,10.43,7.88,2.02,13.59,13.08,9.52,10.73,,0.0,9.62,"Physique, Francais",Developpement Web/Mobile,5,Montage Reseau,Ingenieur en Statistique Appliquee,True
+ETU_0089,C,12.31,11.57,10.04,7.62,9.93,14.91,19.24,16.54,,2.51,,0.0,13.55,Physique,Marketing & Strategie,2,Montage Reseau,Chef de Produit,True
+ETU_0090,D,16.69,6.88,8.01,10.76,15.39,10.7,8.23,10.29,,8.3,13.41,3.41,10.99,"Mathematiques, Economie",Marketing & Strategie,4,Aucun,Ingenieur Petrolier,True
+ETU_0091,L,14.1,17.76,10.34,10.9,9.15,7.27,14.93,8.88,7.69,3.05,10.49,0.49,11.48,"Physique, Francais, Mathematiques",Marketing & Strategie,5,Analyse de Donnees Excel/Python,Organisateur d'Evenements (MICE),True
+ETU_0092,S,7.43,6.23,10.91,13.94,12.8,16.0,12.22,12.7,12.19,8.59,,0.0,12.03,"Anglais, Algorithmique, Mathematiques",Cybersecurite,1,Analyse de Donnees Excel/Python,Ingenieur Agroalimentaire,True
+ETU_0093,OSE,8.69,11.86,7.8,8.74,12.46,11.53,10.24,6.09,6.97,11.47,13.93,3.93,9.68,"Mathematiques, Anglais",Marketing & Strategie,4,Gestion d'un Projet/Club,Ingenieur Genie Logiciel,False
+ETU_0094,D,11.37,11.98,12.07,6.25,17.3,4.82,13.28,12.67,,8.83,13.67,3.67,10.99,Francais,Reseaux Systems,1,Montage Reseau,Responsable Qualite & Securite Industrielle,True
+ETU_0095,C,15.32,14.04,3.72,10.94,14.1,9.55,15.67,15.5,,6.26,,0.0,12.66,"Mathematiques, Economie, Gestion",Reseaux Systems,4,Analyse de Donnees Excel/Python,Manager d'Hotel / Resort,False
+ETU_0096,TECHNIQUE,13.42,9.84,7.2,,,9.72,11.98,,,8.98,,0.0,10.38,"Algorithmique, Anglais",Reseaux Systems,1,Analyse de Donnees Excel/Python,Ingenieur en Automatisme & Robotique,True
+ETU_0097,D,13.13,9.17,9.51,10.08,9.73,10.8,8.47,13.4,,8.57,13.98,3.98,10.87,Francais,Marketing & Strategie,1,Aucun,Comptable / Chef Comptable,True
+ETU_0098,C,7.4,10.75,14.57,7.25,11.33,16.43,15.0,14.07,,14.0,,0.0,12.81,"Economie, Mathematiques, Physique",IA & Data,3,Aucun,Ingenieur Genie Civil,True
+ETU_0099,S,15.51,9.55,15.41,14.38,9.23,11.99,10.81,10.71,11.74,10.43,14.63,4.63,11.94,"Physique, Anglais",Cybersecurite,4,Analyse de Donnees Excel/Python,Promoteur Agri-business,True
+ETU_0100,C,9.75,5.23,13.16,10.79,5.4,12.57,11.24,14.46,,15.19,,0.0,10.8,"Algorithmique, Physique, Gestion",IA & Data,1,Application Web/Mobile,Ingenieur Electronique,True
+ETU_0101,L,12.81,11.23,17.44,8.02,14.03,13.19,13.45,6.42,14.18,7.07,,0.0,12.44,Algorithmique,Finance & Comptabilite,2,Application Web/Mobile,Agent de Voyages / Tour Operateur,True
+ETU_0102,D,7.39,9.43,15.82,8.78,12.29,9.91,14.79,14.55,,14.62,4.06,0.0,11.77,"Gestion, Algorithmique",Cybersecurite,4,Montage Reseau,Developpeur Multimedia / Web,True
+ETU_0103,A1,9.57,13.33,12.9,9.77,12.61,3.91,8.58,10.82,,11.06,6.89,0.0,10.86,"Physique, Economie, Algorithmique",Developpement Web/Mobile,4,Montage Reseau,Responsable Marketing / Commercial,True
+ETU_0104,S,5.57,12.13,7.25,2.95,15.74,14.87,13.27,12.46,15.39,20.0,9.38,0.0,12.24,Francais,Developpement Web/Mobile,4,Application Web/Mobile,Ingenieur Minier,True
+ETU_0105,D,10.95,14.39,6.36,4.8,14.95,17.12,8.88,10.34,,6.49,13.19,3.19,11.41,"Mathematiques, Algorithmique",Cybersecurite,2,Analyse de Donnees Excel/Python,Ingenieur Systemes Embarques,False
+ETU_0106,C,10.52,10.17,11.3,11.34,13.66,8.88,9.04,15.09,,3.36,17.93,7.93,10.62,"Mathematiques, Gestion",Marketing & Strategie,3,Application Web/Mobile,Ingenieur Pharmacologue,True
+ETU_0107,C,18.31,11.1,14.91,11.53,6.36,11.93,15.19,15.63,,13.49,15.26,5.26,13.63,"Algorithmique, Physique, Francais",Finance & Comptabilite,3,Application Web/Mobile,Gestionnaire de Reserves / Parcs,True
+ETU_0108,OSE,8.28,14.3,10.84,11.58,9.13,11.44,9.3,12.68,9.21,11.82,,0.0,10.76,"Economie, Mathematiques",Reseaux Systems,3,Analyse de Donnees Excel/Python,Developpeur Multimedia / Web,True
+ETU_0109,OSE,10.4,10.13,13.84,17.89,6.41,14.98,11.84,11.07,10.47,5.65,14.85,4.85,12.27,"Algorithmique, Economie, Gestion",Reseaux Systems,5,Aucun,Responsable de Maintenance Industrielle,False
+ETU_0110,S,18.34,12.11,14.3,12.21,14.75,10.9,17.84,13.92,14.73,5.46,12.87,2.87,13.95,Economie,Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Auditeur Financier,False
+ETU_0111,D,12.2,14.34,17.08,7.99,11.68,8.84,12.7,6.42,,10.25,,0.0,10.6,"Mathematiques, Economie, Francais",Reseaux Systems,3,Application Web/Mobile,Ingenieur Genie Logiciel,True
+ETU_0112,C,10.78,10.58,4.71,14.71,7.51,14.51,13.52,16.51,,18.16,,0.0,12.78,"Physique, Economie",Reseaux Systems,4,Application Web/Mobile,Conducteur de Travaux,True
+ETU_0113,D,5.98,12.45,13.34,8.2,5.12,12.97,13.76,13.6,,11.23,,0.0,11.1,Physique,Cybersecurite,1,Analyse de Donnees Excel/Python,Data Scientist / Data Analyst,True
+ETU_0114,S,13.5,11.03,10.11,12.74,12.61,12.99,11.25,14.53,10.77,8.56,,0.0,12.31,Francais,Marketing & Strategie,1,Application Web/Mobile,Chef de Produit,False
+ETU_0115,OSE,8.34,9.39,12.66,14.71,10.01,8.92,10.5,12.6,5.45,2.46,5.38,0.0,9.44,"Physique, Francais, Gestion",Developpement Web/Mobile,1,Montage Reseau,Ingenieur en Statistique Appliquee,True
+ETU_0116,OSE,5.54,12.77,13.15,10.16,8.98,10.98,9.31,19.14,7.03,14.01,,0.0,10.08,Anglais,Reseaux Systems,2,Application Web/Mobile,Conducteur de Travaux,False
+ETU_0117,A1,14.55,10.42,16.59,9.61,14.33,12.66,11.79,10.12,,8.79,,0.0,12.46,"Francais, Economie, Physique",Marketing & Strategie,2,Gestion d'un Projet/Club,Analyste Economique,True
+ETU_0118,C,3.89,7.96,14.85,7.62,12.7,9.82,18.81,19.01,,12.57,,0.0,12.04,"Gestion, Algorithmique, Economie",Marketing & Strategie,3,Analyse de Donnees Excel/Python,Agent de Voyages / Tour Operateur,False
+ETU_0119,S,17.47,8.33,18.93,11.1,8.95,13.95,13.58,14.06,4.92,15.02,,0.0,13.49,"Francais, Gestion",IA & Data,2,Gestion d'un Projet/Club,Developpeur Web/Mobile,True
+ETU_0120,A2,17.05,14.49,16.42,16.03,9.95,7.66,6.1,9.68,,12.13,,0.0,12.36,"Physique, Gestion, Francais",Marketing & Strategie,4,Montage Reseau,Responsable Planification,True
+ETU_0121,D,14.12,7.75,12.09,9.98,10.88,11.94,5.92,11.17,,18.51,,0.0,10.71,Algorithmique,Developpement Web/Mobile,3,Analyse de Donnees Excel/Python,Ingenieur Petrolier,True
+ETU_0122,C,5.05,4.91,12.12,17.59,5.73,14.07,11.51,14.78,,10.57,,0.0,10.95,Economie,Cybersecurite,1,Application Web/Mobile,Consultant IA,True
+ETU_0123,S,14.48,11.72,8.58,14.94,15.28,14.2,13.68,9.53,8.37,13.16,14.54,4.54,12.76,Francais,Developpement Web/Mobile,3,Analyse de Donnees Excel/Python,Chef de Production Alimentaire,True
+ETU_0124,D,9.74,15.47,8.4,3.97,14.03,8.1,13.27,3.6,,13.62,,0.0,9.48,"Gestion, Economie",Cybersecurite,3,Gestion d'un Projet/Club,Actuaire,True
+ETU_0125,C,9.08,12.9,10.87,12.55,17.42,8.81,18.35,13.81,,7.35,,0.0,12.81,"Mathematiques, Gestion, Physique",Finance & Comptabilite,2,Application Web/Mobile,Ingenieur Genie Logiciel,True
+ETU_0126,C,5.84,8.99,10.8,5.67,15.35,15.53,12.4,10.79,,10.19,,0.0,11.29,"Francais, Physique, Anglais",Cybersecurite,2,Aucun,Responsable Qualite & Securite Alimentaire,True
+ETU_0127,C,9.91,12.83,16.34,19.02,8.23,13.9,17.6,10.97,,8.46,8.65,0.0,13.66,"Anglais, Mathematiques, Algorithmique",Finance & Comptabilite,1,Gestion d'un Projet/Club,Juriste d'Entreprise,True
+ETU_0128,S,8.5,13.07,8.34,9.18,5.68,12.11,14.26,18.21,9.26,6.87,,0.0,12.14,"Gestion, Mathematiques",IA & Data,3,Montage Reseau,Designer UI/UX,True
+ETU_0129,L,16.16,10.01,11.85,11.38,18.99,20.0,12.62,9.86,12.37,13.61,,0.0,13.79,"Gestion, Economie, Anglais",IA & Data,1,Application Web/Mobile,Chef de Production Alimentaire,False
+ETU_0130,C,12.04,13.23,12.1,16.36,10.48,15.51,10.22,12.34,,12.93,14.4,4.4,13.0,"Mathematiques, Economie, Algorithmique",IA & Data,2,Analyse de Donnees Excel/Python,Specialiste Contentieux & Contrats,True
+ETU_0131,D,11.57,16.95,2.34,15.22,9.87,3.68,11.97,9.44,,12.53,,0.0,10.17,"Gestion, Algorithmique",Cybersecurite,2,Gestion d'un Projet/Club,Conseiller Agricole,True
+ETU_0132,C,14.04,9.13,9.02,10.31,9.66,12.4,9.66,13.16,,12.96,,0.0,11.26,Economie,IA & Data,3,Montage Reseau,Directeur de Restauration,False
+ETU_0133,D,11.06,12.26,14.41,15.57,9.24,5.86,9.05,11.41,,7.13,,0.0,10.18,Physique,Reseaux Systems,2,Application Web/Mobile,Analyste Quantitatif (Banques/Assurances),True
+ETU_0134,C,7.15,5.79,11.81,7.71,10.63,14.67,20.0,15.73,,15.28,,0.0,13.11,"Anglais, Mathematiques",Marketing & Strategie,4,Application Web/Mobile,Organisateur d'Evenements (MICE),False
+ETU_0135,D,10.9,7.43,15.31,13.84,14.03,3.48,17.32,8.55,,13.22,20.0,10.0,11.27,"Francais, Anglais",Developpement Web/Mobile,5,Aucun,Manager des Ventes,True
+ETU_0136,A1,14.79,16.9,11.49,10.0,8.85,15.89,10.74,13.03,,13.15,,0.0,12.43,"Anglais, Gestion",Developpement Web/Mobile,3,Aucun,Ingenieur Electromecanique,False
+ETU_0137,D,15.61,8.97,4.88,16.62,15.34,5.98,12.91,8.74,,11.42,12.44,2.44,11.22,"Gestion, Physique, Economie",Developpement Web/Mobile,3,Analyse de Donnees Excel/Python,Urbaniste,True
+ETU_0138,L,14.7,7.84,16.82,13.19,12.0,10.03,2.07,13.71,8.08,11.66,1.05,0.0,12.17,"Economie, Anglais, Gestion",Reseaux Systems,3,Analyse de Donnees Excel/Python,Directeur de Restauration,True
+ETU_0139,S,9.03,15.27,11.66,13.63,10.49,17.32,10.04,13.84,9.11,15.39,,0.0,13.01,"Francais, Physique, Anglais",Marketing & Strategie,3,Analyse de Donnees Excel/Python,Controleur de Qualite Medicamenteuse,True
+ETU_0140,C,13.08,9.94,10.65,6.99,13.5,16.37,12.87,17.3,,10.14,,0.0,13.12,Francais,Reseaux Systems,5,Analyse de Donnees Excel/Python,Ingenieur Minier,True
+ETU_0141,C,13.23,7.92,6.68,8.84,14.12,17.84,13.82,12.53,,13.31,,0.0,13.25,"Algorithmique, Gestion",Marketing & Strategie,4,Application Web/Mobile,Agent de Voyages / Tour Operateur,False
+ETU_0142,OSE,10.84,14.42,8.13,13.87,3.29,12.43,16.0,8.47,14.42,16.92,8.32,0.0,12.25,"Mathematiques, Gestion, Economie",Finance & Comptabilite,3,Montage Reseau,Responsable Planification,True
+ETU_0143,S,6.93,7.54,16.52,7.85,12.77,15.09,7.62,12.42,10.7,10.97,,0.0,11.05,Francais,Developpement Web/Mobile,1,Montage Reseau,Responsable de Maintenance Industrielle,True
+ETU_0144,D,11.55,10.34,7.82,17.6,13.85,6.66,13.43,14.86,,10.96,,0.0,12.04,Francais,Reseaux Systems,5,Application Web/Mobile,Ingenieur en Statistique Appliquee,True
+ETU_0145,D,10.37,9.81,7.36,8.14,10.41,8.44,12.5,7.88,,11.04,,0.0,9.63,"Mathematiques, Gestion",Marketing & Strategie,3,Application Web/Mobile,Agent de Voyages / Tour Operateur,True
+ETU_0146,C,14.63,8.31,9.85,8.38,2.78,16.19,17.32,15.45,,6.52,,0.0,12.94,"Mathematiques, Francais, Physique",IA & Data,4,Gestion d'un Projet/Club,Ingenieur Agronome,True
+ETU_0147,D,15.18,6.55,12.84,7.29,16.02,6.65,6.48,4.87,,8.79,,0.0,8.65,Physique,Reseaux Systems,2,Analyse de Donnees Excel/Python,Chef de Projet (ONG / Entreprises),True
+ETU_0148,C,8.09,8.29,6.97,7.85,8.09,16.05,13.03,9.38,,10.61,7.37,0.0,11.06,"Economie, Physique",IA & Data,3,Aucun,Actuaire,True
+ETU_0149,D,15.82,9.99,15.02,13.64,6.0,12.65,12.35,11.72,,10.4,,0.0,12.13,"Algorithmique, Physique",Reseaux Systems,5,Aucun,Analyste Quantitatif (Banques/Assurances),True
+ETU_0150,L,14.12,14.41,8.93,9.37,18.18,10.86,17.14,7.97,11.32,9.16,,0.0,12.71,Algorithmique,Cybersecurite,5,Aucun,Consultant en Droit des Affaires,True
+ETU_0151,L,9.77,9.52,12.11,14.35,9.9,14.4,10.62,6.62,4.37,5.15,11.77,1.77,10.19,"Economie, Gestion, Anglais",Finance & Comptabilite,3,Aucun,Conseiller Juridique,True
+ETU_0152,C,8.39,5.35,10.99,14.41,12.42,15.58,18.29,13.3,,8.21,,0.0,13.25,"Anglais, Economie, Gestion",IA & Data,3,Montage Reseau,Chef de Produit,True
+ETU_0153,D,13.13,12.6,5.82,9.14,10.83,8.63,12.73,10.27,,11.09,9.4,0.0,10.78,"Anglais, Mathematiques, Economie",Finance & Comptabilite,2,Analyse de Donnees Excel/Python,Ingenieur Agronome,True
+ETU_0154,S,8.23,11.27,9.03,11.37,16.2,15.77,14.12,15.72,13.34,6.73,,0.0,13.15,Algorithmique,Cybersecurite,3,Application Web/Mobile,Ingenieur Systemes Embarques,True
+ETU_0155,TECHNIQUE,14.67,10.08,9.86,,,8.8,11.7,,,11.58,,0.0,10.95,"Mathematiques, Gestion, Anglais",Developpement Web/Mobile,2,Analyse de Donnees Excel/Python,Developpeur Multimedia / Web,False
+ETU_0156,A2,12.23,12.28,12.81,12.18,15.62,8.23,6.29,6.85,,8.79,9.59,0.0,11.18,Physique,Reseaux Systems,4,Application Web/Mobile,Specialiste Media Numerique & IA,True
+ETU_0157,A2,12.91,10.45,14.72,4.25,11.92,11.55,11.14,19.93,,11.72,6.98,0.0,11.32,"Algorithmique, Economie",Developpement Web/Mobile,1,Gestion d'un Projet/Club,Analyste Economique,True
+ETU_0158,D,12.4,16.24,14.45,12.89,9.05,13.32,14.78,10.98,,6.35,,0.0,12.64,Mathematiques,IA & Data,3,Gestion d'un Projet/Club,Responsable de Maintenance Industrielle,False
+ETU_0159,D,8.75,8.78,11.71,11.42,6.11,9.27,19.9,6.18,,12.81,,0.0,10.64,Francais,Finance & Comptabilite,3,Application Web/Mobile,Consultant en Developpement,True
+ETU_0160,L,17.68,19.11,16.74,8.53,12.09,13.09,12.32,16.2,19.18,18.44,,0.0,15.52,Anglais,Reseaux Systems,4,Analyse de Donnees Excel/Python,Agent de Voyages / Tour Operateur,True
+ETU_0161,C,11.0,12.51,13.1,14.0,15.3,15.32,19.16,13.86,,9.89,,0.0,14.77,"Francais, Gestion",IA & Data,3,Montage Reseau,Chef de Produit,True
+ETU_0162,S,12.63,11.57,7.32,13.03,8.91,15.45,15.77,11.56,6.57,15.86,,0.0,12.95,"Economie, Anglais, Algorithmique",Cybersecurite,3,Montage Reseau,Ingenieur en Automatisme & Robotique,True
+ETU_0163,C,9.83,12.9,16.97,9.89,12.84,13.79,17.39,11.34,,13.11,13.02,3.02,13.58,"Anglais, Economie, Algorithmique",Developpement Web/Mobile,5,Aucun,Controleur de Gestion,True
+ETU_0164,S,11.19,8.54,3.42,12.15,17.32,11.06,7.69,11.51,13.59,9.0,,0.0,10.3,"Francais, Physique",Reseaux Systems,4,Application Web/Mobile,Conducteur de Travaux,True
+ETU_0165,C,7.63,8.24,3.52,11.43,13.04,11.11,11.82,11.55,,9.29,,0.0,10.39,Francais,Developpement Web/Mobile,2,Aucun,Chef de Projet Ecotourisme,True
+ETU_0166,S,14.47,6.63,7.61,8.37,8.65,10.33,17.17,12.72,11.73,8.5,,0.0,11.75,"Mathematiques, Gestion",IA & Data,5,Montage Reseau,Chef d'Exploitation Agricole/Elevage,True
+ETU_0167,S,14.92,7.54,12.4,11.2,11.42,17.32,15.7,14.37,4.71,7.14,12.87,2.87,13.63,Gestion,Cybersecurite,5,Montage Reseau,Administrateur Reseaux & Telecoms,True
+ETU_0168,OSE,12.27,10.75,9.76,7.17,10.77,11.4,6.15,11.67,9.96,3.82,7.56,0.0,9.57,Algorithmique,IA & Data,2,Analyse de Donnees Excel/Python,Designer UI/UX,True
+ETU_0169,A1,13.42,13.57,9.45,11.19,11.68,14.14,10.97,13.42,,9.44,,0.0,12.04,Gestion,Cybersecurite,4,Application Web/Mobile,Juriste d'Entreprise,True
+ETU_0170,D,9.57,12.74,11.02,6.67,7.62,14.66,15.87,12.39,,9.76,,0.0,11.97,"Algorithmique, Mathematiques, Anglais",Cybersecurite,3,Application Web/Mobile,Urbaniste,True
+ETU_0171,S,11.99,14.69,5.7,8.02,9.49,11.15,18.7,10.93,8.56,11.22,9.49,0.0,12.11,"Physique, Francais",Cybersecurite,3,Application Web/Mobile,Administrateur Reseaux & Telecoms,True
+ETU_0172,S,9.28,15.3,15.5,15.63,8.53,19.47,14.55,18.38,8.74,9.45,,0.0,14.99,"Anglais, Physique",Reseaux Systems,2,Gestion d'un Projet/Club,Ingenieur Telecom & TIC,True
+ETU_0173,C,11.46,10.0,11.21,11.04,13.97,15.11,15.99,10.3,,14.68,12.81,2.81,13.44,"Economie, Anglais",Cybersecurite,5,Aucun,Organisateur d'Evenements (MICE),False
+ETU_0174,C,9.22,2.32,5.72,7.13,8.32,13.19,5.39,14.06,,6.81,,0.0,8.55,"Economie, Physique",IA & Data,1,Montage Reseau,Gestionnaire de Reserves / Parcs,True
+ETU_0175,A1,14.91,11.47,12.64,11.46,10.29,7.11,9.95,10.41,,12.02,,0.0,11.71,Francais,Reseaux Systems,2,Application Web/Mobile,Guide Ecotouristique,True
+ETU_0176,C,12.85,9.65,13.23,8.29,10.74,17.13,12.69,11.73,,12.79,10.56,0.56,12.83,Mathematiques,Reseaux Systems,2,Montage Reseau,Specialiste Media Numerique & IA,True
+ETU_0177,D,7.36,6.87,4.79,6.17,10.88,15.15,11.6,8.38,,12.1,7.77,0.0,9.88,"Francais, Physique",Developpement Web/Mobile,5,Application Web/Mobile,Ingenieur Agroalimentaire,True
+ETU_0178,S,5.79,9.41,12.64,8.86,5.5,15.78,10.06,15.05,13.91,9.19,15.73,5.73,11.67,"Anglais, Francais",Developpement Web/Mobile,5,Aucun,Chef de Production Alimentaire,True
+ETU_0179,A2,11.61,9.9,13.13,16.13,11.9,15.74,17.9,7.16,,10.53,,0.0,13.02,"Algorithmique, Anglais, Gestion",Finance & Comptabilite,2,Analyse de Donnees Excel/Python,Juriste d'Entreprise,True
+ETU_0180,S,17.86,12.82,7.97,12.55,9.11,12.14,16.18,16.2,16.41,16.18,,0.0,14.2,"Physique, Algorithmique",Finance & Comptabilite,2,Application Web/Mobile,Specialiste Media Numerique & IA,True
+ETU_0181,OSE,13.71,13.16,6.09,9.24,9.54,8.2,11.7,4.92,16.43,14.68,,0.0,11.33,"Anglais, Economie, Francais",Developpement Web/Mobile,1,Aucun,Consultant IA,False
+ETU_0182,L,14.43,15.15,6.68,11.82,13.93,10.97,10.04,4.93,13.56,11.81,,0.0,12.17,"Anglais, Algorithmique, Gestion",Cybersecurite,4,Analyse de Donnees Excel/Python,Manager d'Hotel / Resort,True
+ETU_0183,A2,16.31,13.61,12.28,10.24,15.39,3.46,10.46,11.51,,13.24,13.55,3.55,12.1,Economie,Reseaux Systems,5,Aucun,Consultant en Droit des Affaires,True
+ETU_0184,D,9.35,8.95,14.68,8.61,5.79,6.54,10.28,10.27,,11.65,3.15,0.0,9.11,Physique,Reseaux Systems,5,Montage Reseau,Guide Ecotouristique,True
+ETU_0185,OSE,9.12,11.16,7.03,13.23,8.31,10.91,9.9,14.44,13.06,10.22,,0.0,11.15,"Mathematiques, Francais, Anglais",Cybersecurite,5,Analyse de Donnees Excel/Python,Ingenieur Electronique,False
+ETU_0186,S,3.67,10.42,12.04,11.83,9.87,8.23,14.04,18.22,4.87,7.12,,0.0,11.29,"Anglais, Algorithmique, Mathematiques",IA & Data,4,Gestion d'un Projet/Club,Responsable Qualite & Securite Alimentaire,True
+ETU_0187,A1,14.28,11.88,12.53,13.18,16.03,14.78,6.39,15.49,,8.47,,0.0,13.32,"Algorithmique, Anglais, Economie",Developpement Web/Mobile,4,Montage Reseau,Responsable Planification,True
+ETU_0188,D,10.5,7.97,11.58,10.39,7.66,18.26,7.1,2.65,,16.04,8.67,0.0,9.7,Gestion,Marketing & Strategie,2,Analyse de Donnees Excel/Python,Actuaire,True
+ETU_0189,C,9.79,10.77,15.75,13.68,7.81,12.72,12.51,11.96,,11.45,,0.0,11.79,"Physique, Francais",Cybersecurite,3,Analyse de Donnees Excel/Python,Comptable / Chef Comptable,True
+ETU_0190,D,3.99,9.35,3.58,5.48,10.54,14.1,8.22,9.69,,12.9,13.38,3.38,9.16,"Gestion, Physique, Economie",Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Ingenieur Agronome,True
+ETU_0191,A1,9.95,14.59,16.84,13.44,11.93,3.74,13.55,9.46,,10.74,10.12,0.12,12.21,"Physique, Anglais",Cybersecurite,2,Analyse de Donnees Excel/Python,Chef de Projet (ONG / Entreprises),True
+ETU_0192,C,9.57,11.38,15.35,12.05,14.35,14.9,17.54,15.07,,10.16,,0.0,14.01,"Physique, Gestion, Economie",Marketing & Strategie,5,Gestion d'un Projet/Club,Chef de Produit,True
+ETU_0193,D,15.52,5.45,7.49,13.35,4.67,15.47,9.3,12.51,,10.09,5.43,0.0,11.31,"Francais, Algorithmique, Mathematiques",Reseaux Systems,5,Application Web/Mobile,Auditeur Financier,True
+ETU_0194,A1,13.53,8.99,11.76,10.96,11.64,9.73,10.18,10.22,,10.68,6.76,0.0,11.23,Gestion,Reseaux Systems,5,Application Web/Mobile,Manager des Ventes,True
+ETU_0195,C,8.85,15.58,13.83,16.91,12.35,13.67,13.42,10.44,,6.09,,0.0,12.72,Francais,Cybersecurite,3,Aucun,Ingenieur Systemes Embarques,True
+ETU_0196,TECHNIQUE,12.28,10.23,16.65,,,15.28,13.11,,,9.9,11.16,1.16,13.43,"Algorithmique, Economie, Mathematiques",Finance & Comptabilite,3,Application Web/Mobile,Chef de projet informatique,True
+ETU_0197,OSE,9.62,6.76,2.76,14.36,11.05,10.52,11.89,7.6,7.0,9.51,8.67,0.0,9.6,"Gestion, Mathematiques, Algorithmique",IA & Data,5,Analyse de Donnees Excel/Python,Consultant en Droit des Affaires,True
+ETU_0198,C,6.39,9.86,4.66,10.66,10.12,17.05,11.04,9.6,,9.19,,0.0,11.04,Physique,Finance & Comptabilite,1,Montage Reseau,Responsable de Maintenance Industrielle,True
+ETU_0199,A1,7.48,12.9,14.92,10.93,12.66,5.95,11.31,7.85,,2.84,,0.0,10.51,"Physique, Algorithmique",Reseaux Systems,3,Montage Reseau,Manager des Ventes,True
+ETU_0200,S,14.68,5.13,13.44,7.6,6.4,12.35,12.29,11.98,14.96,17.54,,0.0,11.84,"Francais, Anglais",Finance & Comptabilite,2,Application Web/Mobile,Chef de projet informatique,True
+ETU_0201,L,8.89,16.0,12.07,6.61,9.91,7.47,6.26,16.7,12.22,14.23,,0.0,11.03,Physique,IA & Data,3,Application Web/Mobile,Agent de Voyages / Tour Operateur,True
+ETU_0202,A2,14.69,7.56,9.82,17.54,13.41,11.12,12.73,5.11,,5.62,,0.0,12.27,"Francais, Anglais, Physique",Marketing & Strategie,2,Aucun,Consultant en Strategie d'Entreprise,True
+ETU_0203,OSE,7.02,9.19,8.24,6.94,6.15,16.33,10.54,9.72,12.19,12.37,8.8,0.0,10.16,"Economie, Algorithmique, Anglais",Reseaux Systems,3,Application Web/Mobile,Directeur de Restauration,True
+ETU_0204,D,11.93,13.23,10.79,11.59,11.92,12.03,9.66,9.12,,9.97,,0.0,11.01,"Economie, Mathematiques, Francais",Reseaux Systems,5,Application Web/Mobile,Consultant IA,True
+ETU_0205,OSE,9.13,12.92,12.71,12.56,10.62,11.09,11.31,8.2,15.66,15.16,10.75,0.75,12.46,"Gestion, Economie, Anglais",Developpement Web/Mobile,4,Montage Reseau,Designer UI/UX,True
+ETU_0206,D,10.35,11.83,11.82,8.42,11.6,12.16,13.78,7.08,,15.42,,0.0,11.05,"Mathematiques, Economie, Gestion",Cybersecurite,2,Montage Reseau,Agent de Voyages / Tour Operateur,True
+ETU_0207,L,13.18,14.04,13.57,4.64,11.89,9.22,8.71,10.36,9.73,7.05,8.57,0.0,11.16,Algorithmique,Marketing & Strategie,3,Aucun,Specialiste Contentieux & Contrats,True
+ETU_0208,D,2.06,4.71,9.5,10.8,16.28,13.64,4.65,10.49,,10.57,,0.0,8.91,"Physique, Gestion, Algorithmique",Developpement Web/Mobile,1,Montage Reseau,Consultant en Developpement,True
+ETU_0209,OSE,11.02,9.49,10.08,13.09,10.62,6.85,6.18,5.29,15.59,13.33,16.01,6.01,11.38,Gestion,IA & Data,2,Aucun,Urbaniste,False
+ETU_0210,D,8.93,10.46,11.54,11.37,4.81,11.51,8.53,5.53,,8.69,,0.0,8.81,"Algorithmique, Gestion, Physique",Cybersecurite,1,Application Web/Mobile,Developpeur Web/Mobile,True
+ETU_0211,D,11.42,16.42,8.9,13.88,14.44,6.3,7.06,13.97,,10.18,,0.0,10.96,"Physique, Anglais, Mathematiques",Developpement Web/Mobile,3,Application Web/Mobile,Auditeur Financier,True
+ETU_0212,C,5.98,7.02,6.94,5.64,4.9,9.85,13.98,10.82,,12.3,16.78,6.78,9.56,Physique,Developpement Web/Mobile,5,Application Web/Mobile,Chef de Projet Industriel,True
+ETU_0213,S,10.56,10.03,11.94,12.45,10.03,14.71,11.85,17.44,8.52,14.69,5.1,0.0,13.2,"Algorithmique, Economie",Developpement Web/Mobile,2,Aucun,Consultant IA,True
+ETU_0214,OSE,11.16,12.85,12.38,13.74,5.0,11.61,12.11,10.25,13.24,17.22,,0.0,12.14,Economie,Reseaux Systems,3,Gestion d'un Projet/Club,Analyste Quantitatif (Banques/Assurances),True
+ETU_0215,D,5.9,9.17,7.98,9.98,14.4,11.33,7.56,15.24,,5.5,,0.0,10.21,Economie,IA & Data,4,Aucun,Manager des Ventes,True
+ETU_0216,L,13.67,10.1,15.4,4.44,11.66,7.25,14.24,5.98,12.0,10.5,,0.0,11.19,"Algorithmique, Francais, Anglais",Finance & Comptabilite,5,Aucun,Data Scientist / Data Analyst,False
+ETU_0217,D,9.89,11.54,10.14,8.48,0.35,12.94,9.61,15.8,,11.89,,0.0,10.69,"Gestion, Economie, Algorithmique",Finance & Comptabilite,4,Aucun,Juriste d'Entreprise,True
+ETU_0218,D,9.21,10.35,9.94,8.34,6.89,18.9,9.14,18.73,,6.51,13.63,3.63,12.43,"Physique, Economie",Cybersecurite,4,Analyse de Donnees Excel/Python,Administrateur de Base de Donnees,True
+ETU_0219,D,13.82,10.29,16.99,11.28,9.29,4.86,9.58,9.32,,13.86,,0.0,9.96,"Mathematiques, Anglais, Algorithmique",Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Architecte / Projeteur,True
+ETU_0220,D,12.12,11.77,14.3,6.92,8.48,17.89,15.39,12.1,,9.16,16.5,6.5,13.14,"Francais, Gestion, Mathematiques",IA & Data,3,Application Web/Mobile,Consultant IA,True
+ETU_0221,OSE,6.66,12.28,13.43,10.97,11.34,6.7,7.36,7.18,12.62,10.75,,0.0,10.27,Gestion,Developpement Web/Mobile,5,Gestion d'un Projet/Club,Juriste d'Entreprise,True
+ETU_0222,TECHNIQUE,7.36,11.74,11.17,,,12.27,15.57,,,12.49,,0.0,12.04,"Physique, Francais, Economie",Finance & Comptabilite,5,Gestion d'un Projet/Club,Responsable de Maintenance Industrielle,True
+ETU_0223,C,6.83,10.06,7.61,7.84,17.26,14.83,8.39,15.15,,9.82,,0.0,11.07,"Francais, Physique, Gestion",Marketing & Strategie,4,Analyse de Donnees Excel/Python,Urbaniste,True
+ETU_0224,A1,17.93,14.08,10.41,10.39,13.05,12.15,5.72,12.57,,1.03,8.48,0.0,12.38,Mathematiques,IA & Data,4,Analyse de Donnees Excel/Python,Designer UI/UX,True
+ETU_0225,S,5.45,3.93,15.66,7.74,12.85,13.72,12.25,12.72,16.04,5.43,,0.0,11.12,Physique,Finance & Comptabilite,1,Aucun,Responsable Labo Pharmaceutique,True
+ETU_0226,D,11.01,4.11,12.1,13.51,7.29,8.24,7.88,8.64,,9.9,7.56,0.0,8.86,"Physique, Anglais",Cybersecurite,5,Application Web/Mobile,Urbaniste,True
+ETU_0227,D,10.13,11.88,7.92,11.13,12.11,11.18,6.93,11.22,,15.62,,0.0,10.5,Gestion,Marketing & Strategie,2,Gestion d'un Projet/Club,Auditeur Financier,True
+ETU_0228,S,12.07,6.34,14.19,12.5,8.03,8.89,13.07,12.16,10.9,9.23,2.97,0.0,11.01,"Francais, Mathematiques, Algorithmique",Finance & Comptabilite,5,Analyse de Donnees Excel/Python,Chef de Projet (ONG / Entreprises),False
+ETU_0229,C,10.52,8.55,16.47,6.2,7.32,14.37,11.62,4.82,,17.27,6.7,0.0,10.83,Anglais,Reseaux Systems,5,Analyse de Donnees Excel/Python,Chef de Produit,True
+ETU_0230,C,14.74,8.77,14.19,9.85,8.13,10.22,11.74,17.75,,6.71,,0.0,11.47,"Physique, Mathematiques",Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Manager d'Hotel / Resort,False
+ETU_0231,L,19.35,16.31,11.2,9.78,11.8,5.13,12.38,10.63,15.54,7.62,,0.0,13.32,"Economie, Physique, Anglais",Marketing & Strategie,3,Analyse de Donnees Excel/Python,Directeur de Restauration,True
+ETU_0232,D,14.31,13.28,14.28,7.17,9.87,9.4,11.97,8.59,,13.76,,0.0,10.93,Gestion,Developpement Web/Mobile,4,Application Web/Mobile,Ingenieur en Statistique Appliquee,True
+ETU_0233,C,14.5,8.95,10.44,9.78,9.15,13.06,8.61,12.51,,15.18,,0.0,11.23,Anglais,IA & Data,1,Gestion d'un Projet/Club,Manager d'Hotel / Resort,False
+ETU_0234,D,7.13,10.25,13.04,12.3,4.4,11.38,7.38,15.37,,11.64,,0.0,10.28,"Gestion, Algorithmique",Cybersecurite,5,Aucun,Ingenieur en Automatisme & Robotique,False
+ETU_0235,D,4.4,9.2,4.74,12.62,8.13,5.0,7.72,11.02,,9.78,,0.0,7.94,"Physique, Economie, Algorithmique",Reseaux Systems,3,Application Web/Mobile,Chef de Production Alimentaire,True
+ETU_0236,A1,9.48,13.14,14.68,17.0,11.55,11.64,4.19,2.13,,13.46,20.0,10.0,12.49,Francais,Cybersecurite,4,Application Web/Mobile,Designer UI/UX,True
+ETU_0237,C,10.36,5.03,6.37,15.52,9.28,17.86,13.27,7.97,,13.62,,0.0,12.27,Physique,Cybersecurite,3,Application Web/Mobile,Consultant IA,True
+ETU_0238,D,10.75,12.15,14.2,11.2,16.21,12.68,7.85,9.67,,2.59,,0.0,10.82,"Economie, Gestion",Finance & Comptabilite,4,Gestion d'un Projet/Club,Designer UI/UX,True
+ETU_0239,C,7.34,17.33,11.45,13.79,7.35,8.78,9.84,13.21,,3.52,8.61,0.0,10.15,"Mathematiques, Gestion, Economie",Developpement Web/Mobile,1,Application Web/Mobile,Developpeur Web/Mobile,True
+ETU_0240,S,7.12,10.22,2.12,10.49,9.63,18.32,10.81,12.5,14.94,11.88,,0.0,11.71,"Algorithmique, Anglais, Francais",Marketing & Strategie,2,Application Web/Mobile,Designer UI/UX,True
+ETU_0241,C,9.9,13.3,13.77,10.52,9.65,12.83,16.56,8.04,,8.7,,0.0,12.27,"Physique, Algorithmique, Economie",Reseaux Systems,5,Analyse de Donnees Excel/Python,Ingenieur Genie Civil,True
+ETU_0242,C,8.05,12.98,11.28,9.81,6.66,12.99,14.28,14.4,,11.06,,0.0,11.76,"Francais, Algorithmique",Marketing & Strategie,2,Montage Reseau,Responsable Qualite & Securite Alimentaire,True
+ETU_0243,D,7.27,8.92,16.62,10.33,8.94,11.92,9.83,11.71,,7.53,18.77,8.77,10.65,"Gestion, Francais, Anglais",Cybersecurite,2,Aucun,Chercheur en R&D Alimentaire,True
+ETU_0244,OSE,3.72,11.47,14.68,8.41,17.84,8.66,10.61,8.15,11.28,4.4,,0.0,9.92,"Francais, Economie",Reseaux Systems,3,Analyse de Donnees Excel/Python,Consultant en Droit des Affaires,True
+ETU_0245,D,8.59,11.53,7.78,11.05,11.12,8.17,11.19,8.37,,9.08,13.3,3.3,9.75,"Anglais, Francais",Marketing & Strategie,2,Analyse de Donnees Excel/Python,Agent de Voyages / Tour Operateur,True
+ETU_0246,S,9.98,16.3,14.37,8.88,5.63,14.32,11.66,13.62,14.17,4.71,,0.0,11.92,"Mathematiques, Algorithmique, Anglais",Developpement Web/Mobile,4,Montage Reseau,Chef de projet informatique,True
+ETU_0247,D,11.43,13.22,10.3,5.64,14.14,7.89,10.65,10.26,,11.31,,0.0,10.31,"Gestion, Physique",Finance & Comptabilite,2,Analyse de Donnees Excel/Python,Ingenieur Electromecanique,False
+ETU_0248,A2,12.99,14.11,14.17,12.63,20.0,10.64,7.93,3.43,,6.32,15.94,5.94,12.69,"Mathematiques, Physique",Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Consultant en Strategie d'Entreprise,True
+ETU_0249,L,11.52,11.51,16.45,11.54,16.8,11.51,6.45,5.83,5.07,12.82,13.99,3.99,12.58,"Mathematiques, Gestion, Francais",IA & Data,3,Montage Reseau,Agent de Voyages / Tour Operateur,True
+ETU_0250,S,15.4,10.88,11.86,11.63,14.99,17.38,15.13,16.04,12.3,8.89,,0.0,14.57,Anglais,IA & Data,3,Gestion d'un Projet/Club,Ingenieur Agronome,True
+ETU_0251,L,15.27,12.93,11.1,12.83,10.71,12.08,9.51,3.92,13.76,10.41,,0.0,12.2,Mathematiques,IA & Data,2,Application Web/Mobile,Organisateur d'Evenements (MICE),True
+ETU_0252,S,14.97,12.24,9.47,11.53,7.9,13.35,14.97,13.95,11.83,7.25,8.64,0.0,12.72,"Physique, Economie",IA & Data,5,Application Web/Mobile,Consultant en Droit des Affaires,False
+ETU_0253,OSE,11.06,14.76,9.96,9.66,6.05,8.29,9.59,6.17,6.48,10.62,,0.0,9.09,Mathematiques,Cybersecurite,1,Aucun,Controleur de Gestion,True
+ETU_0254,S,7.34,7.93,11.5,11.62,8.36,4.69,10.84,13.99,12.91,10.22,,0.0,9.73,"Physique, Economie",Reseaux Systems,1,Application Web/Mobile,Ingenieur Genie Civil,True
+ETU_0255,C,15.57,5.51,11.47,9.43,12.95,9.85,18.39,8.68,,9.65,,0.0,12.27,Anglais,IA & Data,4,Application Web/Mobile,Directeur de Restauration,False
+ETU_0256,S,12.02,8.41,9.45,13.33,8.45,11.25,12.84,9.97,16.87,8.52,14.33,4.33,11.19,Physique,Reseaux Systems,5,Analyse de Donnees Excel/Python,Ingenieur Genie Civil,True
+ETU_0257,OSE,6.7,10.5,4.57,12.94,10.84,9.32,9.12,13.68,13.57,9.64,,0.0,10.66,"Anglais, Gestion",Finance & Comptabilite,4,Aucun,Developpeur Multimedia / Web,True
+ETU_0258,C,11.96,6.57,12.65,7.46,6.21,17.36,13.96,15.06,,14.06,0.52,0.0,12.6,Algorithmique,Cybersecurite,1,Application Web/Mobile,Controleur de Gestion,True
+ETU_0259,C,7.7,3.57,10.96,7.99,15.77,15.35,13.62,12.08,,10.9,9.98,0.0,11.68,"Anglais, Physique",Reseaux Systems,2,Aucun,Ingenieur Electromecanique,True
+ETU_0260,A1,17.74,15.04,10.84,11.21,10.89,7.71,10.01,14.92,,13.11,,0.0,12.95,"Francais, Physique, Gestion",Developpement Web/Mobile,5,Analyse de Donnees Excel/Python,Administrateur Reseaux & Telecoms,False
+ETU_0261,S,10.42,9.47,7.22,15.15,5.49,11.84,18.58,14.9,10.43,10.58,7.21,0.0,12.79,"Mathematiques, Anglais, Algorithmique",Marketing & Strategie,3,Montage Reseau,Consultant en Developpement,False
+ETU_0262,S,7.7,9.55,6.81,14.23,9.54,16.69,14.43,10.84,11.38,13.33,11.26,1.26,12.33,Anglais,Finance & Comptabilite,2,Application Web/Mobile,Ingenieur Procedes Chimiques,True
+ETU_0263,A2,9.58,7.07,16.25,11.3,12.86,11.31,20.0,13.54,,6.84,11.49,1.49,11.94,"Physique, Algorithmique",Marketing & Strategie,4,Montage Reseau,Conseiller Juridique,True
+ETU_0264,C,8.56,11.03,15.12,9.25,12.07,11.24,14.08,17.28,,12.9,,0.0,12.15,"Anglais, Algorithmique, Francais",Marketing & Strategie,1,Application Web/Mobile,Specialiste IoT / IA materielle,True
+ETU_0265,S,7.41,6.86,10.9,11.13,10.15,11.09,14.81,13.83,11.51,12.58,7.31,0.0,11.73,"Gestion, Francais",Finance & Comptabilite,3,Application Web/Mobile,Ingenieur Electromecanique,True
+ETU_0266,S,6.44,7.81,11.02,10.1,5.67,9.37,9.46,20.0,13.51,8.42,,0.0,11.0,"Physique, Economie",Marketing & Strategie,1,Aucun,Responsable Qualite & Securite Alimentaire,True
+ETU_0267,D,14.38,11.84,10.66,9.31,11.32,8.45,12.24,5.49,,9.59,,0.0,10.13,"Anglais, Economie, Mathematiques",Developpement Web/Mobile,3,Analyse de Donnees Excel/Python,Ingenieur Petrolier,True
+ETU_0268,D,13.84,7.26,11.29,8.47,10.27,4.89,14.0,7.13,,6.77,,0.0,9.38,"Economie, Mathematiques",Marketing & Strategie,2,Application Web/Mobile,Ingenieur Agroalimentaire,True
+ETU_0269,A2,20.0,12.81,13.72,10.8,15.39,13.73,6.82,13.54,,6.35,11.2,1.2,13.63,"Algorithmique, Economie, Francais",Marketing & Strategie,2,Application Web/Mobile,Organisateur d'Evenements (MICE),True
+ETU_0270,A2,17.47,15.06,12.58,14.58,14.59,2.88,8.65,8.53,,12.18,,0.0,12.37,"Anglais, Economie",Finance & Comptabilite,4,Application Web/Mobile,Specialiste Media Numerique & IA,True
+ETU_0271,C,8.13,11.95,9.53,11.44,6.84,11.01,9.4,11.37,,1.49,,0.0,9.59,Anglais,IA & Data,3,Application Web/Mobile,Chef de projet informatique,True
+ETU_0272,L,12.08,11.64,11.52,13.54,7.95,9.4,9.67,12.54,12.65,7.89,9.34,0.0,11.09,Mathematiques,IA & Data,2,Gestion d'un Projet/Club,Directeur de Restauration,True
+ETU_0273,L,7.86,13.47,7.04,9.89,14.97,14.16,11.67,12.86,9.45,8.72,,0.0,10.6,"Physique, Gestion, Francais",Finance & Comptabilite,4,Application Web/Mobile,Manager d'Hotel / Resort,True
+ETU_0274,TECHNIQUE,8.69,15.14,13.39,,,11.05,6.05,,,11.24,12.68,2.68,10.74,"Mathematiques, Gestion, Anglais",IA & Data,3,Montage Reseau,Ingenieur Electromecanique,True
+ETU_0275,A1,16.0,13.36,10.39,9.37,14.78,7.86,9.31,8.99,,10.14,,0.0,12.27,"Physique, Economie, Algorithmique",Reseaux Systems,3,Application Web/Mobile,Ingenieur Telecom & TIC,True
+ETU_0276,D,13.94,5.6,12.56,9.78,10.79,7.95,16.62,14.14,,7.91,,0.0,11.72,"Gestion, Algorithmique, Anglais",IA & Data,5,Application Web/Mobile,Ingenieur Pharmacologue,True
+ETU_0277,D,5.83,9.38,6.9,10.07,11.58,8.21,9.68,7.21,,14.42,,0.0,8.75,"Economie, Francais, Gestion",Reseaux Systems,5,Analyse de Donnees Excel/Python,Directeur de Restauration,True
+ETU_0278,L,18.29,12.63,9.67,5.98,13.82,5.78,8.54,9.63,14.5,14.06,10.47,0.47,12.37,"Economie, Algorithmique",Developpement Web/Mobile,1,Application Web/Mobile,Manager d'Hotel / Resort,True
+ETU_0279,D,7.81,4.79,10.69,8.03,12.33,9.9,5.74,7.07,,7.59,,0.0,7.95,"Mathematiques, Algorithmique, Anglais",Marketing & Strategie,3,Montage Reseau,Ingenieur Genie Logiciel,True
+ETU_0280,D,10.77,8.71,3.13,17.65,11.04,11.89,10.3,7.93,,9.85,,0.0,10.46,"Economie, Physique, Francais",Reseaux Systems,3,Analyse de Donnees Excel/Python,Ingenieur en Statistique Appliquee,True
+ETU_0281,S,4.9,13.01,18.88,18.15,8.1,18.37,14.65,15.0,4.58,9.9,,0.0,13.86,"Anglais, Physique",Cybersecurite,4,Aucun,Ingenieur Pharmacologue,True
+ETU_0282,L,10.56,13.32,13.91,8.98,13.06,4.65,7.99,7.75,12.84,8.5,8.83,0.0,11.37,"Francais, Economie, Anglais",Reseaux Systems,2,Aucun,Ingenieur Agroalimentaire,False
+ETU_0283,C,6.37,9.73,12.63,5.06,11.2,13.8,13.62,16.61,,11.67,,0.0,11.55,Mathematiques,Reseaux Systems,3,Montage Reseau,Ingenieur Agronome,True
+ETU_0284,D,15.67,10.44,12.27,10.8,8.0,4.13,8.03,5.63,,16.46,5.89,0.0,8.93,"Gestion, Anglais",Finance & Comptabilite,3,Application Web/Mobile,Ingenieur Agroalimentaire,True
+ETU_0285,OSE,7.59,9.56,5.33,11.28,15.44,14.88,13.09,13.05,18.25,13.45,,0.0,12.91,Economie,IA & Data,1,Montage Reseau,Consultant en Strategie d'Entreprise,True
+ETU_0286,C,13.74,6.78,3.14,9.77,13.7,13.74,10.01,13.81,,12.03,,0.0,11.45,"Algorithmique, Francais, Anglais",Cybersecurite,2,Aucun,Expert en BTP,True
+ETU_0287,S,10.64,15.51,12.54,8.92,8.94,11.83,15.4,11.63,9.01,14.2,,0.0,12.32,"Economie, Anglais",Developpement Web/Mobile,1,Application Web/Mobile,Ingenieur Pharmacologue,True
+ETU_0288,A1,15.51,17.36,13.17,12.1,13.73,3.17,6.48,13.16,,13.5,14.34,4.34,13.54,Economie,Reseaux Systems,3,Montage Reseau,Promoteur Agri-business,False
+ETU_0289,S,7.82,6.55,11.58,6.04,9.05,10.51,15.15,18.9,5.94,4.01,,0.0,11.6,Anglais,Reseaux Systems,4,Analyse de Donnees Excel/Python,Administrateur de Base de Donnees,True
+ETU_0290,S,11.39,8.32,7.69,1.91,9.7,17.82,10.83,8.93,12.02,12.67,9.68,0.0,11.01,Algorithmique,Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Chercheur en Phyto-medicaments,True
+ETU_0291,A2,11.47,15.17,13.18,13.16,11.82,7.79,13.34,7.54,,12.75,18.14,8.14,11.97,"Anglais, Gestion",Reseaux Systems,4,Application Web/Mobile,Chercheur en R&D Alimentaire,False
+ETU_0292,D,10.55,7.93,16.33,11.89,7.46,18.24,11.87,12.87,,9.56,,0.0,12.35,Francais,Cybersecurite,3,Application Web/Mobile,Ingenieur en Statistique Appliquee,True
+ETU_0293,S,11.58,12.81,9.1,13.36,8.59,11.47,8.92,11.99,7.65,9.1,4.49,0.0,10.71,"Francais, Algorithmique",Finance & Comptabilite,4,Gestion d'un Projet/Club,Ingenieur Procedes Chimiques,True
+ETU_0294,C,17.58,13.56,11.7,17.29,15.01,16.71,13.7,14.56,,12.33,20.0,10.0,15.64,"Francais, Economie",Finance & Comptabilite,2,Gestion d'un Projet/Club,Ingenieur Telecom & TIC,True
+ETU_0295,C,16.22,9.98,4.12,7.45,15.25,8.84,17.87,16.77,,9.48,,0.0,12.81,Anglais,IA & Data,1,Analyse de Donnees Excel/Python,Ingenieur Minier,True
+ETU_0296,S,7.62,9.91,5.25,9.29,13.91,11.26,19.22,9.19,9.59,8.2,4.96,0.0,11.36,Anglais,Marketing & Strategie,2,Aucun,Ingenieur en Automatisme & Robotique,True
+ETU_0297,S,9.73,12.51,14.69,12.06,12.83,12.98,16.48,11.76,11.68,19.49,13.16,3.16,13.58,Gestion,Marketing & Strategie,1,Montage Reseau,Responsable Qualite & Securite Alimentaire,True
+ETU_0298,C,9.28,13.2,6.81,12.0,4.54,11.82,12.51,18.52,,9.54,,0.0,11.41,Economie,IA & Data,2,Analyse de Donnees Excel/Python,Conseiller Juridique,True
+ETU_0299,D,2.8,9.28,3.65,8.3,9.48,8.09,10.65,9.67,,9.35,,0.0,8.22,"Gestion, Physique, Economie",Cybersecurite,2,Gestion d'un Projet/Club,Administrateur Reseaux & Telecoms,False
+ETU_0300,OSE,10.64,15.38,10.69,8.16,11.01,12.8,12.38,12.43,7.61,13.2,6.73,0.0,10.7,Gestion,Developpement Web/Mobile,5,Application Web/Mobile,Manager des Ventes,True
+ETU_0301,OSE,10.67,12.83,4.75,16.08,12.82,10.85,16.39,13.82,8.84,10.77,,0.0,11.69,"Algorithmique, Gestion",Reseaux Systems,5,Montage Reseau,Chef de Projet Ecotourisme,True
+ETU_0302,L,7.11,9.16,11.18,11.21,13.72,8.04,8.31,7.06,14.49,7.58,9.14,0.0,10.17,Francais,Developpement Web/Mobile,2,Application Web/Mobile,Agent de Voyages / Tour Operateur,True
+ETU_0303,A1,16.48,13.35,19.36,9.7,3.6,15.6,12.26,12.8,,6.99,10.83,0.83,11.73,"Anglais, Gestion",Finance & Comptabilite,3,Application Web/Mobile,Controleur de Gestion,False
+ETU_0304,C,8.77,14.75,6.18,15.83,13.23,16.96,10.71,13.72,,11.55,12.02,2.02,13.02,"Algorithmique, Physique, Francais",Developpement Web/Mobile,2,Application Web/Mobile,Conseiller Agricole,True
+ETU_0305,A1,11.15,12.78,7.11,14.56,10.6,14.2,13.83,18.72,,12.77,9.58,0.0,12.25,"Economie, Francais",Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Gestionnaire de Reserves / Parcs,True
+ETU_0306,D,14.64,14.13,10.64,12.59,12.35,10.09,5.69,13.89,,15.43,,0.0,11.6,"Gestion, Economie",Reseaux Systems,1,Analyse de Donnees Excel/Python,Ingenieur Electromecanique,False
+ETU_0307,C,6.27,13.07,10.72,11.53,11.51,11.61,8.23,9.84,,10.14,10.09,0.09,10.04,"Economie, Anglais",IA & Data,1,Application Web/Mobile,Ingenieur en Statistique Appliquee,True
+ETU_0308,D,10.0,7.27,15.94,14.0,8.9,11.55,8.13,11.77,,6.52,,0.0,10.37,"Algorithmique, Francais, Physique",Finance & Comptabilite,1,Montage Reseau,Responsable Labo Pharmaceutique,True
+ETU_0309,S,9.94,19.25,6.81,9.26,6.19,16.36,18.57,18.51,14.78,9.81,17.79,7.79,14.86,Anglais,Developpement Web/Mobile,1,Montage Reseau,Consultant IA,True
+ETU_0310,C,2.4,14.19,10.37,13.2,10.67,7.98,4.14,14.13,,9.58,11.13,1.13,8.4,"Mathematiques, Gestion",Cybersecurite,1,Application Web/Mobile,Directeur de Restauration,False
+ETU_0311,A1,15.07,8.96,13.05,17.15,16.07,16.25,11.87,14.59,,7.97,,0.0,14.13,"Algorithmique, Mathematiques",Reseaux Systems,2,Application Web/Mobile,Ingenieur Genie Logiciel,False
+ETU_0312,D,10.23,9.85,13.69,8.81,6.0,13.59,8.43,7.09,,17.85,,0.0,9.91,Mathematiques,Cybersecurite,5,Analyse de Donnees Excel/Python,Analyste Economique,True
+ETU_0313,C,9.87,11.45,9.16,15.76,10.35,11.14,13.97,9.62,,10.21,,0.0,11.69,"Economie, Gestion",IA & Data,1,Application Web/Mobile,Expert en BTP,True
+ETU_0314,D,8.48,10.82,15.59,15.5,10.55,13.97,9.72,8.79,,6.26,13.9,3.9,11.08,"Gestion, Mathematiques",Reseaux Systems,4,Application Web/Mobile,Ingenieur Genie Civil,True
+ETU_0315,D,15.57,13.79,9.88,10.79,10.04,14.45,7.43,7.68,,14.04,10.82,0.82,11.26,"Gestion, Francais, Economie",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Analyste Economique,True
+ETU_0316,D,12.93,13.01,4.44,15.17,19.24,10.66,8.26,20.0,,5.88,,0.0,13.03,"Francais, Algorithmique, Anglais",Reseaux Systems,2,Gestion d'un Projet/Club,Ingenieur Genie Logiciel,True
+ETU_0317,D,10.57,8.48,7.92,4.49,5.7,9.76,15.48,8.63,,7.85,,0.0,9.58,"Algorithmique, Francais",IA & Data,4,Application Web/Mobile,Chercheur en R&D Alimentaire,True
+ETU_0318,C,9.1,7.89,10.13,12.64,10.41,12.85,13.68,11.69,,9.3,,0.0,11.51,"Economie, Gestion, Anglais",Reseaux Systems,4,Analyse de Donnees Excel/Python,Ingenieur Electromecanique,True
+ETU_0319,A1,6.74,20.0,8.34,8.73,10.17,14.8,9.73,11.16,,12.72,8.36,0.0,10.84,Mathematiques,Marketing & Strategie,3,Analyse de Donnees Excel/Python,Guide Ecotouristique,True
+ETU_0320,S,14.29,11.23,8.54,15.78,9.13,13.72,16.6,14.34,11.39,3.59,,0.0,13.09,"Gestion, Physique",Cybersecurite,1,Montage Reseau,Administrateur Reseaux & Telecoms,True
+ETU_0321,S,12.88,5.49,13.65,15.7,6.63,13.13,12.85,12.99,16.91,6.67,,0.0,12.05,Mathematiques,Reseaux Systems,2,Analyse de Donnees Excel/Python,Ingenieur Agronome,True
+ETU_0322,C,9.43,5.28,16.28,12.51,8.62,15.94,17.17,12.51,,9.74,,0.0,12.94,Francais,Marketing & Strategie,2,Gestion d'un Projet/Club,Promoteur Agri-business,True
+ETU_0323,OSE,12.88,10.68,16.09,7.51,20.0,2.13,9.35,4.56,16.98,9.58,,0.0,11.05,Economie,IA & Data,4,Montage Reseau,Manager d'Hotel / Resort,True
+ETU_0324,C,11.83,12.93,17.19,2.89,10.26,17.08,13.13,6.49,,5.98,,0.0,11.95,"Economie, Mathematiques",IA & Data,1,Application Web/Mobile,Promoteur Agri-business,True
+ETU_0325,C,11.65,14.51,14.5,15.86,10.54,14.31,16.98,9.09,,13.32,,0.0,13.88,"Anglais, Physique, Algorithmique",Reseaux Systems,4,Gestion d'un Projet/Club,Comptable / Chef Comptable,True
+ETU_0326,S,6.64,13.37,11.15,9.03,3.83,17.83,9.82,11.73,11.75,6.31,,0.0,11.1,"Algorithmique, Francais, Physique",Finance & Comptabilite,2,Aucun,Ingenieur Telecom & TIC,True
+ETU_0327,OSE,12.64,7.07,5.66,4.21,2.72,8.69,9.45,8.29,14.85,14.8,5.5,0.0,8.87,"Algorithmique, Economie, Francais",Cybersecurite,5,Application Web/Mobile,Responsable Labo Pharmaceutique,False
+ETU_0328,L,12.46,8.92,16.68,12.21,18.3,13.24,6.06,10.84,6.95,4.72,,0.0,12.39,Anglais,Cybersecurite,1,Gestion d'un Projet/Club,Consultant en Droit des Affaires,True
+ETU_0329,D,8.93,5.6,5.18,12.08,14.02,5.0,14.29,10.63,,14.32,19.37,9.37,10.38,"Anglais, Gestion",Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Directeur de Restauration,True
+ETU_0330,C,10.38,11.11,11.24,7.37,12.33,10.89,11.42,13.76,,19.28,,0.0,11.41,Economie,IA & Data,5,Gestion d'un Projet/Club,Actuaire,True
+ETU_0331,D,13.98,4.85,11.39,7.36,8.52,13.46,13.11,8.13,,9.95,,0.0,10.59,"Gestion, Mathematiques, Anglais",Developpement Web/Mobile,1,Montage Reseau,Consultant IA,True
+ETU_0332,A2,11.39,13.0,8.37,12.23,15.5,8.4,14.58,4.67,,5.27,11.54,1.54,11.36,"Physique, Gestion",IA & Data,4,Gestion d'un Projet/Club,Manager des Ventes,True
+ETU_0333,L,11.06,16.5,13.01,4.66,13.63,12.16,17.36,11.93,5.31,5.44,16.03,6.03,11.55,Economie,Cybersecurite,4,Analyse de Donnees Excel/Python,Chef de Produit,False
+ETU_0334,C,5.57,8.93,10.43,13.16,15.33,15.8,17.75,11.01,,14.67,,0.0,13.32,Francais,Reseaux Systems,1,Gestion d'un Projet/Club,Conducteur de Travaux,True
+ETU_0335,TECHNIQUE,14.07,10.89,10.98,,,5.92,8.36,,,7.36,15.32,5.32,9.8,"Anglais, Physique",Reseaux Systems,1,Application Web/Mobile,Responsable de Maintenance Industrielle,True
+ETU_0336,S,5.48,8.47,3.82,8.58,14.35,12.93,9.97,14.18,10.98,17.35,,0.0,11.1,Economie,Finance & Comptabilite,5,Montage Reseau,Administrateur de Base de Donnees,True
+ETU_0337,S,13.81,10.98,6.34,8.41,12.97,17.36,13.36,10.37,14.19,12.95,11.67,1.67,12.72,"Algorithmique, Physique, Francais",Marketing & Strategie,1,Montage Reseau,Specialiste Contentieux & Contrats,False
+ETU_0338,S,13.82,6.82,6.47,10.19,10.61,15.78,15.04,17.88,8.86,8.66,,0.0,13.38,"Economie, Anglais",Marketing & Strategie,5,Application Web/Mobile,Administrateur de Base de Donnees,True
+ETU_0339,D,7.14,9.22,18.86,11.13,9.54,7.58,14.34,13.54,,8.76,9.63,0.0,10.9,"Algorithmique, Economie, Gestion",Developpement Web/Mobile,4,Application Web/Mobile,Analyste Quantitatif (Banques/Assurances),True
+ETU_0340,OSE,12.37,5.82,15.18,15.92,11.62,14.77,10.97,10.17,9.33,9.41,4.81,0.0,12.03,Gestion,Marketing & Strategie,3,Montage Reseau,Chef de Projet Ecotourisme,True
+ETU_0341,A2,15.24,13.35,12.67,8.31,12.01,16.9,8.75,12.18,,10.11,12.8,2.8,12.48,"Gestion, Mathematiques, Physique",Finance & Comptabilite,4,Application Web/Mobile,Specialiste Media Numerique & IA,True
+ETU_0342,TECHNIQUE,7.2,3.19,15.11,,,9.71,10.67,,,13.99,,0.0,9.7,"Anglais, Physique",Finance & Comptabilite,5,Analyse de Donnees Excel/Python,Consultant IA,True
+ETU_0343,L,10.55,8.63,13.91,8.58,18.61,10.62,7.69,6.48,14.31,8.5,,0.0,11.68,Economie,Reseaux Systems,3,Aucun,Juriste d'Entreprise,True
+ETU_0344,L,8.57,13.77,18.68,7.41,10.68,7.45,13.04,12.07,9.95,7.29,4.3,0.0,11.37,Mathematiques,Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Manager d'Hotel / Resort,True
+ETU_0345,D,10.88,12.99,3.77,5.8,9.12,18.33,7.21,7.24,,15.85,,0.0,10.4,"Mathematiques, Francais",Marketing & Strategie,3,Aucun,Ingenieur Systemes Embarques,False
+ETU_0346,A1,16.25,9.77,10.98,13.85,4.86,9.98,5.49,8.83,,9.45,9.57,0.0,10.71,"Anglais, Physique",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Chef de Production Alimentaire,False
+ETU_0347,S,7.69,14.59,13.89,11.51,10.36,12.6,11.88,9.49,15.85,8.68,20.0,10.0,11.59,Gestion,Reseaux Systems,1,Analyse de Donnees Excel/Python,Promoteur Agri-business,True
+ETU_0348,S,12.42,10.2,17.08,12.32,9.35,9.22,14.68,15.99,8.29,11.52,9.55,0.0,12.68,"Algorithmique, Mathematiques, Gestion",IA & Data,1,Application Web/Mobile,Ingenieur Electromecanique,True
+ETU_0349,D,7.71,11.52,12.03,10.29,10.32,10.06,14.11,5.47,,11.44,7.71,0.0,9.97,"Mathematiques, Algorithmique",IA & Data,3,Analyse de Donnees Excel/Python,Architecte / Projeteur,True
+ETU_0350,S,10.79,8.4,6.42,12.58,12.7,16.84,10.43,12.06,11.31,8.74,,0.0,11.79,"Economie, Mathematiques",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Chef de Produit,False
+ETU_0351,S,13.61,16.12,9.8,9.29,9.66,15.51,12.65,13.34,13.41,8.31,,0.0,12.8,"Francais, Mathematiques, Algorithmique",Marketing & Strategie,3,Application Web/Mobile,Ingenieur Systemes Embarques,True
+ETU_0352,OSE,7.86,7.33,7.97,9.28,7.45,8.12,13.58,10.16,11.57,8.57,,0.0,9.08,Gestion,Cybersecurite,2,Gestion d'un Projet/Club,Consultant en Droit des Affaires,True
+ETU_0353,D,1.86,12.44,13.81,8.32,13.78,7.14,8.19,7.79,,13.83,,0.0,8.47,"Anglais, Physique, Mathematiques",Reseaux Systems,3,Analyse de Donnees Excel/Python,Ingenieur Pharmacologue,True
+ETU_0354,S,4.39,7.94,13.57,11.01,15.25,13.31,11.55,14.32,8.93,8.32,,0.0,11.54,"Economie, Algorithmique, Gestion",Finance & Comptabilite,5,Gestion d'un Projet/Club,Chef de Projet Industriel,True
+ETU_0355,C,13.41,20.0,6.87,5.76,13.07,7.27,12.79,19.94,,5.09,,0.0,11.74,"Economie, Gestion",IA & Data,2,Montage Reseau,Chercheur en Phyto-medicaments,True
+ETU_0356,S,10.01,12.1,13.05,13.46,10.06,16.37,6.1,16.18,9.01,12.44,5.8,0.0,12.29,Anglais,Finance & Comptabilite,2,Application Web/Mobile,Actuaire,True
+ETU_0357,C,8.35,12.6,12.95,12.23,10.07,9.48,12.54,17.93,,14.05,2.73,0.0,11.64,"Economie, Francais",Developpement Web/Mobile,5,Montage Reseau,Analyste Economique,True
+ETU_0358,C,9.76,13.08,8.03,11.76,10.79,17.95,10.4,13.04,,8.26,,0.0,12.38,"Anglais, Gestion",Cybersecurite,2,Analyse de Donnees Excel/Python,Responsable de Maintenance Industrielle,True
+ETU_0359,A2,16.04,10.9,9.08,8.13,9.87,12.57,10.49,17.08,,13.07,,0.0,11.87,Gestion,Reseaux Systems,3,Application Web/Mobile,Agent de Voyages / Tour Operateur,True
+ETU_0360,S,16.85,10.28,15.45,13.85,5.61,10.58,11.15,12.18,8.42,10.62,13.94,3.94,11.81,"Anglais, Physique",IA & Data,5,Application Web/Mobile,Chercheur en R&D Alimentaire,True
+ETU_0361,OSE,9.73,7.29,9.26,15.71,10.33,12.81,11.22,11.37,11.51,12.23,12.27,2.27,11.79,"Physique, Anglais, Francais",Reseaux Systems,2,Application Web/Mobile,Actuaire,True
+ETU_0362,C,8.18,11.81,10.72,8.97,15.73,7.47,14.42,13.07,,7.1,15.74,5.74,11.16,"Algorithmique, Gestion",Marketing & Strategie,3,Aucun,Specialiste IoT / IA materielle,True
+ETU_0363,S,6.05,7.35,12.8,9.17,7.64,13.46,9.07,16.29,10.31,10.38,,0.0,11.13,Francais,Marketing & Strategie,2,Aucun,Chercheur en Phyto-medicaments,True
+ETU_0364,D,10.19,4.0,5.55,13.63,4.41,9.81,14.59,12.25,,10.54,,0.0,10.32,Physique,Marketing & Strategie,2,Application Web/Mobile,Chef de Projet Industriel,False
+ETU_0365,C,7.17,12.94,8.69,6.92,11.48,5.48,8.25,12.97,,10.79,9.52,0.0,8.62,"Gestion, Francais, Economie",Finance & Comptabilite,1,Montage Reseau,Ingenieur Systemes Embarques,True
+ETU_0366,OSE,12.76,6.72,12.29,16.72,9.53,6.1,11.14,6.87,5.05,7.93,15.23,5.23,9.74,"Mathematiques, Algorithmique",Marketing & Strategie,1,Gestion d'un Projet/Club,Consultant en Developpement,True
+ETU_0367,S,4.85,10.0,7.36,16.11,10.28,12.11,16.54,13.28,13.92,9.07,15.07,5.07,12.21,Physique,Finance & Comptabilite,1,Montage Reseau,Agent de Voyages / Tour Operateur,False
+ETU_0368,D,13.66,16.05,3.75,18.75,6.87,7.14,6.14,10.5,,6.02,,0.0,9.97,"Economie, Physique, Francais",Finance & Comptabilite,3,Aucun,Consultant en Strategie d'Entreprise,True
+ETU_0369,S,6.45,13.71,12.9,13.03,16.26,16.88,13.03,13.5,12.6,10.98,,0.0,13.32,"Physique, Francais, Algorithmique",Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Promoteur Agri-business,True
+ETU_0370,D,12.97,11.81,15.59,8.43,12.04,5.01,12.1,9.12,,7.83,9.9,0.0,10.08,"Anglais, Physique, Francais",Finance & Comptabilite,3,Montage Reseau,Ingenieur Electromecanique,False
+ETU_0371,C,9.31,7.08,16.79,12.44,7.22,16.82,14.1,14.27,,9.29,,0.0,12.64,Algorithmique,Developpement Web/Mobile,3,Gestion d'un Projet/Club,Designer UI/UX,True
+ETU_0372,TECHNIQUE,9.53,12.2,9.08,,,4.94,3.94,,,11.15,8.12,0.0,7.65,Anglais,Marketing & Strategie,5,Application Web/Mobile,Expert en BTP,True
+ETU_0373,D,7.27,10.27,10.41,11.85,8.64,9.08,12.95,7.67,,4.07,19.52,9.52,9.83,"Gestion, Mathematiques",IA & Data,5,Analyse de Donnees Excel/Python,Conducteur de Travaux,True
+ETU_0374,C,14.21,15.09,13.78,6.59,14.57,13.26,15.9,13.01,,14.65,,0.0,13.71,Gestion,Finance & Comptabilite,5,Montage Reseau,Ingenieur Electronique,True
+ETU_0375,A2,8.67,7.9,9.59,11.38,11.33,7.56,14.14,12.36,,4.53,,0.0,10.05,"Algorithmique, Mathematiques, Physique",Marketing & Strategie,3,Montage Reseau,Gestionnaire de Reserves / Parcs,True
+ETU_0376,TECHNIQUE,13.94,3.6,13.53,,,7.0,7.45,,,7.41,,0.0,8.68,Anglais,Finance & Comptabilite,5,Analyse de Donnees Excel/Python,Responsable de Maintenance Industrielle,True
+ETU_0377,D,16.8,8.85,8.72,7.42,6.32,6.03,13.96,8.65,,8.96,9.56,0.0,9.91,"Algorithmique, Francais",Cybersecurite,4,Application Web/Mobile,Directeur Financier (CFO),True
+ETU_0378,OSE,11.56,9.86,8.41,16.28,10.43,10.8,10.75,18.56,9.74,10.42,7.68,0.0,11.64,Gestion,Cybersecurite,4,Gestion d'un Projet/Club,Consultant en Strategie d'Entreprise,True
+ETU_0379,C,14.71,10.53,10.7,9.57,12.9,12.24,16.43,10.1,,6.65,13.75,3.75,12.82,Algorithmique,Developpement Web/Mobile,3,Montage Reseau,Specialiste Contentieux & Contrats,True
+ETU_0380,D,14.98,2.64,9.8,20.0,12.11,9.77,4.6,16.16,,14.75,,0.0,11.35,"Gestion, Francais",Developpement Web/Mobile,5,Analyse de Donnees Excel/Python,Conseiller Juridique,True
+ETU_0381,A1,15.05,20.0,12.67,16.68,14.51,8.56,7.98,10.47,,6.56,10.31,0.31,14.48,"Algorithmique, Economie",Finance & Comptabilite,5,Gestion d'un Projet/Club,Guide Ecotouristique,True
+ETU_0382,D,8.97,7.8,16.54,5.79,14.17,12.39,18.94,6.58,,2.33,16.02,6.02,11.26,Anglais,Reseaux Systems,3,Gestion d'un Projet/Club,Gestionnaire de Reserves / Parcs,True
+ETU_0383,OSE,12.47,13.82,9.87,10.81,14.73,12.96,11.73,3.56,10.34,7.75,13.84,3.84,11.54,"Francais, Physique, Algorithmique",Cybersecurite,5,Application Web/Mobile,Chef de Projet Ecotourisme,True
+ETU_0384,D,11.15,10.35,7.95,9.84,11.13,7.65,5.33,16.82,,8.28,,0.0,10.07,Algorithmique,Cybersecurite,2,Gestion d'un Projet/Club,Conducteur de Travaux,True
+ETU_0385,C,10.16,7.98,6.56,10.36,5.34,16.34,13.67,14.77,,8.87,,0.0,11.86,Algorithmique,Cybersecurite,4,Analyse de Donnees Excel/Python,Chercheur en R&D Alimentaire,True
+ETU_0386,TECHNIQUE,13.07,7.97,7.35,,,9.08,8.99,,,13.32,,0.0,9.56,"Francais, Mathematiques, Gestion",Cybersecurite,2,Aucun,Manager d'Hotel / Resort,False
+ETU_0387,L,8.87,9.64,13.0,8.98,9.31,10.29,10.35,16.08,7.29,9.04,,0.0,9.95,"Anglais, Physique",Marketing & Strategie,3,Application Web/Mobile,Agent de Voyages / Tour Operateur,True
+ETU_0388,OSE,4.22,14.29,4.07,13.64,9.21,12.96,5.84,14.6,5.37,8.16,17.39,7.39,9.82,"Physique, Gestion",IA & Data,1,Montage Reseau,Responsable Planification,True
+ETU_0389,A1,11.06,13.16,8.92,10.65,10.85,6.42,10.46,10.1,,13.31,,0.0,10.85,Francais,Developpement Web/Mobile,2,Aucun,Gestionnaire de Reserves / Parcs,True
+ETU_0390,OSE,8.94,12.24,17.04,8.87,15.33,13.57,9.57,9.86,10.91,13.37,12.64,2.64,11.84,Physique,Finance & Comptabilite,2,Application Web/Mobile,Ingenieur Procedes Chimiques,False
+ETU_0391,C,9.01,9.51,8.75,9.52,10.49,12.25,10.98,11.25,,10.99,,0.0,10.63,Francais,Cybersecurite,5,Montage Reseau,Controleur de Gestion,True
+ETU_0392,D,9.63,11.31,10.75,11.66,8.66,11.61,10.92,10.95,,10.61,,0.0,10.76,"Economie, Gestion",Cybersecurite,4,Analyse de Donnees Excel/Python,Architecte / Projeteur,True
+ETU_0393,OSE,18.12,16.12,14.78,5.0,7.24,2.5,7.76,13.18,9.05,12.11,4.91,0.0,9.25,Gestion,Reseaux Systems,5,Application Web/Mobile,Guide Ecotouristique,True
+ETU_0394,C,0.75,14.34,10.6,9.6,13.94,18.69,14.96,18.33,,5.06,13.66,3.66,13.14,Physique,Finance & Comptabilite,5,Gestion d'un Projet/Club,Chercheur en R&D Alimentaire,True
+ETU_0395,D,5.04,15.33,13.46,12.28,10.96,17.4,17.91,8.35,,12.64,,0.0,12.74,"Physique, Algorithmique, Anglais",Marketing & Strategie,4,Aucun,Chercheur en R&D Alimentaire,True
+ETU_0396,C,17.06,13.41,12.07,15.23,19.21,10.09,12.51,14.45,,8.88,,0.0,13.47,Francais,Cybersecurite,3,Montage Reseau,Guide Ecotouristique,True
+ETU_0397,OSE,12.72,9.14,3.73,9.98,2.21,11.74,7.07,11.07,15.1,7.18,10.32,0.32,10.05,Physique,Developpement Web/Mobile,1,Application Web/Mobile,Guide Ecotouristique,True
+ETU_0398,D,14.87,16.75,7.33,20.0,4.18,11.1,10.42,9.77,,12.12,7.25,0.0,11.79,"Algorithmique, Mathematiques",Finance & Comptabilite,2,Application Web/Mobile,Chef de Production Alimentaire,True
+ETU_0399,S,5.71,10.88,4.42,11.57,7.88,15.04,15.87,11.67,10.61,11.11,,0.0,11.72,Gestion,Marketing & Strategie,1,Analyse de Donnees Excel/Python,Ingenieur Telecom & TIC,True
+ETU_0400,A1,14.1,11.85,12.7,11.27,10.42,13.52,10.14,10.8,,15.25,,0.0,12.09,"Mathematiques, Anglais",Developpement Web/Mobile,1,Gestion d'un Projet/Club,Directeur de Restauration,True
+ETU_0401,C,13.75,12.69,14.07,17.58,16.45,10.03,8.67,14.48,,5.76,,0.0,12.04,Mathematiques,Finance & Comptabilite,1,Application Web/Mobile,Consultant en Developpement,True
+ETU_0402,OSE,3.76,12.36,5.2,10.08,15.53,8.52,14.64,10.69,12.99,9.06,11.34,1.34,10.35,"Anglais, Algorithmique",Developpement Web/Mobile,1,Application Web/Mobile,Directeur de Restauration,True
+ETU_0403,D,10.3,10.32,11.06,12.82,6.86,16.41,11.36,13.04,,8.3,,0.0,11.89,Anglais,Marketing & Strategie,4,Application Web/Mobile,Designer UI/UX,True
+ETU_0404,S,15.0,15.3,16.27,18.38,14.52,12.31,12.26,12.1,17.45,10.1,,0.0,13.49,"Francais, Economie",Cybersecurite,1,Analyse de Donnees Excel/Python,Responsable Labo Pharmaceutique,True
+ETU_0405,L,16.81,15.26,12.88,10.51,10.56,14.07,12.78,13.42,11.09,9.36,10.73,0.73,13.07,"Mathematiques, Anglais, Algorithmique",Cybersecurite,4,Analyse de Donnees Excel/Python,Manager d'Hotel / Resort,True
+ETU_0406,D,20.0,11.36,4.79,9.29,7.79,13.03,11.82,6.85,,7.58,,0.0,11.13,"Mathematiques, Gestion",Marketing & Strategie,2,Analyse de Donnees Excel/Python,Ingenieur Agronome,True
+ETU_0407,C,9.24,9.95,10.27,5.86,12.96,16.59,11.27,10.06,,7.81,9.17,0.0,11.42,"Mathematiques, Gestion, Anglais",IA & Data,3,Application Web/Mobile,Responsable de Maintenance Industrielle,True
+ETU_0408,C,11.69,11.28,3.69,6.59,15.89,10.72,17.23,14.57,,4.17,10.4,0.4,12.16,"Physique, Anglais",Finance & Comptabilite,5,Montage Reseau,Ingenieur Minier,True
+ETU_0409,L,10.68,20.0,9.71,17.27,11.1,10.26,10.57,7.47,10.8,7.65,6.06,0.0,12.58,"Economie, Physique",Cybersecurite,4,Application Web/Mobile,Consultant en Droit des Affaires,True
+ETU_0410,D,11.23,13.39,15.73,10.37,9.97,12.15,12.78,5.6,,11.54,,0.0,10.89,"Anglais, Gestion",Reseaux Systems,1,Analyse de Donnees Excel/Python,Specialiste Media Numerique & IA,True
+ETU_0411,D,10.5,7.68,12.42,16.34,13.2,15.05,6.83,10.24,,14.07,13.43,3.43,11.49,Anglais,IA & Data,2,Application Web/Mobile,Ingenieur Telecom & TIC,True
+ETU_0412,C,5.43,7.72,12.6,10.92,7.02,13.03,13.72,11.7,,13.05,,0.0,10.89,"Mathematiques, Anglais, Physique",Finance & Comptabilite,3,Montage Reseau,Ingenieur Procedes Chimiques,True
+ETU_0413,C,3.94,14.63,14.18,10.84,9.71,14.7,20.0,8.21,,13.24,7.35,0.0,13.02,Economie,Cybersecurite,2,Application Web/Mobile,Comptable / Chef Comptable,True
+ETU_0414,C,9.58,10.08,7.74,11.15,9.63,13.84,13.03,12.44,,11.47,,0.0,11.69,"Gestion, Algorithmique",Developpement Web/Mobile,1,Aucun,Organisateur d'Evenements (MICE),False
+ETU_0415,C,13.23,9.7,14.59,11.9,11.93,15.28,10.74,10.43,,6.8,7.36,0.0,12.13,"Mathematiques, Gestion",Reseaux Systems,4,Application Web/Mobile,Directeur Financier (CFO),True
+ETU_0416,OSE,13.16,6.37,6.47,17.89,7.49,9.37,9.21,9.03,12.67,13.82,,0.0,11.57,"Physique, Economie, Gestion",Finance & Comptabilite,2,Gestion d'un Projet/Club,Directeur Financier (CFO),True
+ETU_0417,OSE,9.43,13.28,8.7,14.5,7.24,13.49,4.64,6.38,16.28,9.79,,0.0,12.19,"Anglais, Francais, Physique",IA & Data,4,Application Web/Mobile,Specialiste Contentieux & Contrats,True
+ETU_0418,C,8.12,7.59,12.35,11.42,14.75,9.41,14.68,13.3,,7.74,,0.0,11.26,"Physique, Anglais, Economie",Reseaux Systems,2,Application Web/Mobile,Ingenieur Pharmacologue,True
+ETU_0419,D,7.69,10.71,13.73,15.68,10.03,5.72,11.33,16.75,,4.82,,0.0,10.85,"Anglais, Gestion, Mathematiques",Finance & Comptabilite,4,Application Web/Mobile,Gestionnaire de Reserves / Parcs,True
+ETU_0420,A1,10.14,12.44,14.77,9.55,16.43,17.59,7.37,6.12,,11.8,9.27,0.0,12.11,"Anglais, Mathematiques",IA & Data,3,Analyse de Donnees Excel/Python,Analyste Economique,True
+ETU_0421,C,3.08,5.81,13.47,15.72,10.63,8.95,14.99,17.29,,13.9,15.73,5.73,11.35,Economie,IA & Data,4,Analyse de Donnees Excel/Python,Conducteur de Travaux,True
+ETU_0422,A2,12.37,11.02,11.57,10.1,14.64,9.59,6.51,10.57,,7.82,,0.0,10.99,Physique,Reseaux Systems,2,Application Web/Mobile,Comptable / Chef Comptable,False
+ETU_0423,S,15.68,10.86,10.3,5.05,14.23,12.12,13.6,13.4,2.12,7.66,,0.0,11.88,"Gestion, Physique, Francais",Reseaux Systems,2,Gestion d'un Projet/Club,Ingenieur Agroalimentaire,True
+ETU_0424,C,13.44,10.3,14.45,3.38,9.37,17.51,10.12,16.6,,9.68,,0.0,12.26,"Anglais, Mathematiques",IA & Data,2,Application Web/Mobile,Administrateur Reseaux & Telecoms,True
+ETU_0425,OSE,12.02,11.07,15.73,5.9,11.88,7.69,8.73,7.69,7.94,20.0,,0.0,9.82,"Gestion, Francais, Mathematiques",Developpement Web/Mobile,4,Application Web/Mobile,Ingenieur Minier,False
+ETU_0426,A2,15.53,12.63,11.14,4.01,17.09,12.31,19.83,14.28,,15.19,,0.0,13.19,"Francais, Mathematiques",Marketing & Strategie,1,Application Web/Mobile,Directeur de Restauration,True
+ETU_0427,TECHNIQUE,2.22,6.93,8.55,,,9.38,6.02,,,14.45,,0.0,7.39,"Algorithmique, Mathematiques",IA & Data,1,Application Web/Mobile,Ingenieur Electronique,True
+ETU_0428,S,12.36,10.51,6.47,10.5,12.68,9.93,10.17,12.76,9.2,10.44,,0.0,10.77,"Economie, Francais, Algorithmique",Marketing & Strategie,2,Gestion d'un Projet/Club,Architecte / Projeteur,True
+ETU_0429,TECHNIQUE,8.75,12.4,9.68,,,9.81,11.93,,,8.41,,0.0,10.41,"Gestion, Mathematiques",Marketing & Strategie,1,Analyse de Donnees Excel/Python,Developpeur Web/Mobile,True
+ETU_0430,D,14.65,0.52,12.18,13.99,15.15,6.38,12.57,11.18,,12.01,15.0,5.0,11.0,"Mathematiques, Economie",Reseaux Systems,1,Application Web/Mobile,Responsable Planification,True
+ETU_0431,S,12.52,6.2,12.42,8.19,6.94,11.98,17.59,12.41,18.2,3.28,,0.0,11.93,Francais,IA & Data,2,Analyse de Donnees Excel/Python,Juriste d'Entreprise,False
+ETU_0432,S,9.09,10.51,10.91,4.65,19.99,15.06,14.13,15.35,12.98,10.01,,0.0,13.11,"Physique, Francais",Cybersecurite,2,Montage Reseau,Chef de Produit,False
+ETU_0433,OSE,12.87,9.2,4.25,10.55,15.11,13.59,10.23,14.44,11.17,13.93,14.35,4.35,11.72,Physique,IA & Data,1,Gestion d'un Projet/Club,Directeur Financier (CFO),True
+ETU_0434,S,7.14,14.75,9.3,14.17,12.78,18.64,14.1,13.35,14.34,7.23,,0.0,13.4,Physique,IA & Data,5,Analyse de Donnees Excel/Python,Conseiller Agricole,True
+ETU_0435,C,8.95,8.04,12.74,12.69,16.33,11.89,11.28,5.43,,10.07,,0.0,10.89,"Anglais, Gestion",Marketing & Strategie,3,Montage Reseau,Promoteur Agri-business,True
+ETU_0436,C,5.41,11.44,12.71,13.18,5.49,14.62,14.74,15.34,,7.8,,0.0,11.93,"Economie, Gestion",Finance & Comptabilite,4,Analyse de Donnees Excel/Python,Organisateur d'Evenements (MICE),False
+ETU_0437,A2,5.48,10.0,19.58,4.62,11.5,11.48,13.95,12.76,,18.59,8.4,0.0,10.11,"Physique, Gestion",Marketing & Strategie,4,Application Web/Mobile,Analyste Quantitatif (Banques/Assurances),False
+ETU_0438,C,9.36,0.52,12.41,17.69,11.02,9.25,11.57,12.12,,6.94,,0.0,10.18,Algorithmique,Developpement Web/Mobile,1,Gestion d'un Projet/Club,Consultant en Droit des Affaires,True
+ETU_0439,D,16.48,12.32,11.54,8.87,10.19,8.09,10.28,5.73,,5.54,,0.0,9.81,"Francais, Gestion",Reseaux Systems,1,Montage Reseau,Manager d'Hotel / Resort,True
+ETU_0440,S,15.05,5.81,8.8,5.29,6.56,14.67,9.98,16.84,10.25,10.8,,0.0,11.84,Anglais,Developpement Web/Mobile,3,Montage Reseau,Responsable Qualite & Securite Industrielle,True
+ETU_0441,D,9.53,10.83,11.96,9.92,10.61,12.56,4.77,8.22,,7.54,,0.0,9.26,"Gestion, Francais, Physique",Marketing & Strategie,1,Gestion d'un Projet/Club,Ingenieur Genie Civil,True
+ETU_0442,S,9.15,8.74,15.86,11.68,5.83,15.28,16.23,13.23,12.92,1.77,,0.0,12.39,Economie,IA & Data,2,Application Web/Mobile,Chef de Projet Industriel,True
+ETU_0443,OSE,4.95,9.48,11.75,12.43,9.62,8.26,10.74,6.7,14.35,17.04,16.21,6.21,11.11,"Economie, Gestion, Physique",IA & Data,4,Analyse de Donnees Excel/Python,Manager des Ventes,True
+ETU_0444,S,7.33,15.19,4.34,7.2,13.32,14.05,13.63,17.29,6.97,7.95,,0.0,12.34,"Gestion, Anglais, Physique",Cybersecurite,1,Application Web/Mobile,Developpeur Multimedia / Web,True
+ETU_0445,OSE,7.54,14.28,15.32,11.21,9.76,5.71,9.46,9.99,7.18,10.37,,0.0,9.51,"Gestion, Mathematiques",Finance & Comptabilite,5,Montage Reseau,Organisateur d'Evenements (MICE),True
+ETU_0446,S,6.78,10.99,11.01,5.88,10.22,11.05,3.27,20.0,7.7,7.9,,0.0,10.19,Economie,Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Controleur de Qualite Medicamenteuse,True
+ETU_0447,C,5.79,0.0,10.02,6.5,10.71,8.62,13.75,12.26,,15.76,,0.0,9.3,"Economie, Francais",Finance & Comptabilite,3,Gestion d'un Projet/Club,Developpeur Web/Mobile,True
+ETU_0448,D,17.51,11.28,10.22,7.51,6.38,13.2,12.99,16.0,,12.18,,0.0,12.78,Algorithmique,Reseaux Systems,2,Aucun,Developpeur Multimedia / Web,True
+ETU_0449,L,11.82,14.3,7.24,11.45,11.15,16.84,11.9,8.41,12.48,10.82,4.13,0.0,11.37,"Economie, Gestion, Mathematiques",Cybersecurite,5,Analyse de Donnees Excel/Python,Consultant en Droit des Affaires,True
+ETU_0450,D,10.67,4.27,14.83,7.37,6.67,10.6,9.08,11.38,,12.33,,0.0,9.57,"Francais, Anglais",Reseaux Systems,3,Application Web/Mobile,Chef de projet informatique,True
+ETU_0451,OSE,9.74,12.02,11.08,2.11,8.12,8.82,3.94,6.45,3.57,10.37,,0.0,6.91,"Francais, Physique",IA & Data,2,Gestion d'un Projet/Club,Ingenieur Procedes Chimiques,False
+ETU_0452,OSE,13.37,8.92,11.1,13.31,11.65,3.98,13.94,12.33,12.58,6.33,11.61,1.61,10.62,"Francais, Gestion, Mathematiques",IA & Data,2,Application Web/Mobile,Controleur de Qualite Medicamenteuse,False
+ETU_0453,C,11.48,16.91,5.14,10.07,7.32,15.31,8.65,14.54,,8.29,,0.0,11.54,Mathematiques,Developpement Web/Mobile,5,Application Web/Mobile,Ingenieur Telecom & TIC,True
+ETU_0454,A2,10.8,10.85,15.83,15.76,11.16,10.34,12.21,9.35,,12.08,20.0,10.0,12.38,Economie,IA & Data,3,Montage Reseau,Consultant en Developpement,True
+ETU_0455,A2,10.57,15.63,13.93,14.56,11.69,14.92,4.68,4.82,,14.98,,0.0,11.79,Algorithmique,Reseaux Systems,2,Analyse de Donnees Excel/Python,Developpeur Multimedia / Web,True
+ETU_0456,A1,14.22,15.75,7.22,7.62,11.7,7.66,5.09,11.97,,15.35,,0.0,11.23,"Francais, Anglais",Finance & Comptabilite,1,Application Web/Mobile,Analyste Economique,True
+ETU_0457,D,10.46,11.46,14.99,11.15,14.28,7.29,8.35,3.1,,13.9,13.18,3.18,9.23,"Anglais, Mathematiques, Economie",IA & Data,5,Analyse de Donnees Excel/Python,Promoteur Agri-business,True
+ETU_0458,D,18.0,12.73,9.33,8.05,15.63,6.59,9.76,5.23,,14.66,7.4,0.0,10.31,Economie,Cybersecurite,5,Aucun,Chef de Produit,True
+ETU_0459,D,7.48,8.03,5.78,10.57,9.1,20.0,12.87,9.07,,6.8,,0.0,11.23,Mathematiques,Reseaux Systems,1,Application Web/Mobile,Controleur de Qualite Medicamenteuse,True
+ETU_0460,C,10.44,8.23,6.0,7.88,14.13,15.74,14.01,15.26,,6.54,7.82,0.0,12.33,Mathematiques,Developpement Web/Mobile,5,Analyse de Donnees Excel/Python,Urbaniste,True
+ETU_0461,A1,16.08,11.11,8.44,2.77,18.53,10.89,8.37,9.23,,3.8,,0.0,11.05,"Physique, Algorithmique, Francais",Reseaux Systems,4,Application Web/Mobile,Guide Ecotouristique,True
+ETU_0462,OSE,12.67,9.84,14.11,15.59,8.82,7.97,10.99,13.41,13.29,5.52,18.65,8.65,11.86,"Francais, Physique, Anglais",Cybersecurite,4,Application Web/Mobile,Manager d'Hotel / Resort,True
+ETU_0463,D,7.61,8.77,3.46,5.87,16.83,16.25,10.73,16.32,,9.94,10.03,0.03,11.84,Francais,Developpement Web/Mobile,2,Gestion d'un Projet/Club,Chef d'Exploitation Agricole/Elevage,True
+ETU_0464,C,9.18,4.55,13.75,11.89,7.48,11.76,16.01,12.73,,6.16,10.67,0.67,11.32,"Algorithmique, Economie, Mathematiques",Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Directeur de Restauration,False
+ETU_0465,D,7.74,11.24,5.64,10.09,12.66,6.6,9.84,13.3,,12.56,,0.0,9.93,"Algorithmique, Gestion, Mathematiques",Marketing & Strategie,3,Gestion d'un Projet/Club,Designer UI/UX,True
+ETU_0466,S,6.45,9.85,9.78,5.72,7.25,15.93,14.19,13.81,11.57,10.82,15.97,5.97,12.1,"Gestion, Physique",Reseaux Systems,3,Gestion d'un Projet/Club,Actuaire,True
+ETU_0467,D,4.58,10.14,4.06,11.38,9.42,17.3,11.7,10.4,,4.84,5.95,0.0,10.53,Mathematiques,Developpement Web/Mobile,5,Montage Reseau,Chef de Produit,True
+ETU_0468,OSE,16.96,10.88,16.97,7.2,9.78,10.1,6.85,2.24,13.54,7.25,13.9,3.9,10.91,"Mathematiques, Algorithmique, Economie",IA & Data,1,Aucun,Guide Ecotouristique,True
+ETU_0469,S,7.67,9.66,7.53,12.43,8.97,15.43,11.79,12.97,10.17,14.27,9.3,0.0,11.88,"Gestion, Economie, Francais",Developpement Web/Mobile,1,Aucun,Directeur Financier (CFO),False
+ETU_0470,S,3.97,14.32,10.01,11.79,12.92,12.13,15.05,11.26,11.86,10.57,,0.0,11.68,Francais,Cybersecurite,5,Gestion d'un Projet/Club,Designer UI/UX,True
+ETU_0471,C,12.17,8.48,11.03,5.07,18.25,9.46,12.53,13.4,,17.19,,0.0,11.53,Physique,Cybersecurite,5,Application Web/Mobile,Consultant Environnement & Tourisme,True
+ETU_0472,D,5.86,7.04,13.09,12.37,14.73,4.27,14.22,19.27,,8.92,,0.0,11.26,"Mathematiques, Francais",Reseaux Systems,5,Gestion d'un Projet/Club,Ingenieur Pharmacologue,True
+ETU_0473,D,9.83,3.62,6.75,5.59,14.46,15.56,11.7,9.69,,10.6,,0.0,10.52,Anglais,Reseaux Systems,4,Gestion d'un Projet/Club,Chef de Projet Industriel,False
+ETU_0474,D,14.46,12.82,10.63,16.49,14.11,11.79,3.98,8.04,,14.3,7.56,0.0,10.89,"Gestion, Francais, Algorithmique",Finance & Comptabilite,2,Analyse de Donnees Excel/Python,Administrateur Reseaux & Telecoms,False
+ETU_0475,OSE,7.51,8.9,10.52,5.06,10.99,9.39,7.43,10.66,4.58,10.76,,0.0,7.74,Physique,Developpement Web/Mobile,1,Application Web/Mobile,Ingenieur Genie Civil,False
+ETU_0476,A2,14.41,16.52,16.56,14.56,12.93,10.08,7.2,8.48,,9.41,,0.0,12.53,"Anglais, Economie, Mathematiques",IA & Data,1,Analyse de Donnees Excel/Python,Manager d'Hotel / Resort,True
+ETU_0477,A1,13.49,17.9,11.21,9.87,16.78,16.82,12.16,9.61,,8.84,,0.0,13.53,"Anglais, Mathematiques",Cybersecurite,4,Analyse de Donnees Excel/Python,Chef de Produit,True
+ETU_0478,OSE,4.05,10.16,9.81,8.97,14.17,6.76,11.71,9.16,7.83,19.55,,0.0,9.35,"Francais, Algorithmique",Marketing & Strategie,5,Application Web/Mobile,Consultant en Droit des Affaires,True
+ETU_0479,OSE,11.97,11.27,9.92,10.46,7.08,5.26,13.04,12.93,16.05,7.73,,0.0,10.55,"Gestion, Algorithmique",Cybersecurite,3,Analyse de Donnees Excel/Python,Agent de Voyages / Tour Operateur,True
+ETU_0480,S,12.92,10.67,9.82,6.05,14.3,10.09,9.68,12.3,11.07,7.98,13.83,3.83,10.74,"Francais, Algorithmique, Economie",Developpement Web/Mobile,2,Aucun,Architecte / Projeteur,True
+ETU_0481,D,13.28,9.46,9.59,9.64,16.94,13.64,8.95,6.16,,14.69,,0.0,10.92,"Mathematiques, Anglais",Finance & Comptabilite,1,Montage Reseau,Urbaniste,True
+ETU_0482,C,13.43,14.51,14.96,14.19,11.71,16.77,13.33,15.36,,9.78,,0.0,14.22,"Gestion, Algorithmique, Mathematiques",IA & Data,2,Analyse de Donnees Excel/Python,Chef de Projet (ONG / Entreprises),True
+ETU_0483,S,13.55,11.65,6.58,15.33,17.63,13.94,15.03,14.11,12.36,10.08,,0.0,13.56,"Algorithmique, Economie, Physique",Marketing & Strategie,2,Gestion d'un Projet/Club,Ingenieur en Automatisme & Robotique,True
+ETU_0484,S,13.47,12.77,10.99,12.51,11.36,13.07,14.67,17.84,12.15,11.26,,0.0,13.87,"Algorithmique, Physique",Reseaux Systems,1,Application Web/Mobile,Agent de Voyages / Tour Operateur,False
+ETU_0485,S,11.42,6.95,2.89,5.54,8.04,9.42,12.62,12.11,13.78,7.11,6.25,0.0,9.81,Gestion,Marketing & Strategie,4,Aucun,Ingenieur en Statistique Appliquee,True
+ETU_0486,C,12.75,2.01,13.38,8.23,9.11,10.29,8.88,17.92,,13.28,11.52,1.52,10.3,"Physique, Algorithmique, Francais",Reseaux Systems,3,Analyse de Donnees Excel/Python,Ingenieur Systemes Embarques,True
+ETU_0487,S,13.6,12.67,9.19,8.2,14.94,12.01,14.38,13.99,15.62,13.9,,0.0,13.02,"Economie, Algorithmique",Marketing & Strategie,4,Analyse de Donnees Excel/Python,Responsable Qualite & Securite Alimentaire,True
+ETU_0488,A2,9.11,12.62,14.3,9.45,13.28,11.54,13.36,13.12,,11.43,,0.0,11.56,Mathematiques,Reseaux Systems,4,Analyse de Donnees Excel/Python,Specialiste Media Numerique & IA,True
+ETU_0489,D,9.22,11.47,9.74,9.51,11.24,7.94,9.81,9.78,,9.02,,0.0,9.61,"Anglais, Mathematiques, Gestion",Developpement Web/Mobile,5,Aucun,Responsable de Maintenance Industrielle,False
+ETU_0490,C,11.87,12.24,12.72,11.9,3.45,10.9,13.41,14.96,,13.19,,0.0,11.66,"Economie, Physique",Cybersecurite,5,Application Web/Mobile,Developpeur Web/Mobile,True
+ETU_0491,S,11.83,15.2,11.43,8.23,13.59,9.4,10.26,14.51,12.31,6.14,13.93,3.93,11.44,"Anglais, Physique, Mathematiques",Reseaux Systems,1,Gestion d'un Projet/Club,Ingenieur Systemes Embarques,True
+ETU_0492,D,8.7,8.62,9.29,13.19,8.69,9.54,10.05,10.15,,8.34,,0.0,9.73,"Physique, Anglais, Gestion",Reseaux Systems,4,Analyse de Donnees Excel/Python,Ingenieur en Statistique Appliquee,True
+ETU_0493,S,5.01,7.61,13.98,12.14,8.85,13.68,7.28,7.05,17.42,12.27,20.0,10.0,10.01,"Francais, Anglais, Algorithmique",Marketing & Strategie,5,Analyse de Donnees Excel/Python,Responsable Qualite & Securite Industrielle,True
+ETU_0494,D,10.71,12.43,11.56,9.49,12.87,13.39,9.6,7.18,,7.2,6.51,0.0,10.48,"Economie, Francais, Algorithmique",Reseaux Systems,5,Application Web/Mobile,Manager des Ventes,True
+ETU_0495,C,17.66,9.85,14.25,12.07,7.65,14.34,15.96,11.98,,10.95,,0.0,13.6,"Gestion, Physique, Mathematiques",Developpement Web/Mobile,5,Application Web/Mobile,Ingenieur en Statistique Appliquee,True
+ETU_0496,C,4.35,6.87,13.51,15.15,7.06,10.36,17.72,13.13,,7.37,15.18,5.18,11.48,"Francais, Gestion, Economie",Marketing & Strategie,3,Aucun,Juriste d'Entreprise,True
+ETU_0497,A1,15.76,17.21,14.28,8.52,15.63,6.63,9.72,12.56,,0.0,12.01,2.01,12.89,"Mathematiques, Economie",Finance & Comptabilite,4,Gestion d'un Projet/Club,Chef de Produit,True
+ETU_0498,D,11.61,14.43,7.61,12.56,10.17,12.08,11.6,9.05,,10.13,9.59,0.0,11.21,"Gestion, Mathematiques, Algorithmique",Reseaux Systems,1,Analyse de Donnees Excel/Python,Promoteur Agri-business,True
+ETU_0499,L,12.68,10.88,11.77,8.19,13.58,9.95,12.99,11.91,5.12,7.14,5.65,0.0,10.92,Anglais,Developpement Web/Mobile,5,Montage Reseau,Directeur de Restauration,True
+ETU_0500,A2,9.77,10.26,15.77,14.02,12.6,10.26,12.01,11.84,,14.08,,0.0,11.93,Francais,Finance & Comptabilite,1,Montage Reseau,Ingenieur Genie Civil,False
+ETU_0501,S,15.21,8.23,17.01,11.47,14.95,13.85,11.16,12.71,5.65,10.11,,0.0,12.54,"Physique, Francais, Gestion",Developpement Web/Mobile,4,Aucun,Responsable Marketing / Commercial,False
+ETU_0502,D,9.44,5.3,14.97,10.29,9.82,13.64,11.98,6.55,,10.25,,0.0,10.13,"Anglais, Francais",Finance & Comptabilite,1,Analyse de Donnees Excel/Python,Directeur Financier (CFO),True
+ETU_0503,A1,11.99,14.2,10.64,12.1,11.9,7.36,12.51,15.72,,13.04,12.46,2.46,12.33,"Mathematiques, Algorithmique, Anglais",Cybersecurite,2,Analyse de Donnees Excel/Python,Directeur de Restauration,True
+ETU_0504,S,14.57,13.82,14.4,9.18,7.35,13.46,15.11,13.18,7.04,11.07,,0.0,12.9,"Gestion, Physique",Cybersecurite,2,Aucun,Ingenieur Pharmacologue,True
+ETU_0505,OSE,3.38,5.54,15.59,12.02,7.9,12.03,13.42,10.92,7.95,8.96,,0.0,9.5,"Francais, Physique, Economie",Marketing & Strategie,2,Analyse de Donnees Excel/Python,Conseiller Juridique,True
+ETU_0506,S,11.52,19.52,11.11,13.42,12.33,14.06,12.82,5.09,6.78,11.65,,0.0,11.54,"Gestion, Physique",IA & Data,5,Aucun,Chef de Projet Industriel,True
+ETU_0507,C,0.98,6.18,6.13,14.12,4.47,13.81,13.25,13.78,,15.34,,0.0,10.3,"Mathematiques, Francais, Economie",IA & Data,5,Aucun,Chef de projet informatique,True
+ETU_0508,D,8.97,10.51,15.06,7.75,4.78,10.73,13.53,9.12,,18.84,,0.0,10.45,"Francais, Algorithmique",Developpement Web/Mobile,1,Gestion d'un Projet/Club,Responsable Planification,True
+ETU_0509,D,18.02,8.82,14.7,8.4,14.59,13.32,9.7,7.93,,8.21,,0.0,11.5,"Economie, Mathematiques, Physique",IA & Data,1,Application Web/Mobile,Responsable de Maintenance Industrielle,False
+ETU_0510,L,7.76,12.02,5.95,4.59,8.12,12.68,12.03,13.3,12.63,12.2,11.08,1.08,8.88,"Economie, Mathematiques, Gestion",Developpement Web/Mobile,4,Montage Reseau,Agent de Voyages / Tour Operateur,True
+ETU_0511,C,15.14,7.9,10.99,12.38,10.95,15.82,12.2,15.37,,12.78,15.83,5.83,13.41,"Algorithmique, Anglais, Gestion",IA & Data,1,Aucun,Directeur de Restauration,False
+ETU_0512,C,11.44,11.19,7.12,8.14,9.74,12.99,14.15,10.96,,13.89,,0.0,11.79,"Francais, Anglais",Finance & Comptabilite,2,Application Web/Mobile,Chef de Projet Ecotourisme,True
+ETU_0513,S,5.16,19.15,10.63,11.59,6.09,17.15,17.6,8.38,10.14,9.87,11.1,1.1,12.51,"Algorithmique, Anglais",Developpement Web/Mobile,2,Analyse de Donnees Excel/Python,Conducteur de Travaux,True
+ETU_0514,A2,11.97,12.94,16.37,16.66,18.48,6.01,9.19,8.53,,11.8,7.27,0.0,12.87,Gestion,Marketing & Strategie,2,Aucun,Directeur de Restauration,True
+ETU_0515,C,12.86,8.22,3.97,9.01,11.89,12.11,12.58,16.93,,10.87,,0.0,11.69,Economie,Reseaux Systems,2,Analyse de Donnees Excel/Python,Responsable Marketing / Commercial,True
+ETU_0516,S,11.71,13.7,17.41,8.26,12.63,14.46,13.56,15.32,9.57,11.63,9.51,0.0,13.5,"Algorithmique, Physique, Gestion",Finance & Comptabilite,1,Gestion d'un Projet/Club,Ingenieur Procedes Chimiques,True
+ETU_0517,OSE,6.69,14.27,10.2,10.05,5.12,9.5,7.01,8.88,6.66,8.93,9.38,0.0,8.75,"Gestion, Algorithmique",Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Gestionnaire de Reserves / Parcs,True
+ETU_0518,S,9.21,8.65,12.25,9.31,12.57,11.64,14.99,15.61,11.66,13.71,,0.0,12.68,Gestion,IA & Data,3,Aucun,Ingenieur Procedes Chimiques,True
+ETU_0519,S,9.87,12.54,12.64,10.65,10.86,13.93,17.68,7.49,8.15,13.53,,0.0,12.27,Gestion,Marketing & Strategie,2,Gestion d'un Projet/Club,Data Scientist / Data Analyst,True
+ETU_0520,D,14.39,5.25,9.37,15.17,13.91,11.79,5.23,10.33,,8.44,12.32,2.32,10.49,Gestion,Cybersecurite,1,Analyse de Donnees Excel/Python,Chef de projet informatique,True
+ETU_0521,A1,13.94,14.93,18.06,8.08,15.32,12.98,1.26,7.58,,6.0,,0.0,12.29,"Francais, Anglais",Finance & Comptabilite,2,Gestion d'un Projet/Club,Responsable Marketing / Commercial,True
+ETU_0522,A2,14.34,12.91,11.8,13.22,9.79,7.76,10.92,9.21,,6.62,9.44,0.0,11.18,"Gestion, Mathematiques, Physique",Marketing & Strategie,5,Gestion d'un Projet/Club,Consultant en Droit des Affaires,True
+ETU_0523,C,15.25,11.79,4.52,13.59,12.31,14.87,16.16,13.55,,12.67,,0.0,13.94,"Gestion, Algorithmique, Mathematiques",Cybersecurite,5,Analyse de Donnees Excel/Python,Ingenieur en Automatisme & Robotique,True
+ETU_0524,L,8.26,11.95,15.35,11.82,16.16,9.13,3.65,5.72,12.48,14.22,11.67,1.67,12.12,"Francais, Mathematiques",Marketing & Strategie,1,Gestion d'un Projet/Club,Juriste d'Entreprise,True
+ETU_0525,OSE,7.31,12.27,13.37,9.05,10.21,7.84,10.81,13.89,10.85,14.57,14.81,4.81,10.42,Economie,Cybersecurite,5,Aucun,Controleur de Gestion,True
+ETU_0526,C,9.19,12.56,8.18,7.6,14.76,10.46,16.57,15.26,,10.83,,0.0,12.26,"Gestion, Mathematiques",Reseaux Systems,1,Aucun,Ingenieur Electromecanique,True
+ETU_0527,D,3.88,12.54,8.98,5.57,11.46,5.28,15.03,9.93,,14.68,,0.0,9.37,"Economie, Anglais, Algorithmique",Developpement Web/Mobile,3,Montage Reseau,Chef de Production Alimentaire,True
+ETU_0528,D,4.87,4.83,5.61,11.77,9.24,9.52,7.2,16.33,,17.5,,0.0,9.63,Algorithmique,Cybersecurite,4,Gestion d'un Projet/Club,Ingenieur Minier,True
+ETU_0529,A1,15.7,14.35,17.42,8.7,13.43,13.54,5.46,17.49,,14.63,,0.0,13.35,Economie,Cybersecurite,2,Aucun,Designer UI/UX,True
+ETU_0530,S,13.33,14.81,5.16,8.41,13.37,12.1,11.11,16.56,5.99,9.44,7.17,0.0,12.09,"Gestion, Physique, Economie",Cybersecurite,2,Gestion d'un Projet/Club,Chercheur en R&D Alimentaire,True
+ETU_0531,D,13.71,11.76,10.75,12.45,9.71,8.99,17.53,5.35,,13.07,15.89,5.89,11.57,"Anglais, Gestion",Developpement Web/Mobile,2,Analyse de Donnees Excel/Python,Consultant IA,True
+ETU_0532,D,8.02,9.8,10.72,8.95,5.02,6.53,10.36,13.76,,16.39,6.67,0.0,9.62,"Economie, Francais",Finance & Comptabilite,5,Analyse de Donnees Excel/Python,Ingenieur Electronique,False
+ETU_0533,D,9.31,5.72,5.62,9.93,10.72,9.26,19.11,9.41,,8.57,,0.0,10.69,"Francais, Gestion, Physique",IA & Data,5,Montage Reseau,Ingenieur Petrolier,True
+ETU_0534,D,5.51,12.25,10.95,12.73,8.75,3.94,8.92,11.92,,14.05,6.31,0.0,9.05,Physique,IA & Data,5,Aucun,Responsable Labo Pharmaceutique,True
+ETU_0535,C,11.15,18.91,7.48,17.64,17.52,13.21,12.61,11.42,,10.26,,0.0,13.53,"Physique, Anglais, Algorithmique",Finance & Comptabilite,5,Aucun,Directeur de Restauration,False
+ETU_0536,A1,8.78,13.27,11.78,12.5,19.9,7.61,11.87,10.6,,14.16,13.61,3.61,13.14,Physique,Reseaux Systems,4,Analyse de Donnees Excel/Python,Developpeur Multimedia / Web,True
+ETU_0537,L,16.59,11.86,8.36,9.22,17.93,12.57,14.57,6.24,11.39,10.81,,0.0,12.65,"Mathematiques, Economie, Francais",Finance & Comptabilite,4,Montage Reseau,Manager d'Hotel / Resort,True
+ETU_0538,A2,13.32,12.9,12.34,11.07,12.91,4.64,9.77,10.42,,13.96,,0.0,11.11,"Francais, Mathematiques, Algorithmique",Cybersecurite,4,Application Web/Mobile,Consultant en Droit des Affaires,True
+ETU_0539,D,10.93,10.87,9.28,13.99,9.46,10.42,7.33,2.44,,9.99,,0.0,8.76,"Anglais, Gestion, Physique",Finance & Comptabilite,2,Application Web/Mobile,Responsable Labo Pharmaceutique,True
+ETU_0540,A2,12.17,13.01,8.87,8.88,14.16,6.03,14.55,14.94,,6.14,,0.0,11.26,Anglais,Cybersecurite,1,Application Web/Mobile,Analyste Economique,True
+ETU_0541,D,12.58,8.57,8.66,11.92,15.83,9.8,14.63,5.46,,10.96,8.84,0.0,10.85,Algorithmique,Marketing & Strategie,5,Aucun,Manager des Ventes,True
+ETU_0542,S,11.31,16.85,9.46,12.72,10.6,20.0,4.45,11.35,12.79,7.86,,0.0,11.77,Economie,Finance & Comptabilite,1,Gestion d'un Projet/Club,Specialiste IoT / IA materielle,True
+ETU_0543,A2,8.36,13.61,13.58,16.37,8.31,8.4,13.38,11.67,,11.13,,0.0,11.28,Algorithmique,Marketing & Strategie,3,Montage Reseau,Agent de Voyages / Tour Operateur,True
+ETU_0544,D,7.15,11.86,13.72,9.53,10.35,6.82,5.43,11.16,,10.33,8.56,0.0,8.81,"Gestion, Physique, Anglais",Finance & Comptabilite,5,Montage Reseau,Administrateur de Base de Donnees,True
+ETU_0545,S,9.15,19.22,6.36,11.51,15.44,11.43,12.79,15.38,11.86,12.46,,0.0,12.72,"Economie, Anglais, Gestion",Finance & Comptabilite,4,Analyse de Donnees Excel/Python,Ingenieur Pharmacologue,True
+ETU_0546,S,14.56,12.26,17.28,5.72,3.66,13.29,11.46,12.06,14.93,10.08,,0.0,11.8,"Gestion, Economie, Mathematiques",Marketing & Strategie,2,Gestion d'un Projet/Club,Ingenieur en Statistique Appliquee,True
+ETU_0547,A2,12.91,15.17,13.63,13.72,8.62,10.67,15.15,7.1,,14.42,15.94,5.94,12.25,"Anglais, Gestion, Mathematiques",Cybersecurite,2,Analyse de Donnees Excel/Python,Responsable Marketing / Commercial,True
+ETU_0548,D,14.02,13.4,11.49,8.88,3.25,9.45,12.32,7.92,,6.48,,0.0,9.99,Anglais,Marketing & Strategie,5,Application Web/Mobile,Responsable de Maintenance Industrielle,False
+ETU_0549,OSE,15.81,15.42,8.07,4.66,8.29,13.92,9.14,10.41,8.55,16.03,,0.0,10.47,"Physique, Mathematiques, Francais",Marketing & Strategie,1,Gestion d'un Projet/Club,Directeur Financier (CFO),True
+ETU_0550,S,13.32,6.53,9.69,13.35,13.03,16.2,13.86,11.54,10.29,10.66,4.12,0.0,12.7,Gestion,Marketing & Strategie,1,Analyse de Donnees Excel/Python,Administrateur de Base de Donnees,True
+ETU_0551,A1,16.14,17.29,16.13,17.62,14.23,10.28,4.95,7.76,,9.77,,0.0,14.71,"Economie, Algorithmique",Cybersecurite,4,Analyse de Donnees Excel/Python,Consultant en Developpement,True
+ETU_0552,D,12.79,11.02,8.63,11.99,13.61,14.1,10.55,11.64,,11.51,,0.0,12.04,"Francais, Anglais",Developpement Web/Mobile,4,Application Web/Mobile,Actuaire,True
+ETU_0553,L,16.69,12.35,11.71,12.8,7.41,8.75,9.54,9.24,9.2,8.79,,0.0,11.63,Physique,IA & Data,5,Analyse de Donnees Excel/Python,Conseiller Juridique,True
+ETU_0554,C,13.22,11.39,14.33,11.15,11.16,13.53,15.93,11.79,,5.4,,0.0,12.94,"Francais, Mathematiques, Gestion",Cybersecurite,1,Application Web/Mobile,Developpeur Web/Mobile,True
+ETU_0555,A1,13.52,10.45,12.56,9.07,10.53,14.05,13.24,13.43,,13.39,,0.0,11.57,"Francais, Physique, Algorithmique",Cybersecurite,3,Montage Reseau,Manager des Ventes,True
+ETU_0556,C,7.29,10.62,11.44,8.06,11.75,11.71,12.26,8.95,,7.8,,0.0,10.42,"Physique, Francais, Gestion",Reseaux Systems,3,Application Web/Mobile,Specialiste Contentieux & Contrats,True
+ETU_0557,L,7.96,10.44,10.32,17.42,10.45,10.68,11.8,14.37,10.53,8.71,,0.0,10.9,"Francais, Physique",Cybersecurite,3,Montage Reseau,Agent de Voyages / Tour Operateur,True
+ETU_0558,C,5.03,9.84,13.11,11.05,13.3,17.08,12.34,20.0,,9.29,,0.0,12.74,"Anglais, Algorithmique",Cybersecurite,5,Montage Reseau,Promoteur Agri-business,True
+ETU_0559,OSE,9.76,11.11,17.79,15.26,7.68,11.87,4.05,4.64,8.75,7.44,,0.0,10.88,Mathematiques,Cybersecurite,5,Analyse de Donnees Excel/Python,Auditeur Financier,True
+ETU_0560,L,11.52,11.68,11.91,11.55,10.32,15.98,7.34,8.28,16.69,11.25,,0.0,11.64,"Algorithmique, Gestion",Cybersecurite,1,Application Web/Mobile,Directeur de Restauration,True
+ETU_0561,D,17.3,8.15,10.81,9.52,10.93,12.06,12.02,7.86,,6.57,,0.0,11.05,"Mathematiques, Francais",IA & Data,5,Application Web/Mobile,Ingenieur Systemes Embarques,False
+ETU_0562,TECHNIQUE,6.24,8.74,16.76,,,5.78,8.08,,,7.18,,0.0,8.63,"Mathematiques, Physique, Anglais",Reseaux Systems,4,Application Web/Mobile,Ingenieur Genie Logiciel,True
+ETU_0563,A1,9.55,18.68,8.69,11.49,13.45,10.72,15.69,1.1,,11.94,,0.0,11.94,"Algorithmique, Gestion, Francais",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Guide Ecotouristique,True
+ETU_0564,OSE,9.54,9.27,7.51,13.22,3.84,8.22,9.26,13.81,11.95,8.84,,0.0,9.87,Algorithmique,Cybersecurite,3,Aucun,Manager d'Hotel / Resort,True
+ETU_0565,TECHNIQUE,11.79,19.61,15.08,,,11.32,13.18,,,6.71,,0.0,13.32,"Physique, Francais",Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Specialiste IoT / IA materielle,True
+ETU_0566,OSE,6.84,6.05,10.74,10.31,11.21,10.45,7.07,15.59,17.08,12.41,,0.0,11.18,Physique,Reseaux Systems,2,Analyse de Donnees Excel/Python,Directeur Financier (CFO),True
+ETU_0567,D,12.59,11.07,11.88,15.21,13.74,9.94,11.44,5.44,,16.25,9.53,0.0,11.01,Anglais,Finance & Comptabilite,3,Montage Reseau,Specialiste IoT / IA materielle,False
+ETU_0568,C,7.74,13.84,6.31,7.37,6.64,9.03,13.94,16.98,,9.85,,0.0,10.6,Economie,Reseaux Systems,1,Analyse de Donnees Excel/Python,Chercheur en R&D Alimentaire,True
+ETU_0569,S,9.03,5.26,13.17,15.45,10.57,8.68,12.55,13.95,7.67,12.54,,0.0,11.24,"Gestion, Economie",Finance & Comptabilite,2,Application Web/Mobile,Promoteur Agri-business,True
+ETU_0570,S,7.69,10.62,9.59,7.45,11.06,14.59,12.48,16.29,11.42,6.01,,0.0,12.0,"Physique, Algorithmique",Cybersecurite,4,Aucun,Chercheur en Phyto-medicaments,True
+ETU_0571,OSE,17.6,13.74,9.1,5.13,12.3,9.35,11.67,7.98,9.89,4.55,6.36,0.0,9.84,"Anglais, Mathematiques, Physique",Finance & Comptabilite,3,Montage Reseau,Chef de Projet Ecotourisme,True
+ETU_0572,C,7.51,9.59,11.37,7.22,11.99,13.86,15.84,10.91,,9.07,7.6,0.0,11.78,"Physique, Francais, Anglais",Marketing & Strategie,4,Gestion d'un Projet/Club,Consultant Environnement & Tourisme,True
+ETU_0573,L,17.55,16.4,19.18,11.38,14.8,14.13,9.54,11.14,5.9,10.99,,0.0,14.73,"Economie, Mathematiques",Developpement Web/Mobile,4,Aucun,Juriste d'Entreprise,True
+ETU_0574,A1,14.49,13.6,12.8,7.62,17.87,8.65,6.55,8.92,,3.49,7.16,0.0,12.09,"Gestion, Francais, Physique",Cybersecurite,3,Aucun,Agent de Voyages / Tour Operateur,True
+ETU_0575,A1,11.09,11.0,12.25,16.65,12.52,5.79,11.54,15.08,,14.34,,0.0,12.63,"Economie, Gestion, Mathematiques",IA & Data,4,Application Web/Mobile,Specialiste Contentieux & Contrats,True
+ETU_0576,S,9.21,14.14,9.05,10.73,13.64,10.47,10.14,17.57,8.43,12.92,,0.0,12.07,Anglais,Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Ingenieur Electronique,True
+ETU_0577,C,6.15,7.99,10.91,6.54,14.23,20.0,12.62,11.54,,10.05,8.77,0.0,12.31,"Francais, Gestion",IA & Data,5,Gestion d'un Projet/Club,Conseiller Agricole,True
+ETU_0578,D,13.73,3.89,8.68,9.81,4.0,5.68,10.37,11.42,,7.05,5.31,0.0,8.79,Economie,IA & Data,3,Gestion d'un Projet/Club,Organisateur d'Evenements (MICE),True
+ETU_0579,A2,13.03,7.16,13.72,5.1,14.91,6.35,12.33,9.0,,8.14,,0.0,10.0,"Economie, Francais, Anglais",IA & Data,4,Application Web/Mobile,Chef de projet informatique,False
+ETU_0580,A1,13.63,8.52,10.75,5.04,14.32,13.45,8.91,6.8,,11.58,,0.0,10.46,"Physique, Francais, Gestion",Developpement Web/Mobile,4,Aucun,Manager des Ventes,True
+ETU_0581,A1,9.87,8.01,10.72,3.8,10.35,11.58,10.71,4.29,,14.17,,0.0,8.68,"Mathematiques, Economie, Physique",IA & Data,3,Application Web/Mobile,Chef de Projet (ONG / Entreprises),True
+ETU_0582,L,12.42,12.47,13.58,7.11,11.46,15.99,13.12,11.96,3.72,7.99,,0.0,11.09,"Physique, Gestion, Francais",Reseaux Systems,5,Aucun,Specialiste Contentieux & Contrats,True
+ETU_0583,L,18.22,11.92,17.82,8.54,13.53,12.87,11.38,14.3,9.15,12.86,,0.0,13.82,"Anglais, Algorithmique",Reseaux Systems,4,Analyse de Donnees Excel/Python,Consultant en Droit des Affaires,True
+ETU_0584,A1,7.62,14.26,10.48,8.74,13.97,9.48,9.81,6.89,,9.86,,0.0,10.53,"Gestion, Francais",Marketing & Strategie,2,Montage Reseau,Administrateur de Base de Donnees,False
+ETU_0585,C,14.07,12.13,17.32,8.95,9.37,13.82,12.81,15.0,,8.26,5.42,0.0,12.69,Anglais,IA & Data,4,Analyse de Donnees Excel/Python,Chef de Projet Industriel,True
+ETU_0586,S,11.86,7.66,12.98,8.21,5.53,14.94,5.99,11.8,11.52,13.15,,0.0,10.58,"Physique, Mathematiques",IA & Data,2,Aucun,Specialiste Media Numerique & IA,True
+ETU_0587,S,10.79,11.51,9.79,10.95,12.25,11.32,8.6,7.27,13.61,4.96,6.55,0.0,9.63,"Physique, Algorithmique",Cybersecurite,1,Analyse de Donnees Excel/Python,Responsable de Maintenance Industrielle,True
+ETU_0588,OSE,12.02,4.91,8.23,16.02,13.74,18.63,5.45,14.14,13.14,9.5,,0.0,12.97,"Algorithmique, Physique",Reseaux Systems,5,Analyse de Donnees Excel/Python,Chef de Production Alimentaire,False
+ETU_0589,S,13.22,12.47,8.87,13.18,11.87,11.75,16.88,11.28,13.5,7.97,,0.0,12.54,Gestion,Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Architecte / Projeteur,True
+ETU_0590,S,9.39,7.74,13.08,9.6,13.6,17.13,14.33,15.17,8.37,13.62,11.87,1.87,13.55,"Economie, Anglais, Mathematiques",Cybersecurite,3,Application Web/Mobile,Consultant IA,True
+ETU_0591,C,6.49,8.4,8.28,10.23,11.4,7.83,8.92,8.99,,5.66,,0.0,8.49,"Mathematiques, Gestion",Cybersecurite,2,Aucun,Actuaire,True
+ETU_0592,TECHNIQUE,10.56,17.37,11.67,,,9.23,5.15,,,9.73,11.94,1.94,10.31,Physique,Reseaux Systems,2,Gestion d'un Projet/Club,Architecte / Projeteur,True
+ETU_0593,C,7.02,12.12,10.82,13.13,8.37,16.74,13.08,20.0,,4.85,,0.0,12.74,"Mathematiques, Economie",Developpement Web/Mobile,5,Montage Reseau,Responsable de Maintenance Industrielle,True
+ETU_0594,S,19.0,9.91,9.08,10.42,11.01,12.6,16.5,9.23,8.01,13.21,,0.0,12.57,"Gestion, Economie, Anglais",Finance & Comptabilite,2,Gestion d'un Projet/Club,Ingenieur Minier,True
+ETU_0595,D,11.63,12.56,8.03,10.61,7.37,9.86,8.56,14.61,,17.91,,0.0,11.04,"Anglais, Economie, Physique",Developpement Web/Mobile,3,Montage Reseau,Comptable / Chef Comptable,True
+ETU_0596,D,8.07,14.18,12.27,10.43,7.32,12.08,9.43,9.17,,7.82,15.0,5.0,10.26,"Francais, Algorithmique",Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Consultant en Droit des Affaires,True
+ETU_0597,A2,13.94,10.97,8.11,14.8,13.49,8.68,7.13,11.11,,12.3,,0.0,11.9,"Anglais, Gestion",Cybersecurite,2,Application Web/Mobile,Developpeur Multimedia / Web,True
+ETU_0598,S,11.64,8.76,9.39,14.0,11.33,15.44,16.72,11.92,10.95,9.71,,0.0,13.02,"Anglais, Algorithmique",Developpement Web/Mobile,3,Montage Reseau,Ingenieur Pharmacologue,True
+ETU_0599,A2,16.05,11.56,3.87,6.38,11.67,5.73,6.25,17.68,,10.47,,0.0,10.39,Physique,Finance & Comptabilite,5,Gestion d'un Projet/Club,Specialiste Contentieux & Contrats,True
+ETU_0600,A1,10.78,15.42,17.74,13.71,16.17,10.22,4.4,8.91,,9.59,,0.0,13.21,"Physique, Economie",Cybersecurite,2,Analyse de Donnees Excel/Python,Analyste Economique,True
+ETU_0601,S,8.76,15.67,10.72,11.51,6.08,13.36,17.86,14.79,6.72,7.09,8.03,0.0,12.85,"Anglais, Algorithmique, Francais",Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Ingenieur Procedes Chimiques,True
+ETU_0602,A2,11.34,11.21,17.31,11.5,11.32,9.62,16.26,9.68,,8.09,,0.0,11.53,"Algorithmique, Physique",Reseaux Systems,3,Application Web/Mobile,Consultant en Strategie d'Entreprise,True
+ETU_0603,C,8.1,9.17,9.77,14.95,15.03,12.65,11.61,10.91,,12.92,7.23,0.0,11.67,Mathematiques,Finance & Comptabilite,1,Application Web/Mobile,Chercheur en Phyto-medicaments,True
+ETU_0604,A1,10.49,10.94,12.92,7.45,12.94,15.6,12.32,11.52,,5.88,,0.0,10.83,"Economie, Algorithmique",Marketing & Strategie,1,Application Web/Mobile,Juriste d'Entreprise,True
+ETU_0605,OSE,5.81,7.4,7.52,7.95,8.81,11.35,13.53,14.28,7.57,7.54,,0.0,8.56,"Mathematiques, Physique",Developpement Web/Mobile,2,Montage Reseau,Data Scientist / Data Analyst,True
+ETU_0606,TECHNIQUE,15.49,10.06,9.55,,,7.09,7.23,,,6.91,7.29,0.0,9.24,"Physique, Mathematiques, Anglais",Marketing & Strategie,2,Application Web/Mobile,Expert en BTP,True
+ETU_0607,L,11.4,13.18,10.91,9.45,11.97,10.75,15.21,17.16,12.8,7.07,10.3,0.3,11.55,"Algorithmique, Anglais, Francais",IA & Data,2,Application Web/Mobile,Specialiste Contentieux & Contrats,True
+ETU_0608,S,8.36,12.57,16.54,5.2,8.97,11.96,13.74,8.03,15.26,10.66,,0.0,10.96,Francais,Developpement Web/Mobile,3,Montage Reseau,Ingenieur Agronome,True
+ETU_0609,L,19.44,13.74,8.35,11.05,10.29,7.1,6.78,9.6,17.86,10.82,,0.0,12.61,"Physique, Anglais",Finance & Comptabilite,2,Application Web/Mobile,Agent de Voyages / Tour Operateur,True
+ETU_0610,S,16.91,12.23,7.11,11.37,13.13,11.74,16.77,14.65,2.3,11.55,,0.0,13.21,"Economie, Gestion, Francais",Marketing & Strategie,4,Application Web/Mobile,Responsable Qualite & Securite Industrielle,True
+ETU_0611,S,11.51,11.06,6.07,9.78,11.14,10.13,8.24,16.89,10.68,11.23,15.44,5.44,11.27,Gestion,Cybersecurite,1,Application Web/Mobile,Consultant IA,True
+ETU_0612,A1,15.27,12.66,14.0,11.84,11.98,8.69,11.39,11.73,,8.3,11.77,1.77,12.58,Anglais,IA & Data,4,Aucun,Chercheur en R&D Alimentaire,False
+ETU_0613,D,11.66,12.79,6.36,14.47,14.48,14.77,7.67,13.01,,14.82,9.14,0.0,12.24,"Economie, Francais",Developpement Web/Mobile,1,Montage Reseau,Chef d'Exploitation Agricole/Elevage,True
+ETU_0614,A2,13.33,9.22,14.13,13.8,11.92,13.33,9.99,1.65,,10.32,,0.0,11.41,"Gestion, Mathematiques",Developpement Web/Mobile,1,Aucun,Directeur de Restauration,True
+ETU_0615,D,9.77,11.73,7.88,13.55,11.58,9.31,7.45,5.92,,11.97,5.45,0.0,9.29,"Economie, Algorithmique, Anglais",Cybersecurite,5,Gestion d'un Projet/Club,Urbaniste,True
+ETU_0616,C,16.77,5.11,10.21,10.81,10.38,12.55,18.34,7.16,,12.03,12.92,2.92,12.91,Anglais,IA & Data,5,Analyse de Donnees Excel/Python,Auditeur Financier,True
+ETU_0617,C,10.4,14.72,9.27,14.74,10.56,15.09,18.37,13.0,,14.16,8.55,0.0,14.26,Physique,Finance & Comptabilite,4,Analyse de Donnees Excel/Python,Conducteur de Travaux,True
+ETU_0618,L,14.57,11.37,12.42,5.81,10.45,13.88,10.62,9.16,10.09,12.21,,0.0,11.25,"Algorithmique, Francais",Finance & Comptabilite,2,Montage Reseau,Directeur de Restauration,True
+ETU_0619,A2,16.82,10.35,9.66,12.25,12.59,3.78,7.29,9.86,,9.96,,0.0,10.98,"Anglais, Francais",Finance & Comptabilite,4,Gestion d'un Projet/Club,Juriste d'Entreprise,True
+ETU_0620,C,10.81,16.22,10.36,4.11,11.13,15.96,11.11,12.6,,7.43,8.32,0.0,11.9,"Physique, Mathematiques, Anglais",Cybersecurite,1,Analyse de Donnees Excel/Python,Conseiller Agricole,True
+ETU_0621,A1,11.6,12.9,14.38,9.02,12.19,7.94,14.33,11.59,,11.61,,0.0,11.63,"Anglais, Algorithmique, Francais",Cybersecurite,1,Aucun,Agent de Voyages / Tour Operateur,True
+ETU_0622,C,10.07,10.98,14.74,8.22,9.21,15.8,11.24,13.96,,9.07,10.03,0.03,11.91,"Gestion, Anglais",Finance & Comptabilite,3,Application Web/Mobile,Conseiller Juridique,True
+ETU_0623,L,11.01,12.64,17.1,10.34,14.35,8.44,12.2,16.37,13.98,10.21,,0.0,12.91,"Mathematiques, Economie, Physique",Cybersecurite,5,Gestion d'un Projet/Club,Conducteur de Travaux,False
+ETU_0624,S,12.75,9.16,7.27,9.56,10.23,8.52,16.08,5.2,20.0,15.76,,0.0,10.66,"Algorithmique, Economie",Cybersecurite,5,Aucun,Developpeur Web/Mobile,True
+ETU_0625,L,13.68,12.3,12.73,14.07,12.04,12.18,10.04,7.39,7.12,12.34,,0.0,12.26,"Francais, Gestion",Finance & Comptabilite,4,Gestion d'un Projet/Club,Specialiste Contentieux & Contrats,True
+ETU_0626,A2,16.71,12.23,16.85,10.14,10.42,12.88,9.43,12.67,,0.95,11.02,1.02,11.97,"Economie, Francais, Algorithmique",Cybersecurite,2,Montage Reseau,Manager des Ventes,True
+ETU_0627,A1,13.64,9.73,13.81,16.41,13.19,10.43,13.49,12.34,,6.48,9.18,0.0,12.98,"Gestion, Francais",Marketing & Strategie,3,Analyse de Donnees Excel/Python,Controleur de Qualite Medicamenteuse,False
+ETU_0628,C,17.97,9.32,9.42,9.29,8.24,11.31,11.93,9.4,,7.75,,0.0,11.29,"Mathematiques, Economie, Algorithmique",Marketing & Strategie,5,Gestion d'un Projet/Club,Designer UI/UX,True
+ETU_0629,L,18.85,7.69,9.31,7.69,11.59,9.45,8.94,11.27,10.62,7.97,2.3,0.0,11.05,"Economie, Francais, Algorithmique",Developpement Web/Mobile,2,Analyse de Donnees Excel/Python,Specialiste Contentieux & Contrats,True
+ETU_0630,A2,7.84,12.02,10.84,9.58,13.9,10.34,13.28,9.24,,12.67,,0.0,10.82,"Algorithmique, Francais",Finance & Comptabilite,5,Gestion d'un Projet/Club,Designer UI/UX,True
+ETU_0631,S,14.44,13.32,10.65,11.69,11.63,9.88,16.71,8.49,12.99,11.43,,0.0,12.01,"Economie, Gestion, Algorithmique",Cybersecurite,4,Gestion d'un Projet/Club,Comptable / Chef Comptable,False
+ETU_0632,S,9.5,11.19,10.65,13.0,6.09,15.35,12.59,9.51,11.99,8.9,4.54,0.0,11.4,"Algorithmique, Physique, Economie",Marketing & Strategie,5,Montage Reseau,Ingenieur Genie Logiciel,True
+ETU_0633,S,13.6,17.68,9.07,8.04,18.53,13.13,12.79,7.07,10.38,5.75,2.79,0.0,11.48,"Economie, Anglais",Cybersecurite,2,Analyse de Donnees Excel/Python,Conseiller Agricole,True
+ETU_0634,C,8.38,9.97,14.83,9.66,9.72,20.0,13.67,14.19,,9.76,,0.0,13.27,"Physique, Francais",Reseaux Systems,2,Application Web/Mobile,Conducteur de Travaux,True
+ETU_0635,TECHNIQUE,6.01,6.69,11.12,,,13.46,11.57,,,9.72,,0.0,10.19,"Mathematiques, Economie",Marketing & Strategie,2,Gestion d'un Projet/Club,Ingenieur Petrolier,False
+ETU_0636,S,3.34,14.1,10.96,9.3,8.52,14.43,11.41,11.76,6.13,8.11,4.83,0.0,10.74,Mathematiques,Marketing & Strategie,1,Analyse de Donnees Excel/Python,Conseiller Juridique,False
+ETU_0637,S,13.98,9.29,11.8,9.92,8.4,12.36,14.96,10.72,14.37,8.55,,0.0,11.89,Francais,Marketing & Strategie,4,Analyse de Donnees Excel/Python,Directeur Financier (CFO),False
+ETU_0638,D,2.59,8.6,12.0,5.65,12.58,9.14,13.39,13.86,,4.64,8.46,0.0,9.72,"Mathematiques, Francais, Anglais",IA & Data,2,Gestion d'un Projet/Club,Chef de Produit,True
+ETU_0639,L,8.08,18.48,6.9,9.67,10.2,14.63,10.01,12.46,15.5,6.72,8.89,0.0,10.83,"Physique, Gestion, Economie",Finance & Comptabilite,4,Montage Reseau,Specialiste Contentieux & Contrats,True
+ETU_0640,C,10.55,11.68,9.19,8.82,8.43,13.43,6.35,10.2,,8.31,,0.0,9.84,"Francais, Gestion",Developpement Web/Mobile,4,Montage Reseau,Conseiller Juridique,True
+ETU_0641,S,14.73,9.26,9.76,13.66,7.81,14.71,15.03,14.23,18.54,7.69,,0.0,13.22,"Algorithmique, Physique",Cybersecurite,2,Analyse de Donnees Excel/Python,Ingenieur Pharmacologue,True
+ETU_0642,L,17.61,10.48,14.26,3.83,11.16,10.95,9.16,7.06,8.42,13.36,18.33,8.33,11.86,Economie,Marketing & Strategie,2,Application Web/Mobile,Manager d'Hotel / Resort,True
+ETU_0643,S,13.26,9.3,14.56,11.95,5.33,14.23,6.99,15.64,9.68,17.17,,0.0,12.1,"Economie, Physique, Mathematiques",Cybersecurite,4,Application Web/Mobile,Urbaniste,True
+ETU_0644,D,11.1,6.5,6.35,16.12,14.24,10.49,11.15,9.63,,12.49,,0.0,10.91,"Economie, Mathematiques, Gestion",Cybersecurite,2,Gestion d'un Projet/Club,Ingenieur Procedes Chimiques,True
+ETU_0645,A1,10.97,16.22,14.97,14.32,11.97,12.19,14.66,7.26,,7.04,18.42,8.42,13.2,Algorithmique,Reseaux Systems,4,Analyse de Donnees Excel/Python,Chef de Produit,True
+ETU_0646,TECHNIQUE,16.11,14.81,12.58,,,18.38,12.57,,,10.39,12.01,2.01,14.79,"Mathematiques, Physique, Anglais",IA & Data,5,Application Web/Mobile,Ingenieur Electromecanique,True
+ETU_0647,A2,20.0,17.55,9.59,11.34,15.98,8.32,5.72,10.86,,9.94,7.34,0.0,13.13,Mathematiques,Marketing & Strategie,3,Application Web/Mobile,Manager des Ventes,True
+ETU_0648,D,14.29,10.42,7.55,8.78,11.3,9.62,10.45,16.14,,13.73,6.32,0.0,11.74,"Algorithmique, Mathematiques, Anglais",Marketing & Strategie,5,Analyse de Donnees Excel/Python,Ingenieur Agronome,True
+ETU_0649,S,15.78,0.12,12.28,13.01,14.51,13.31,14.12,16.46,15.72,9.45,,0.0,13.29,"Algorithmique, Economie",IA & Data,5,Gestion d'un Projet/Club,Ingenieur Procedes Chimiques,True
+ETU_0650,C,8.72,13.35,9.19,6.13,4.34,14.95,15.03,16.41,,11.65,0.0,0.0,12.06,Physique,Finance & Comptabilite,4,Analyse de Donnees Excel/Python,Organisateur d'Evenements (MICE),False
+ETU_0651,S,8.74,12.47,2.56,1.17,9.35,15.4,13.24,15.74,6.29,13.59,,0.0,11.78,"Mathematiques, Economie",Cybersecurite,1,Montage Reseau,Architecte / Projeteur,True
+ETU_0652,S,8.48,14.77,10.59,10.97,14.5,12.47,16.25,16.03,9.99,5.61,,0.0,13.03,Algorithmique,Cybersecurite,5,Application Web/Mobile,Developpeur Multimedia / Web,True
+ETU_0653,C,11.05,11.47,14.32,7.83,10.58,12.25,12.03,12.55,,9.81,,0.0,11.46,"Physique, Anglais, Mathematiques",IA & Data,1,Application Web/Mobile,Manager d'Hotel / Resort,False
+ETU_0654,D,11.38,9.96,13.86,11.32,12.37,7.36,10.25,10.73,,7.86,10.93,0.93,10.32,Economie,Developpement Web/Mobile,2,Analyse de Donnees Excel/Python,Developpeur Web/Mobile,True
+ETU_0655,D,10.09,12.01,9.75,14.32,8.14,13.23,6.41,10.87,,3.37,,0.0,10.19,"Physique, Algorithmique",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Administrateur Reseaux & Telecoms,False
+ETU_0656,S,12.88,9.86,12.85,11.37,12.28,16.21,9.71,11.39,18.6,11.23,,0.0,12.38,"Francais, Algorithmique",Marketing & Strategie,3,Gestion d'un Projet/Club,Conducteur de Travaux,True
+ETU_0657,S,15.13,8.57,3.97,7.84,16.55,9.03,13.5,13.6,8.7,8.95,17.68,7.68,11.57,Gestion,Reseaux Systems,5,Analyse de Donnees Excel/Python,Analyste Quantitatif (Banques/Assurances),True
+ETU_0658,S,18.22,15.49,9.7,13.0,14.51,9.05,14.85,17.79,8.54,6.8,12.98,2.98,13.6,"Physique, Anglais",Finance & Comptabilite,3,Gestion d'un Projet/Club,Ingenieur Minier,True
+ETU_0659,L,8.67,13.06,12.93,11.7,18.63,10.87,12.59,7.09,13.19,8.66,9.82,0.0,12.38,Physique,Marketing & Strategie,1,Analyse de Donnees Excel/Python,Consultant en Droit des Affaires,True
+ETU_0660,S,11.2,14.81,12.03,8.53,2.36,12.79,16.58,12.32,10.6,11.97,,0.0,12.3,Francais,Reseaux Systems,4,Gestion d'un Projet/Club,Directeur Financier (CFO),False
+ETU_0661,OSE,6.95,14.33,9.99,9.49,7.61,5.93,11.69,12.69,13.12,10.07,18.72,8.72,10.16,"Physique, Mathematiques, Algorithmique",Developpement Web/Mobile,4,Application Web/Mobile,Comptable / Chef Comptable,True
+ETU_0662,D,9.24,17.61,7.31,9.52,9.14,9.63,9.34,11.48,,4.51,15.15,5.15,10.39,"Gestion, Physique, Mathematiques",Cybersecurite,4,Montage Reseau,Consultant en Developpement,True
+ETU_0663,D,14.27,11.12,16.56,4.59,11.98,8.53,11.95,11.38,,12.28,,0.0,11.06,Gestion,Cybersecurite,4,Analyse de Donnees Excel/Python,Directeur Financier (CFO),True
+ETU_0664,C,13.92,8.78,18.12,9.1,13.67,12.37,14.28,15.88,,8.5,,0.0,12.89,"Economie, Algorithmique, Physique",IA & Data,5,Application Web/Mobile,Directeur de Restauration,False
+ETU_0665,A2,15.36,14.38,19.05,10.65,14.73,5.42,7.61,6.3,,14.96,,0.0,11.73,"Francais, Gestion",Cybersecurite,4,Aucun,Manager des Ventes,True
+ETU_0666,C,1.57,11.53,8.89,11.33,10.14,10.59,17.1,14.12,,4.05,11.31,1.31,10.94,Gestion,Cybersecurite,5,Application Web/Mobile,Consultant IA,True
+ETU_0667,S,15.9,11.51,11.24,3.64,13.42,11.15,14.11,9.27,8.82,11.77,,0.0,11.46,"Algorithmique, Anglais, Economie",Finance & Comptabilite,3,Aucun,Consultant IA,True
+ETU_0668,D,6.72,8.67,5.42,9.08,7.19,12.08,6.37,10.25,,13.43,2.24,0.0,8.86,Gestion,Reseaux Systems,3,Aucun,Ingenieur Genie Logiciel,True
+ETU_0669,C,7.9,8.36,13.26,8.24,13.46,13.56,11.94,15.36,,7.95,,0.0,11.45,"Economie, Gestion",Cybersecurite,4,Montage Reseau,Conseiller Juridique,True
+ETU_0670,S,9.87,12.02,13.36,12.81,4.51,9.03,15.7,11.41,6.83,11.8,8.78,0.0,11.32,"Algorithmique, Mathematiques",Developpement Web/Mobile,5,Gestion d'un Projet/Club,Ingenieur Electromecanique,True
+ETU_0671,TECHNIQUE,7.44,14.94,5.84,,,13.53,9.67,,,8.91,,0.0,10.38,"Algorithmique, Francais",IA & Data,5,Montage Reseau,Ingenieur Agroalimentaire,False
+ETU_0672,C,12.64,3.88,7.86,12.33,3.45,14.0,9.39,10.59,,6.95,,0.0,10.01,Algorithmique,Finance & Comptabilite,2,Application Web/Mobile,Conducteur de Travaux,True
+ETU_0673,TECHNIQUE,10.63,9.17,6.07,,,7.35,14.65,,,5.59,10.72,0.72,9.54,"Economie, Algorithmique",Marketing & Strategie,4,Analyse de Donnees Excel/Python,Architecte / Projeteur,True
+ETU_0674,C,13.53,9.25,14.49,5.31,11.72,20.0,12.98,12.89,,13.02,,0.0,13.54,Economie,Finance & Comptabilite,1,Montage Reseau,Administrateur de Base de Donnees,True
+ETU_0675,A1,12.55,16.34,14.39,6.41,12.58,17.56,10.89,9.35,,12.22,,0.0,12.09,"Algorithmique, Physique, Francais",IA & Data,3,Aucun,Developpeur Multimedia / Web,True
+ETU_0676,A1,15.29,17.34,8.83,3.52,13.74,11.09,6.52,7.14,,7.8,10.75,0.75,11.1,"Economie, Gestion, Francais",Developpement Web/Mobile,4,Application Web/Mobile,Designer UI/UX,True
+ETU_0677,C,15.73,14.31,7.58,14.0,11.02,16.81,10.18,11.62,,12.09,,0.0,13.2,Gestion,Developpement Web/Mobile,5,Application Web/Mobile,Specialiste Contentieux & Contrats,True
+ETU_0678,L,15.41,8.51,13.18,11.55,11.75,16.47,10.68,6.2,7.01,18.49,3.27,0.0,12.19,"Mathematiques, Economie",IA & Data,2,Analyse de Donnees Excel/Python,Organisateur d'Evenements (MICE),True
+ETU_0679,C,9.35,8.48,8.19,11.31,12.17,11.69,17.46,17.44,,4.96,,0.0,12.42,Mathematiques,Developpement Web/Mobile,1,Application Web/Mobile,Data Scientist / Data Analyst,True
+ETU_0680,D,10.03,17.7,9.76,7.8,12.08,3.48,10.78,13.39,,7.18,,0.0,10.12,"Algorithmique, Gestion",Marketing & Strategie,1,Application Web/Mobile,Ingenieur Electromecanique,False
+ETU_0681,S,15.29,13.8,12.06,8.38,15.17,9.43,13.22,16.4,7.97,11.58,,0.0,12.82,"Anglais, Francais",Cybersecurite,1,Gestion d'un Projet/Club,Developpeur Multimedia / Web,True
+ETU_0682,S,12.4,8.2,12.96,5.3,8.08,9.23,12.87,12.08,9.11,13.35,,0.0,10.85,"Algorithmique, Mathematiques",IA & Data,5,Aucun,Administrateur Reseaux & Telecoms,True
+ETU_0683,C,10.82,9.22,6.48,15.59,9.15,7.92,12.69,15.92,,12.77,10.79,0.79,11.1,"Anglais, Physique, Economie",Cybersecurite,1,Aucun,Ingenieur Electromecanique,True
+ETU_0684,S,3.71,14.02,11.16,8.84,8.98,10.0,20.0,16.83,12.61,5.94,,0.0,12.58,"Francais, Physique",Finance & Comptabilite,1,Application Web/Mobile,Administrateur Reseaux & Telecoms,True
+ETU_0685,L,11.65,15.93,16.81,9.29,11.09,7.77,12.75,11.29,10.23,15.03,12.62,2.62,12.85,"Francais, Algorithmique",Marketing & Strategie,1,Application Web/Mobile,Manager d'Hotel / Resort,True
+ETU_0686,TECHNIQUE,2.7,17.13,2.15,,,6.09,4.37,,,11.35,,0.0,6.67,"Algorithmique, Francais, Mathematiques",Developpement Web/Mobile,5,Montage Reseau,Ingenieur Genie Logiciel,True
+ETU_0687,D,11.95,10.39,7.41,16.43,10.7,9.04,9.61,16.17,,13.69,10.35,0.35,11.81,Francais,Marketing & Strategie,4,Analyse de Donnees Excel/Python,Administrateur Reseaux & Telecoms,False
+ETU_0688,S,13.3,7.32,8.36,5.43,5.32,10.74,13.42,10.52,15.74,7.24,,0.0,10.35,"Francais, Economie",Cybersecurite,4,Montage Reseau,Designer UI/UX,True
+ETU_0689,D,6.73,7.15,11.89,5.9,18.74,7.47,8.75,7.68,,13.77,,0.0,8.91,"Mathematiques, Economie",Developpement Web/Mobile,3,Analyse de Donnees Excel/Python,Ingenieur Systemes Embarques,False
+ETU_0690,C,18.07,9.7,7.13,3.78,4.93,13.81,11.9,11.09,,10.83,,0.0,11.29,Algorithmique,Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Chef de Produit,True
+ETU_0691,OSE,12.04,9.42,14.51,10.92,13.7,7.63,8.45,10.84,6.18,9.21,8.99,0.0,9.78,"Mathematiques, Gestion",Marketing & Strategie,2,Analyse de Donnees Excel/Python,Controleur de Gestion,True
+ETU_0692,D,2.31,12.66,14.78,10.32,8.6,8.64,13.75,13.2,,9.73,,0.0,10.3,Mathematiques,Reseaux Systems,1,Application Web/Mobile,Manager des Ventes,True
+ETU_0693,OSE,10.07,13.78,14.84,13.28,7.58,10.18,12.16,11.38,7.89,9.5,13.65,3.65,10.88,Economie,Finance & Comptabilite,1,Application Web/Mobile,Manager d'Hotel / Resort,True
+ETU_0694,C,10.83,10.96,14.1,11.59,9.96,10.4,15.62,16.39,,11.54,,0.0,12.44,Physique,Reseaux Systems,3,Analyse de Donnees Excel/Python,Organisateur d'Evenements (MICE),False
+ETU_0695,TECHNIQUE,8.63,7.27,16.04,,,12.48,15.02,,,6.21,,0.0,11.74,Gestion,Reseaux Systems,1,Aucun,Chef de projet informatique,True
+ETU_0696,S,11.73,14.93,8.11,12.46,11.21,12.95,8.56,13.46,12.85,11.63,,0.0,11.7,Gestion,Marketing & Strategie,4,Analyse de Donnees Excel/Python,Auditeur Financier,False
+ETU_0697,OSE,8.6,11.98,6.02,9.73,7.16,12.08,9.84,11.49,13.21,8.89,,0.0,10.39,"Francais, Gestion",Reseaux Systems,1,Montage Reseau,Chef de Production Alimentaire,False
+ETU_0698,S,6.0,6.41,10.82,9.5,2.56,19.34,7.53,13.59,12.47,7.98,6.72,0.0,10.87,"Anglais, Algorithmique",Reseaux Systems,5,Gestion d'un Projet/Club,Ingenieur en Statistique Appliquee,True
+ETU_0699,OSE,15.17,9.76,8.7,7.8,7.44,8.24,8.43,9.25,9.0,13.16,13.69,3.69,9.51,"Mathematiques, Algorithmique",Marketing & Strategie,4,Gestion d'un Projet/Club,Consultant en Droit des Affaires,True
+ETU_0700,C,14.97,2.82,6.83,6.97,10.31,7.94,16.79,7.52,,14.11,,0.0,10.64,Mathematiques,Reseaux Systems,2,Application Web/Mobile,Chef de Projet Industriel,True
+ETU_0701,S,13.55,6.14,6.5,11.72,9.13,13.21,18.34,11.4,10.71,15.47,,0.0,12.72,"Algorithmique, Francais",Finance & Comptabilite,2,Analyse de Donnees Excel/Python,Ingenieur en Statistique Appliquee,True
+ETU_0702,L,13.81,11.8,12.71,13.13,12.48,6.95,6.36,11.09,8.28,9.07,14.88,4.88,12.01,Anglais,Reseaux Systems,5,Gestion d'un Projet/Club,Consultant en Droit des Affaires,True
+ETU_0703,A1,16.96,13.15,16.06,17.35,13.89,12.1,13.1,7.33,,5.31,11.63,1.63,14.47,"Francais, Mathematiques, Economie",Cybersecurite,1,Analyse de Donnees Excel/Python,Gestionnaire de Reserves / Parcs,True
+ETU_0704,D,12.71,8.74,9.08,10.88,15.48,3.77,14.87,15.08,,8.73,8.22,0.0,11.35,"Physique, Algorithmique",Finance & Comptabilite,2,Montage Reseau,Gestionnaire de Reserves / Parcs,True
+ETU_0705,A2,9.44,13.64,15.62,6.74,15.6,7.26,13.02,9.51,,8.95,,0.0,10.69,"Physique, Francais",Cybersecurite,2,Application Web/Mobile,Ingenieur Genie Logiciel,False
+ETU_0706,C,14.5,11.25,7.94,9.37,13.41,19.65,15.78,16.08,,9.86,8.01,0.0,14.72,"Physique, Mathematiques",Reseaux Systems,3,Analyse de Donnees Excel/Python,Responsable Qualite & Securite Industrielle,True
+ETU_0707,D,8.95,8.38,2.23,11.89,13.86,10.69,8.41,9.34,,3.4,,0.0,9.33,"Economie, Mathematiques, Francais",Finance & Comptabilite,4,Gestion d'un Projet/Club,Responsable Marketing / Commercial,True
+ETU_0708,S,7.65,6.6,13.09,7.06,16.21,20.0,10.8,15.51,12.04,7.04,10.82,0.82,12.93,"Mathematiques, Economie, Gestion",IA & Data,3,Analyse de Donnees Excel/Python,Ingenieur Telecom & TIC,True
+ETU_0709,D,12.03,10.94,6.24,7.72,12.14,8.44,10.01,15.59,,9.27,,0.0,10.84,"Economie, Anglais, Mathematiques",Developpement Web/Mobile,5,Aucun,Chef d'Exploitation Agricole/Elevage,True
+ETU_0710,D,6.79,7.31,12.56,8.71,16.33,12.78,7.98,8.52,,8.66,,0.0,9.71,Mathematiques,Developpement Web/Mobile,1,Montage Reseau,Chef de Production Alimentaire,True
+ETU_0711,C,10.35,11.17,11.47,6.41,10.96,16.49,8.09,12.33,,12.68,5.9,0.0,11.3,Economie,IA & Data,5,Analyse de Donnees Excel/Python,Ingenieur Petrolier,True
+ETU_0712,D,11.31,14.49,5.73,11.9,8.12,9.21,13.81,11.19,,3.38,9.66,0.0,10.82,"Physique, Economie, Francais",Finance & Comptabilite,2,Montage Reseau,Responsable Labo Pharmaceutique,True
+ETU_0713,D,11.59,4.94,13.44,11.2,5.59,3.26,6.56,14.73,,14.33,7.16,0.0,8.88,"Physique, Gestion",IA & Data,5,Application Web/Mobile,Ingenieur Electromecanique,False
+ETU_0714,C,4.36,15.52,14.05,14.27,16.28,8.11,9.83,11.4,,10.86,,0.0,10.55,"Anglais, Gestion",Reseaux Systems,2,Application Web/Mobile,Chef de Projet (ONG / Entreprises),True
+ETU_0715,C,5.58,13.68,12.56,12.45,5.87,13.05,12.33,13.81,,12.35,,0.0,11.31,Francais,Cybersecurite,1,Montage Reseau,Juriste d'Entreprise,True
+ETU_0716,D,8.7,9.52,11.85,11.68,8.0,15.37,9.53,10.71,,3.56,,0.0,10.54,Gestion,Finance & Comptabilite,4,Gestion d'un Projet/Club,Analyste Economique,True
+ETU_0717,S,9.83,11.52,11.64,11.04,12.23,10.11,14.09,13.84,11.31,10.75,13.38,3.38,12.09,"Francais, Economie",IA & Data,2,Gestion d'un Projet/Club,Chercheur en Phyto-medicaments,True
+ETU_0718,A2,6.78,13.41,12.33,11.79,13.03,10.92,8.26,13.94,,8.99,13.57,3.57,11.1,"Gestion, Economie, Mathematiques",Cybersecurite,2,Analyse de Donnees Excel/Python,Agent de Voyages / Tour Operateur,True
+ETU_0719,L,11.71,11.49,17.45,7.62,12.52,8.89,9.11,20.0,4.43,12.75,,0.0,11.89,"Mathematiques, Francais",Cybersecurite,1,Montage Reseau,Conseiller Juridique,True
+ETU_0720,C,19.0,6.53,11.92,8.68,1.48,14.83,13.39,17.54,,11.81,,0.0,12.62,"Mathematiques, Francais, Gestion",IA & Data,1,Analyse de Donnees Excel/Python,Controleur de Gestion,True
+ETU_0721,L,13.32,5.98,14.14,10.94,11.47,15.5,1.32,10.44,14.69,10.95,,0.0,11.26,Physique,Marketing & Strategie,3,Aucun,Directeur de Restauration,True
+ETU_0722,OSE,5.12,5.02,8.15,8.82,8.45,11.47,14.4,9.47,7.65,13.35,,0.0,8.71,Anglais,Cybersecurite,5,Montage Reseau,Data Scientist / Data Analyst,True
+ETU_0723,C,13.35,3.84,7.6,5.39,8.88,14.87,12.77,11.73,,15.05,1.78,0.0,11.33,"Economie, Anglais, Algorithmique",Cybersecurite,2,Application Web/Mobile,Promoteur Agri-business,True
+ETU_0724,C,4.86,7.28,9.98,7.4,7.65,12.45,15.45,12.47,,14.27,,0.0,10.78,"Mathematiques, Algorithmique",Cybersecurite,2,Montage Reseau,Organisateur d'Evenements (MICE),False
+ETU_0725,S,7.01,17.66,7.09,14.29,10.4,10.06,20.0,14.08,11.82,12.37,,0.0,13.17,"Mathematiques, Physique, Algorithmique",Cybersecurite,3,Aucun,Consultant Environnement & Tourisme,False
+ETU_0726,C,12.1,9.42,6.48,14.66,15.53,17.91,8.93,18.22,,9.45,,0.0,13.13,"Anglais, Physique",Marketing & Strategie,2,Application Web/Mobile,Responsable Qualite & Securite Industrielle,True
+ETU_0727,A2,14.56,13.73,11.97,11.14,8.81,10.68,12.18,8.07,,8.85,8.73,0.0,11.25,"Gestion, Algorithmique, Anglais",Cybersecurite,2,Application Web/Mobile,Analyste Economique,True
+ETU_0728,S,8.72,7.88,10.06,9.02,14.73,12.07,11.09,19.33,8.92,11.04,16.85,6.85,12.57,"Gestion, Anglais",IA & Data,1,Application Web/Mobile,Chercheur en Phyto-medicaments,True
+ETU_0729,D,15.1,11.75,3.05,4.02,13.36,8.59,7.04,14.95,,11.65,,0.0,10.46,"Physique, Algorithmique, Gestion",Finance & Comptabilite,4,Application Web/Mobile,Administrateur Reseaux & Telecoms,False
+ETU_0730,D,15.29,9.11,11.55,9.3,12.0,13.01,18.65,8.9,,14.15,12.11,2.11,12.9,Algorithmique,Cybersecurite,5,Aucun,Chef de Produit,True
+ETU_0731,OSE,14.13,0.55,11.87,14.34,11.03,16.31,5.51,16.1,9.95,15.58,,0.0,11.9,"Economie, Francais, Gestion",Reseaux Systems,2,Analyse de Donnees Excel/Python,Chef de projet informatique,False
+ETU_0732,S,8.0,11.26,9.32,12.47,7.67,10.43,17.45,20.0,16.88,10.25,8.66,0.0,13.44,"Physique, Economie, Algorithmique",Reseaux Systems,1,Application Web/Mobile,Responsable Labo Pharmaceutique,True
+ETU_0733,A2,14.53,17.74,14.52,10.76,14.01,16.44,10.04,10.22,,3.27,,0.0,13.06,"Gestion, Anglais, Francais",IA & Data,3,Analyse de Donnees Excel/Python,Chef de Projet Ecotourisme,True
+ETU_0734,S,15.48,10.11,2.21,10.87,12.62,14.39,12.22,7.64,8.23,8.56,,0.0,10.9,"Gestion, Mathematiques",Marketing & Strategie,3,Application Web/Mobile,Consultant en Droit des Affaires,False
+ETU_0735,D,11.25,11.42,8.11,5.77,10.24,16.4,8.89,8.34,,9.9,,0.0,10.48,"Anglais, Physique",Marketing & Strategie,2,Montage Reseau,Conseiller Juridique,True
+ETU_0736,S,16.69,11.52,13.2,11.81,16.51,18.18,9.85,12.99,13.43,7.2,,0.0,13.44,"Mathematiques, Francais, Economie",Reseaux Systems,5,Montage Reseau,Conducteur de Travaux,True
+ETU_0737,L,8.3,10.0,16.76,10.83,15.75,13.57,12.37,11.6,11.33,10.28,,0.0,12.08,"Economie, Anglais, Mathematiques",Reseaux Systems,5,Analyse de Donnees Excel/Python,Agent de Voyages / Tour Operateur,True
+ETU_0738,D,12.19,13.19,20.0,8.04,16.2,10.97,9.85,11.57,,10.94,,0.0,11.82,"Mathematiques, Economie",Reseaux Systems,3,Gestion d'un Projet/Club,Chef de Production Alimentaire,True
+ETU_0739,L,16.29,10.4,12.44,8.24,13.21,10.11,12.78,10.65,9.13,4.21,,0.0,11.6,Anglais,Cybersecurite,2,Application Web/Mobile,Juriste d'Entreprise,True
+ETU_0740,C,3.61,6.6,14.49,12.2,7.1,11.44,17.19,17.11,,10.74,,0.0,11.53,Anglais,Finance & Comptabilite,5,Montage Reseau,Analyste Quantitatif (Banques/Assurances),True
+ETU_0741,C,14.61,13.51,11.75,10.3,11.1,14.83,14.62,8.98,,14.76,,0.0,13.28,"Anglais, Physique, Francais",Marketing & Strategie,3,Analyse de Donnees Excel/Python,Consultant en Strategie d'Entreprise,True
+ETU_0742,C,14.18,10.2,8.89,10.74,8.26,13.56,11.41,15.34,,14.85,,0.0,12.18,"Anglais, Economie",Cybersecurite,3,Application Web/Mobile,Administrateur Reseaux & Telecoms,True
+ETU_0743,C,12.28,13.93,7.45,2.43,9.05,9.98,11.99,19.82,,7.39,10.79,0.79,10.99,"Francais, Anglais, Physique",Reseaux Systems,1,Aucun,Responsable de Maintenance Industrielle,True
+ETU_0744,A2,14.32,13.65,13.2,10.41,14.24,9.0,8.8,15.33,,12.46,,0.0,12.35,Mathematiques,Cybersecurite,3,Application Web/Mobile,Analyste Economique,True
+ETU_0745,S,12.09,6.93,11.76,9.7,11.49,11.33,11.74,17.02,6.82,7.08,,0.0,11.8,Anglais,Marketing & Strategie,1,Analyse de Donnees Excel/Python,Chercheur en Phyto-medicaments,True
+ETU_0746,OSE,7.89,11.96,12.49,13.98,10.05,13.92,3.37,6.8,11.07,11.65,,0.0,11.5,"Francais, Economie, Algorithmique",Reseaux Systems,4,Gestion d'un Projet/Club,Manager des Ventes,True
+ETU_0747,C,9.49,3.96,13.47,8.97,12.52,16.75,14.07,7.39,,3.63,,0.0,11.54,"Gestion, Anglais, Economie",Marketing & Strategie,2,Montage Reseau,Consultant IA,True
+ETU_0748,C,8.15,8.94,11.32,16.63,16.85,13.66,16.08,14.15,,6.74,7.56,0.0,13.23,Francais,Marketing & Strategie,4,Montage Reseau,Ingenieur en Automatisme & Robotique,True
+ETU_0749,S,10.6,10.6,9.85,11.83,11.78,10.94,17.45,13.99,15.08,8.49,3.82,0.0,12.7,"Mathematiques, Physique",Marketing & Strategie,1,Application Web/Mobile,Responsable Qualite & Securite Alimentaire,True
+ETU_0750,TECHNIQUE,11.43,8.41,7.61,,,13.16,9.72,,,10.22,,0.0,10.29,Mathematiques,Reseaux Systems,3,Application Web/Mobile,Ingenieur Procedes Chimiques,False
+ETU_0751,S,13.01,15.23,13.59,9.94,6.57,18.5,12.79,12.08,4.42,11.68,5.89,0.0,13.05,Economie,Cybersecurite,4,Montage Reseau,Architecte / Projeteur,True
+ETU_0752,C,10.87,5.67,12.69,16.73,12.48,15.41,16.11,18.63,,14.73,,0.0,14.12,"Gestion, Francais, Algorithmique",Reseaux Systems,3,Analyse de Donnees Excel/Python,Administrateur Reseaux & Telecoms,True
+ETU_0753,OSE,6.05,8.32,11.52,8.73,8.67,10.21,10.85,11.79,9.47,9.4,,0.0,9.18,"Gestion, Francais, Mathematiques",Reseaux Systems,5,Montage Reseau,Directeur Financier (CFO),True
+ETU_0754,C,12.75,12.27,10.68,11.1,3.9,12.38,11.46,11.52,,12.6,7.56,0.0,11.23,"Mathematiques, Physique, Francais",Developpement Web/Mobile,4,Application Web/Mobile,Juriste d'Entreprise,True
+ETU_0755,C,11.1,6.2,12.0,10.93,15.54,9.02,13.09,16.59,,9.46,7.35,0.0,11.47,"Economie, Mathematiques, Gestion",Finance & Comptabilite,2,Application Web/Mobile,Ingenieur Pharmacologue,True
+ETU_0756,D,11.08,13.07,15.28,11.6,7.38,10.69,16.86,15.22,,13.68,,0.0,12.93,"Mathematiques, Anglais, Algorithmique",Developpement Web/Mobile,1,Application Web/Mobile,Juriste d'Entreprise,True
+ETU_0757,C,13.28,19.2,10.98,11.77,6.22,7.97,11.04,17.81,,11.67,14.28,4.28,11.82,"Francais, Mathematiques",IA & Data,4,Aucun,Ingenieur Genie Civil,True
+ETU_0758,S,13.26,2.7,11.82,8.62,5.31,18.53,13.82,12.62,9.1,5.2,5.78,0.0,12.06,"Physique, Mathematiques, Economie",Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Chef de Projet Industriel,True
+ETU_0759,D,8.42,13.02,11.05,13.98,13.84,11.47,11.86,14.74,,9.07,,0.0,12.15,"Physique, Economie, Mathematiques",Cybersecurite,3,Gestion d'un Projet/Club,Ingenieur Genie Civil,True
+ETU_0760,C,15.94,16.65,15.91,10.61,15.87,18.85,13.72,20.0,,10.39,,0.0,15.79,"Francais, Mathematiques, Gestion",Marketing & Strategie,2,Analyse de Donnees Excel/Python,Architecte / Projeteur,True
+ETU_0761,OSE,2.85,9.57,5.66,10.36,15.07,7.32,8.02,7.53,7.99,12.44,17.07,7.07,9.0,"Physique, Economie, Francais",Finance & Comptabilite,4,Montage Reseau,Controleur de Gestion,True
+ETU_0762,OSE,13.72,11.09,5.89,4.29,2.58,14.11,10.21,12.11,14.47,10.16,17.76,7.76,10.23,Francais,IA & Data,4,Montage Reseau,Organisateur d'Evenements (MICE),True
+ETU_0763,D,12.02,14.15,7.68,9.34,9.57,8.19,9.0,8.18,,10.94,8.65,0.0,9.66,Francais,IA & Data,3,Analyse de Donnees Excel/Python,Administrateur de Base de Donnees,True
+ETU_0764,S,8.95,15.29,10.36,11.06,6.88,14.77,15.76,15.67,6.26,14.0,,0.0,13.3,"Anglais, Mathematiques",IA & Data,4,Aucun,Ingenieur Telecom & TIC,True
+ETU_0765,L,12.39,12.84,11.74,10.82,12.89,7.56,16.39,5.29,13.01,10.15,,0.0,11.89,"Francais, Economie",IA & Data,5,Application Web/Mobile,Organisateur d'Evenements (MICE),True
+ETU_0766,A2,13.9,7.06,12.59,12.47,12.51,8.28,9.06,8.61,,8.27,,0.0,10.9,"Mathematiques, Gestion, Francais",Marketing & Strategie,2,Analyse de Donnees Excel/Python,Designer UI/UX,True
+ETU_0767,C,11.11,10.38,10.1,11.66,12.88,14.33,10.26,14.47,,12.72,9.39,0.0,12.08,"Economie, Physique",Developpement Web/Mobile,4,Application Web/Mobile,Ingenieur Electromecanique,True
+ETU_0768,S,13.11,16.77,14.54,15.16,10.78,12.04,14.94,18.16,16.71,4.0,20.0,10.0,14.36,"Physique, Gestion",Developpement Web/Mobile,2,Gestion d'un Projet/Club,Ingenieur Genie Civil,True
+ETU_0769,D,17.68,15.07,14.54,9.43,11.3,5.89,12.25,11.46,,10.58,,0.0,11.66,"Anglais, Physique, Algorithmique",Finance & Comptabilite,1,Analyse de Donnees Excel/Python,Conseiller Juridique,True
+ETU_0770,S,14.1,11.55,2.67,11.64,15.61,13.45,14.07,16.25,12.84,14.56,,0.0,13.43,"Gestion, Economie, Mathematiques",Marketing & Strategie,4,Gestion d'un Projet/Club,Conseiller Juridique,False
+ETU_0771,OSE,10.43,10.9,11.81,13.89,17.92,11.33,9.01,16.3,14.17,11.09,,0.0,12.93,"Algorithmique, Anglais, Physique",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Ingenieur Electromecanique,False
+ETU_0772,A1,13.71,13.03,18.27,7.64,12.19,7.38,14.55,13.4,,6.03,,0.0,11.96,"Physique, Algorithmique, Gestion",Marketing & Strategie,2,Application Web/Mobile,Chef de Projet (ONG / Entreprises),True
+ETU_0773,A1,16.36,11.54,14.12,11.68,14.58,7.53,11.86,8.81,,13.37,,0.0,13.09,"Algorithmique, Mathematiques, Anglais",Cybersecurite,1,Analyse de Donnees Excel/Python,Administrateur de Base de Donnees,False
+ETU_0774,S,7.43,7.88,8.03,14.67,11.93,13.66,13.41,16.19,6.81,10.68,,0.0,12.35,"Algorithmique, Physique, Mathematiques",Marketing & Strategie,2,Analyse de Donnees Excel/Python,Consultant en Developpement,False
+ETU_0775,D,10.89,8.54,13.36,3.04,11.59,7.34,15.05,11.88,,5.18,,0.0,10.2,Francais,Developpement Web/Mobile,3,Aucun,Administrateur Reseaux & Telecoms,False
+ETU_0776,TECHNIQUE,7.47,11.72,20.0,,,12.93,20.0,,,12.49,15.06,5.06,14.98,Francais,Developpement Web/Mobile,3,Application Web/Mobile,Ingenieur Electronique,True
+ETU_0777,C,14.03,13.36,9.4,10.82,17.21,12.94,13.03,14.08,,11.33,,0.0,13.2,"Gestion, Algorithmique, Anglais",Finance & Comptabilite,2,Application Web/Mobile,Auditeur Financier,True
+ETU_0778,S,7.19,8.99,16.8,15.57,8.6,11.86,13.17,17.22,4.37,8.56,,0.0,12.39,"Anglais, Economie, Mathematiques",Developpement Web/Mobile,2,Gestion d'un Projet/Club,Responsable de Maintenance Industrielle,True
+ETU_0779,D,11.87,13.91,9.25,9.31,7.92,9.97,8.55,15.57,,10.94,,0.0,11.06,"Physique, Economie",Developpement Web/Mobile,3,Analyse de Donnees Excel/Python,Responsable de Maintenance Industrielle,False
+ETU_0780,OSE,2.98,7.17,13.75,11.26,10.57,8.97,13.29,9.95,3.82,4.5,,0.0,8.04,"Anglais, Francais, Physique",Finance & Comptabilite,2,Montage Reseau,Chef de Projet Ecotourisme,True
+ETU_0781,A1,9.19,11.45,17.21,12.53,15.64,8.62,13.39,13.29,,12.32,16.18,6.18,12.95,"Gestion, Francais, Economie",Marketing & Strategie,4,Application Web/Mobile,Developpeur Web/Mobile,False
+ETU_0782,C,7.79,14.64,10.35,10.0,9.93,14.42,9.94,12.95,,11.59,,0.0,11.4,"Physique, Gestion, Mathematiques",Developpement Web/Mobile,2,Application Web/Mobile,Responsable Marketing / Commercial,True
+ETU_0783,S,12.92,5.28,10.22,6.81,14.09,14.62,15.45,11.84,13.11,6.59,,0.0,12.17,"Gestion, Economie, Francais",Developpement Web/Mobile,4,Montage Reseau,Ingenieur Minier,True
+ETU_0784,D,5.7,9.38,5.38,11.51,11.28,5.52,15.01,3.77,,16.02,,0.0,8.7,Mathematiques,Marketing & Strategie,4,Application Web/Mobile,Chercheur en Phyto-medicaments,True
+ETU_0785,OSE,15.31,14.49,2.71,7.74,8.86,9.67,8.79,1.57,11.85,12.4,17.41,7.41,10.31,Anglais,Reseaux Systems,1,Application Web/Mobile,Organisateur d'Evenements (MICE),True
+ETU_0786,C,15.77,11.0,8.16,14.81,11.72,13.96,10.45,14.59,,8.1,,0.0,12.6,"Francais, Anglais, Mathematiques",Cybersecurite,2,Analyse de Donnees Excel/Python,Consultant en Strategie d'Entreprise,True
+ETU_0787,D,11.59,6.55,18.88,13.03,11.16,9.86,9.63,14.59,,8.78,11.37,1.37,11.37,Algorithmique,Developpement Web/Mobile,1,Aucun,Ingenieur Pharmacologue,True
+ETU_0788,D,12.86,8.81,10.6,11.08,9.03,13.19,13.92,8.79,,11.53,,0.0,11.4,"Algorithmique, Mathematiques",Reseaux Systems,1,Gestion d'un Projet/Club,Actuaire,True
+ETU_0789,C,11.17,16.07,9.85,8.37,11.59,14.91,14.82,12.97,,3.66,,0.0,12.77,"Economie, Gestion",Marketing & Strategie,2,Application Web/Mobile,Responsable Marketing / Commercial,True
+ETU_0790,OSE,7.29,7.84,3.1,12.15,7.39,7.99,12.48,7.41,11.83,6.28,10.92,0.92,9.09,"Algorithmique, Anglais, Francais",IA & Data,3,Application Web/Mobile,Directeur de Restauration,True
+ETU_0791,OSE,12.01,6.24,11.45,19.46,10.54,10.15,9.81,12.3,10.19,11.5,10.47,0.47,11.98,"Economie, Algorithmique, Gestion",Finance & Comptabilite,1,Analyse de Donnees Excel/Python,Directeur de Restauration,True
+ETU_0792,C,1.68,10.36,7.97,13.75,7.03,13.72,14.03,13.14,,13.97,,0.0,11.06,"Francais, Algorithmique",IA & Data,3,Gestion d'un Projet/Club,Urbaniste,True
+ETU_0793,S,20.0,8.99,12.57,8.4,11.92,13.12,12.75,11.64,11.02,13.43,,0.0,12.71,"Francais, Mathematiques, Physique",Marketing & Strategie,2,Application Web/Mobile,Promoteur Agri-business,True
+ETU_0794,C,11.26,11.97,13.39,12.83,14.86,11.49,18.41,11.61,,11.72,,0.0,13.52,Economie,IA & Data,4,Gestion d'un Projet/Club,Administrateur de Base de Donnees,True
+ETU_0795,C,9.82,8.53,15.27,14.27,9.27,11.72,5.21,10.27,,6.52,,0.0,9.59,"Mathematiques, Physique, Anglais",Marketing & Strategie,2,Analyse de Donnees Excel/Python,Consultant en Developpement,True
+ETU_0796,A2,10.41,13.04,13.08,8.33,11.89,9.69,13.33,9.98,,13.39,,0.0,10.9,"Francais, Anglais",Finance & Comptabilite,4,Montage Reseau,Organisateur d'Evenements (MICE),True
+ETU_0797,S,12.55,15.29,11.93,7.36,13.27,10.08,12.87,12.67,8.13,18.83,,0.0,12.28,"Gestion, Algorithmique",Reseaux Systems,5,Analyse de Donnees Excel/Python,Administrateur de Base de Donnees,True
+ETU_0798,C,10.25,12.87,14.38,13.32,12.6,15.54,16.67,14.45,,10.36,,0.0,14.04,"Economie, Anglais, Algorithmique",Reseaux Systems,4,Aucun,Chercheur en R&D Alimentaire,True
+ETU_0799,OSE,10.92,10.42,11.7,19.29,11.4,6.06,6.84,9.9,6.14,10.04,,0.0,10.67,"Algorithmique, Gestion, Anglais",Cybersecurite,4,Aucun,Promoteur Agri-business,False
+ETU_0800,L,12.68,12.2,17.99,12.39,17.35,11.39,7.53,8.46,10.86,8.31,,0.0,13.41,Physique,IA & Data,3,Montage Reseau,Juriste d'Entreprise,True
+ETU_0801,D,12.77,6.83,7.05,9.17,6.31,8.21,9.81,10.12,,5.86,,0.0,9.06,"Anglais, Economie",Cybersecurite,3,Application Web/Mobile,Analyste Economique,True
+ETU_0802,OSE,9.64,8.61,13.29,13.34,11.94,1.19,7.76,12.14,16.49,10.45,11.38,1.38,10.76,Anglais,Developpement Web/Mobile,2,Application Web/Mobile,Auditeur Financier,True
+ETU_0803,S,17.07,12.06,13.35,7.46,8.07,13.55,17.14,12.41,5.49,11.89,6.68,0.0,13.16,"Gestion, Anglais, Mathematiques",Cybersecurite,3,Montage Reseau,Ingenieur Minier,True
+ETU_0804,S,11.05,16.88,7.19,16.71,10.61,7.99,12.96,16.38,9.22,5.34,,0.0,11.87,Anglais,Marketing & Strategie,3,Montage Reseau,Ingenieur Pharmacologue,True
+ETU_0805,C,9.92,13.4,4.79,14.28,12.92,6.66,13.55,7.56,,6.28,,0.0,10.36,"Economie, Mathematiques, Gestion",Marketing & Strategie,1,Gestion d'un Projet/Club,Ingenieur Genie Logiciel,True
+ETU_0806,A1,15.88,11.07,10.93,17.06,11.5,3.39,14.22,15.26,,9.67,,0.0,13.11,"Algorithmique, Physique, Anglais",Marketing & Strategie,3,Analyse de Donnees Excel/Python,Consultant Environnement & Tourisme,True
+ETU_0807,OSE,3.17,13.66,15.39,16.62,13.85,8.74,11.09,2.6,12.73,11.02,17.38,7.38,12.05,Economie,Finance & Comptabilite,4,Application Web/Mobile,Specialiste Contentieux & Contrats,True
+ETU_0808,C,11.64,15.26,10.64,11.24,14.64,8.87,15.06,13.47,,12.48,,0.0,12.47,"Physique, Gestion",Finance & Comptabilite,3,Montage Reseau,Data Scientist / Data Analyst,True
+ETU_0809,OSE,8.81,14.35,8.37,11.01,6.16,7.19,10.57,8.06,9.7,14.75,10.5,0.5,9.8,"Physique, Economie, Anglais",Cybersecurite,3,Analyse de Donnees Excel/Python,Organisateur d'Evenements (MICE),True
+ETU_0810,D,11.22,6.35,8.79,11.14,9.76,11.38,12.88,6.45,,10.27,0.0,0.0,10.0,Francais,Finance & Comptabilite,1,Analyse de Donnees Excel/Python,Conseiller Agricole,True
+ETU_0811,S,16.35,14.88,8.42,12.07,10.26,14.21,11.85,20.0,17.03,9.48,,0.0,14.15,"Anglais, Mathematiques",Developpement Web/Mobile,5,Analyse de Donnees Excel/Python,Conducteur de Travaux,True
+ETU_0812,S,10.6,6.36,11.38,18.17,11.86,11.12,17.69,11.22,16.52,6.04,,0.0,12.38,"Physique, Algorithmique, Anglais",Marketing & Strategie,5,Analyse de Donnees Excel/Python,Analyste Quantitatif (Banques/Assurances),True
+ETU_0813,S,15.55,7.6,5.65,8.6,8.53,12.88,12.09,7.48,10.17,11.31,,0.0,10.47,"Anglais, Francais, Physique",IA & Data,2,Application Web/Mobile,Promoteur Agri-business,True
+ETU_0814,S,12.02,9.15,7.12,6.5,9.78,14.44,18.9,14.75,11.17,10.15,,0.0,13.16,"Anglais, Gestion",Reseaux Systems,3,Aucun,Ingenieur en Statistique Appliquee,True
+ETU_0815,S,11.72,9.73,13.79,13.59,10.64,18.28,14.76,14.68,6.29,4.61,,0.0,13.52,"Francais, Physique, Anglais",Reseaux Systems,4,Gestion d'un Projet/Club,Conseiller Agricole,True
+ETU_0816,A2,9.6,9.5,11.01,11.7,14.56,12.79,12.57,7.53,,14.64,14.21,4.21,11.78,"Algorithmique, Anglais, Mathematiques",Finance & Comptabilite,2,Montage Reseau,Responsable Marketing / Commercial,True
+ETU_0817,C,16.36,12.92,10.36,1.96,9.68,13.44,17.89,8.25,,15.96,,0.0,12.94,Anglais,Developpement Web/Mobile,2,Montage Reseau,Developpeur Multimedia / Web,True
+ETU_0818,D,12.03,6.13,10.32,12.01,12.22,9.12,6.97,8.24,,3.93,15.36,5.36,9.29,"Physique, Mathematiques",Reseaux Systems,3,Analyse de Donnees Excel/Python,Chef de Projet Ecotourisme,True
+ETU_0819,A1,10.49,9.21,11.19,11.83,14.04,12.83,7.26,7.78,,12.45,,0.0,11.23,"Algorithmique, Francais, Physique",Cybersecurite,2,Analyse de Donnees Excel/Python,Designer UI/UX,True
+ETU_0820,L,15.32,7.51,14.42,8.49,16.14,6.04,13.79,7.74,11.63,8.87,,0.0,12.03,"Physique, Gestion, Algorithmique",Cybersecurite,5,Gestion d'un Projet/Club,Directeur de Restauration,True
+ETU_0821,A2,6.52,11.54,18.39,12.04,13.5,17.45,2.32,7.65,,9.1,14.43,4.43,11.11,"Francais, Physique",Finance & Comptabilite,5,Analyse de Donnees Excel/Python,Designer UI/UX,True
+ETU_0822,C,15.03,9.95,11.55,16.82,10.05,12.95,17.12,13.54,,11.62,,0.0,13.88,"Economie, Mathematiques",Marketing & Strategie,1,Analyse de Donnees Excel/Python,Promoteur Agri-business,True
+ETU_0823,OSE,13.99,6.76,8.97,4.22,12.14,11.76,8.8,8.13,8.07,12.65,,0.0,9.11,Gestion,Reseaux Systems,5,Application Web/Mobile,Designer UI/UX,True
+ETU_0824,OSE,4.92,11.58,14.42,12.94,13.28,4.26,12.88,7.72,12.83,12.75,,0.0,10.63,"Algorithmique, Gestion, Francais",Cybersecurite,2,Analyse de Donnees Excel/Python,Chef de Projet Ecotourisme,True
+ETU_0825,S,12.56,10.39,11.29,15.34,12.16,14.1,10.63,15.51,11.66,14.99,,0.0,13.1,"Mathematiques, Anglais, Economie",Reseaux Systems,3,Gestion d'un Projet/Club,Ingenieur Agroalimentaire,True
+ETU_0826,L,13.14,7.7,7.78,8.76,10.92,10.52,12.28,6.0,9.9,8.73,19.14,9.14,10.03,Physique,Cybersecurite,5,Aucun,Agent de Voyages / Tour Operateur,True
+ETU_0827,C,8.92,8.34,8.72,6.58,13.67,13.91,16.17,17.03,,12.39,,0.0,12.59,"Anglais, Mathematiques",Finance & Comptabilite,5,Application Web/Mobile,Directeur Financier (CFO),True
+ETU_0828,TECHNIQUE,5.42,7.28,14.22,,,17.07,15.49,,,2.9,15.62,5.62,12.31,"Algorithmique, Economie",Cybersecurite,2,Aucun,Urbaniste,True
+ETU_0829,C,13.41,11.19,6.39,8.42,8.3,15.09,12.21,12.71,,8.39,4.77,0.0,11.86,"Gestion, Physique",Finance & Comptabilite,2,Montage Reseau,Manager d'Hotel / Resort,False
+ETU_0830,OSE,15.79,10.34,6.98,10.45,12.57,8.62,9.02,5.08,7.08,12.06,,0.0,9.89,"Mathematiques, Anglais",Marketing & Strategie,3,Analyse de Donnees Excel/Python,Ingenieur Telecom & TIC,True
+ETU_0831,OSE,15.04,7.73,8.8,10.48,5.82,16.68,10.5,13.39,7.15,12.99,,0.0,10.7,"Mathematiques, Anglais",Cybersecurite,1,Analyse de Donnees Excel/Python,Promoteur Agri-business,False
+ETU_0832,S,12.39,6.43,6.95,12.01,9.7,8.76,14.54,9.68,19.96,2.88,8.43,0.0,10.34,"Mathematiques, Algorithmique",Marketing & Strategie,5,Application Web/Mobile,Ingenieur Agroalimentaire,True
+ETU_0833,D,10.59,11.32,8.36,7.31,7.64,11.65,9.82,17.78,,10.5,2.36,0.0,11.31,"Algorithmique, Anglais",Marketing & Strategie,2,Aucun,Responsable de Maintenance Industrielle,False
+ETU_0834,D,11.66,14.65,10.82,8.13,5.47,8.88,14.83,10.89,,9.87,,0.0,10.89,Francais,Finance & Comptabilite,5,Aucun,Ingenieur Electromecanique,False
+ETU_0835,C,7.04,9.76,12.89,10.97,15.09,10.08,15.0,9.76,,10.83,,0.0,11.37,"Physique, Algorithmique",Marketing & Strategie,4,Application Web/Mobile,Designer UI/UX,True
+ETU_0836,C,13.09,10.65,5.83,6.54,10.56,12.29,9.56,8.42,,7.54,10.9,0.9,10.22,Gestion,Cybersecurite,4,Montage Reseau,Responsable Planification,True
+ETU_0837,D,12.92,11.24,18.0,13.57,6.08,15.43,7.2,8.35,,11.47,,0.0,11.04,"Physique, Francais, Economie",Reseaux Systems,3,Application Web/Mobile,Chercheur en Phyto-medicaments,True
+ETU_0838,S,11.23,12.78,12.83,13.21,9.21,12.06,8.72,15.07,14.29,16.16,13.39,3.39,12.34,"Francais, Algorithmique",Finance & Comptabilite,2,Analyse de Donnees Excel/Python,Responsable de Maintenance Industrielle,True
+ETU_0839,L,13.66,5.75,13.04,2.7,15.2,8.56,2.95,7.65,8.5,14.67,11.79,1.79,10.31,"Gestion, Physique",Marketing & Strategie,1,Aucun,Consultant en Droit des Affaires,True
+ETU_0840,D,14.19,7.19,9.9,13.33,10.59,12.96,19.09,12.43,,7.95,,0.0,13.07,Economie,Developpement Web/Mobile,1,Analyse de Donnees Excel/Python,Chef de Projet (ONG / Entreprises),True
+ETU_0841,L,8.66,10.03,16.52,11.39,18.68,13.8,12.2,12.0,6.34,8.71,,0.0,12.24,Gestion,IA & Data,1,Gestion d'un Projet/Club,Conseiller Juridique,True
+ETU_0842,OSE,11.23,13.61,7.26,9.33,16.73,8.59,16.99,9.04,3.33,9.63,,0.0,9.48,Economie,Reseaux Systems,1,Montage Reseau,Directeur Financier (CFO),True
+ETU_0843,OSE,13.46,12.11,14.14,3.48,14.05,18.81,5.71,10.27,10.63,11.75,,0.0,11.42,"Algorithmique, Mathematiques, Francais",Reseaux Systems,5,Analyse de Donnees Excel/Python,Analyste Economique,True
+ETU_0844,A2,14.28,11.98,15.68,6.8,14.17,7.56,8.71,0.0,,17.82,7.81,0.0,10.37,"Physique, Economie",Finance & Comptabilite,4,Gestion d'un Projet/Club,Developpeur Multimedia / Web,True
+ETU_0845,OSE,15.21,10.6,9.23,14.86,12.13,4.59,7.46,6.43,10.08,13.82,9.48,0.0,10.82,Algorithmique,Marketing & Strategie,4,Application Web/Mobile,Analyste Quantitatif (Banques/Assurances),True
+ETU_0846,OSE,14.69,12.93,11.42,10.49,6.79,2.87,10.9,13.28,10.12,8.63,,0.0,9.55,"Algorithmique, Anglais",Finance & Comptabilite,4,Application Web/Mobile,Guide Ecotouristique,True
+ETU_0847,C,10.42,10.79,10.49,6.0,9.07,14.16,16.41,14.59,,13.58,6.66,0.0,12.57,Gestion,Finance & Comptabilite,2,Aucun,Ingenieur Genie Civil,True
+ETU_0848,S,5.3,11.34,6.56,5.1,10.47,13.99,13.2,14.81,7.73,10.8,14.43,4.43,11.52,"Physique, Gestion, Algorithmique",IA & Data,3,Montage Reseau,Ingenieur Procedes Chimiques,True
+ETU_0849,S,11.18,6.45,9.4,4.18,11.51,14.8,9.4,15.17,8.17,7.86,,0.0,11.15,Anglais,Marketing & Strategie,1,Montage Reseau,Ingenieur Minier,True
+ETU_0850,S,7.09,10.17,10.36,7.6,14.66,16.39,16.59,18.04,11.16,4.7,,0.0,13.55,"Physique, Economie",Finance & Comptabilite,1,Gestion d'un Projet/Club,Designer UI/UX,True
+ETU_0851,D,12.7,11.11,11.34,11.49,7.14,12.86,13.01,6.11,,5.37,,0.0,10.53,"Anglais, Physique",Cybersecurite,1,Aucun,Gestionnaire de Reserves / Parcs,True
+ETU_0852,C,8.3,10.84,2.45,11.09,1.99,16.76,15.07,12.66,,12.47,,0.0,11.83,"Francais, Anglais",Developpement Web/Mobile,3,Application Web/Mobile,Ingenieur Minier,True
+ETU_0853,D,7.08,11.04,10.46,10.93,12.48,9.05,8.33,13.65,,9.35,8.45,0.0,10.18,Economie,Finance & Comptabilite,3,Application Web/Mobile,Chef de Production Alimentaire,True
+ETU_0854,S,6.35,9.6,10.84,15.2,6.65,14.58,13.67,10.81,14.83,13.97,,0.0,11.9,"Algorithmique, Physique",Developpement Web/Mobile,5,Analyse de Donnees Excel/Python,Analyste Economique,False
+ETU_0855,D,15.88,10.3,8.8,15.38,11.21,8.05,13.94,15.36,,14.49,,0.0,12.79,"Physique, Anglais, Francais",Finance & Comptabilite,3,Gestion d'un Projet/Club,Urbaniste,True
+ETU_0856,S,7.48,4.7,12.0,9.51,9.95,15.92,10.51,14.9,17.45,7.06,11.68,1.68,11.75,"Physique, Francais, Economie",IA & Data,4,Application Web/Mobile,Ingenieur Genie Civil,True
+ETU_0857,OSE,10.97,12.84,6.55,11.6,12.84,4.22,6.58,13.61,13.57,5.08,,0.0,10.17,"Physique, Mathematiques, Economie",Cybersecurite,3,Application Web/Mobile,Auditeur Financier,True
+ETU_0858,C,13.28,10.94,13.14,5.82,16.97,14.43,14.9,13.21,,10.57,,0.0,13.22,Mathematiques,Cybersecurite,3,Aucun,Ingenieur en Statistique Appliquee,True
+ETU_0859,A2,12.06,11.94,15.17,9.39,17.18,7.64,11.09,7.78,,11.97,,0.0,11.57,"Mathematiques, Economie",IA & Data,4,Aucun,Responsable Qualite & Securite Alimentaire,False
+ETU_0860,C,10.44,9.36,13.15,12.64,7.44,10.08,9.78,10.86,,13.46,,0.0,10.34,Algorithmique,Reseaux Systems,5,Gestion d'un Projet/Club,Chef de Projet (ONG / Entreprises),True
+ETU_0861,S,11.12,12.17,4.66,10.64,6.14,13.24,12.62,11.98,12.69,10.84,10.25,0.25,11.32,"Physique, Francais",IA & Data,3,Analyse de Donnees Excel/Python,Architecte / Projeteur,True
+ETU_0862,OSE,3.75,14.29,15.13,7.42,9.85,10.56,13.59,16.13,4.6,9.39,,0.0,8.98,"Gestion, Mathematiques",Cybersecurite,1,Aucun,Directeur de Restauration,True
+ETU_0863,L,12.2,11.65,10.65,17.32,12.46,11.26,4.89,8.67,17.1,12.12,10.89,0.89,12.51,"Physique, Francais, Mathematiques",IA & Data,4,Montage Reseau,Ingenieur Agroalimentaire,False
+ETU_0864,S,14.63,14.87,5.94,12.0,16.65,11.57,12.38,13.59,12.93,5.5,,0.0,12.25,"Anglais, Mathematiques",Cybersecurite,4,Application Web/Mobile,Responsable Marketing / Commercial,False
+ETU_0865,TECHNIQUE,9.97,12.36,6.16,,,13.48,11.26,,,6.89,12.93,2.93,10.85,"Physique, Economie",Finance & Comptabilite,3,Analyse de Donnees Excel/Python,Ingenieur Genie Logiciel,True
+ETU_0866,D,17.54,11.18,5.46,10.32,4.2,4.71,8.91,7.99,,11.85,13.87,3.87,9.2,"Physique, Algorithmique, Economie",Marketing & Strategie,3,Analyse de Donnees Excel/Python,Actuaire,True
+ETU_0867,OSE,14.55,6.07,4.22,12.75,2.73,13.92,10.09,12.66,11.56,11.75,11.42,1.42,10.68,"Physique, Anglais",Reseaux Systems,5,Analyse de Donnees Excel/Python,Juriste d'Entreprise,True
+ETU_0868,S,7.0,6.29,5.84,4.82,11.32,12.43,16.13,12.57,2.09,12.05,,0.0,10.95,Economie,Reseaux Systems,3,Montage Reseau,Designer UI/UX,True
+ETU_0869,OSE,10.09,13.75,8.43,12.21,10.81,6.24,16.48,14.85,7.5,14.09,,0.0,10.31,Physique,IA & Data,3,Application Web/Mobile,Agent de Voyages / Tour Operateur,True
+ETU_0870,L,13.15,12.35,8.77,10.36,14.08,4.13,14.24,8.01,9.81,12.59,,0.0,11.49,"Physique, Algorithmique",Reseaux Systems,4,Montage Reseau,Manager d'Hotel / Resort,True
+ETU_0871,S,13.84,12.32,11.65,4.49,10.64,9.77,10.21,12.42,15.62,11.78,,0.0,11.04,"Gestion, Francais, Anglais",Cybersecurite,5,Analyse de Donnees Excel/Python,Ingenieur Minier,True
+ETU_0872,D,13.51,8.19,11.26,10.91,13.11,13.65,12.93,3.13,,14.68,,0.0,10.86,"Gestion, Algorithmique, Anglais",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Chef de Projet (ONG / Entreprises),True
+ETU_0873,OSE,15.85,13.32,10.51,12.93,8.61,6.59,7.31,9.32,10.92,12.25,,0.0,10.99,"Anglais, Algorithmique, Physique",IA & Data,3,Application Web/Mobile,Analyste Quantitatif (Banques/Assurances),True
+ETU_0874,A2,14.37,7.51,10.91,12.98,14.19,11.06,15.7,11.57,,8.48,6.44,0.0,12.53,"Anglais, Physique, Mathematiques",Developpement Web/Mobile,3,Gestion d'un Projet/Club,Responsable de Maintenance Industrielle,False
+ETU_0875,L,11.04,12.29,15.78,9.25,11.18,8.15,11.59,19.65,13.4,6.62,8.48,0.0,11.84,Algorithmique,Finance & Comptabilite,2,Analyse de Donnees Excel/Python,Agent de Voyages / Tour Operateur,True
+ETU_0876,A2,16.88,14.27,13.92,19.42,14.68,7.23,4.61,11.83,,5.58,,0.0,13.33,"Gestion, Anglais, Algorithmique",Marketing & Strategie,4,Application Web/Mobile,Consultant en Droit des Affaires,True
+ETU_0877,D,6.99,8.95,13.63,13.08,9.45,15.36,9.26,15.78,,12.02,14.75,4.75,12.0,"Anglais, Gestion",Reseaux Systems,4,Gestion d'un Projet/Club,Chef de projet informatique,True
+ETU_0878,C,10.44,10.63,7.1,12.72,14.89,17.46,15.52,15.56,,6.44,11.75,1.75,13.87,"Economie, Gestion, Physique",Marketing & Strategie,2,Analyse de Donnees Excel/Python,Conseiller Agricole,True
+ETU_0879,A2,13.42,11.59,13.0,8.98,11.29,10.94,17.84,12.54,,4.27,14.27,4.27,11.87,"Algorithmique, Anglais",Reseaux Systems,2,Application Web/Mobile,Guide Ecotouristique,True
+ETU_0880,S,13.95,7.03,8.38,13.61,10.62,8.11,18.74,11.91,9.09,11.4,,0.0,12.05,"Physique, Francais, Mathematiques",Marketing & Strategie,1,Application Web/Mobile,Chercheur en R&D Alimentaire,True
+ETU_0881,A2,14.88,18.77,12.08,10.39,17.3,9.45,6.38,9.04,,15.3,,0.0,12.8,Physique,Marketing & Strategie,2,Analyse de Donnees Excel/Python,Consultant en Strategie d'Entreprise,True
+ETU_0882,S,11.12,8.19,10.92,9.19,12.58,17.2,20.0,13.16,13.08,11.7,,0.0,14.18,Gestion,Cybersecurite,4,Montage Reseau,Promoteur Agri-business,True
+ETU_0883,S,10.49,12.8,13.4,9.86,14.5,7.28,20.0,15.2,8.99,12.12,14.66,4.66,13.29,"Algorithmique, Mathematiques",Marketing & Strategie,4,Aucun,Conducteur de Travaux,True
+ETU_0884,S,10.4,11.28,8.09,9.28,9.6,14.36,15.91,11.66,5.63,15.54,,0.0,12.37,"Algorithmique, Gestion",Marketing & Strategie,4,Montage Reseau,Ingenieur Systemes Embarques,True
+ETU_0885,L,10.09,11.76,17.57,16.18,18.19,10.84,13.64,3.53,5.25,9.49,,0.0,13.14,"Francais, Physique, Gestion",Marketing & Strategie,1,Application Web/Mobile,Juriste d'Entreprise,True
+ETU_0886,D,13.44,11.03,15.35,10.97,9.88,9.51,1.93,13.74,,8.03,,0.0,9.92,"Economie, Gestion, Algorithmique",Cybersecurite,2,Gestion d'un Projet/Club,Promoteur Agri-business,True
+ETU_0887,D,12.42,9.12,14.56,12.06,7.24,17.01,11.41,10.57,,7.51,,0.0,11.83,"Mathematiques, Gestion, Anglais",Reseaux Systems,5,Aucun,Specialiste Contentieux & Contrats,True
+ETU_0888,S,14.63,5.54,12.53,4.99,11.03,12.16,17.16,12.32,14.38,8.7,,0.0,12.3,Algorithmique,Reseaux Systems,2,Aucun,Ingenieur Systemes Embarques,True
+ETU_0889,L,16.0,13.67,15.94,11.84,6.93,10.08,9.85,13.0,14.62,9.7,6.1,0.0,12.74,"Algorithmique, Gestion, Anglais",Reseaux Systems,5,Aucun,Consultant en Droit des Affaires,True
+ETU_0890,S,13.58,13.44,11.01,11.05,13.79,18.33,9.72,11.68,12.7,11.39,,0.0,12.91,"Algorithmique, Mathematiques, Economie",Reseaux Systems,1,Gestion d'un Projet/Club,Promoteur Agri-business,True
+ETU_0891,OSE,6.16,8.5,14.9,11.0,6.48,7.63,12.96,13.98,10.56,19.16,10.0,0.0,10.19,Anglais,Marketing & Strategie,3,Montage Reseau,Consultant en Droit des Affaires,True
+ETU_0892,D,11.87,9.0,14.71,5.64,11.55,12.08,8.01,11.09,,7.98,11.69,1.69,10.31,Anglais,Finance & Comptabilite,5,Application Web/Mobile,Ingenieur Agronome,True
+ETU_0893,C,7.94,10.02,10.51,7.5,9.53,17.59,12.32,7.69,,4.4,,0.0,11.21,"Economie, Anglais, Physique",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Promoteur Agri-business,True
+ETU_0894,A1,10.68,11.31,15.91,11.97,15.18,4.36,8.16,15.81,,10.21,,0.0,12.17,Gestion,Reseaux Systems,2,Montage Reseau,Specialiste IoT / IA materielle,False
+ETU_0895,OSE,10.06,5.53,9.01,13.04,15.78,18.76,10.59,12.66,8.36,7.39,,0.0,11.64,Mathematiques,Cybersecurite,1,Application Web/Mobile,Consultant IA,False
+ETU_0896,S,4.6,11.43,8.04,6.75,4.98,11.24,20.0,8.94,7.22,10.9,20.0,10.0,11.13,"Francais, Anglais",Reseaux Systems,4,Analyse de Donnees Excel/Python,Ingenieur Electronique,True
+ETU_0897,S,9.72,15.7,13.12,9.27,5.98,16.47,16.58,13.2,11.47,12.95,,0.0,13.51,Physique,Reseaux Systems,1,Application Web/Mobile,Analyste Economique,False
+ETU_0898,OSE,14.53,11.45,13.71,8.13,14.12,8.16,6.97,10.05,5.8,8.41,11.95,1.95,9.62,Anglais,Cybersecurite,1,Aucun,Responsable Marketing / Commercial,True
+ETU_0899,D,9.35,11.55,12.64,9.82,7.98,13.43,11.65,1.35,,17.24,12.45,2.45,9.77,Anglais,Finance & Comptabilite,3,Aucun,Auditeur Financier,True
+ETU_0900,S,12.4,4.74,10.41,4.56,16.58,12.44,9.4,11.87,11.23,13.07,16.2,6.2,11.11,"Gestion, Francais",Cybersecurite,3,Gestion d'un Projet/Club,Ingenieur en Automatisme & Robotique,True
+ETU_0901,D,10.78,8.48,15.44,8.86,16.32,7.45,15.51,11.2,,15.02,,0.0,11.6,Francais,IA & Data,5,Application Web/Mobile,Responsable Qualite & Securite Industrielle,True
+ETU_0902,OSE,17.16,10.32,8.42,4.75,2.5,7.55,16.23,16.11,10.75,12.13,8.58,0.0,9.19,"Francais, Gestion, Anglais",IA & Data,5,Analyse de Donnees Excel/Python,Juriste d'Entreprise,True
+ETU_0903,D,8.93,13.48,15.97,7.59,12.12,14.16,10.54,2.51,,11.37,14.05,4.05,10.15,Francais,Developpement Web/Mobile,4,Aucun,Ingenieur Agroalimentaire,True
+ETU_0904,S,13.07,9.75,15.03,7.19,10.05,10.74,18.38,13.56,6.97,7.34,15.14,5.14,12.69,Anglais,Developpement Web/Mobile,3,Gestion d'un Projet/Club,Directeur de Restauration,False
+ETU_0905,C,11.04,11.08,16.62,14.96,9.32,15.68,15.53,12.36,,10.39,14.46,4.46,13.74,"Francais, Physique, Algorithmique",IA & Data,3,Analyse de Donnees Excel/Python,Consultant en Strategie d'Entreprise,True
+ETU_0906,D,13.39,5.44,15.59,9.9,7.93,4.9,12.97,9.9,,11.1,10.0,0.0,9.76,"Physique, Economie, Francais",Cybersecurite,5,Analyse de Donnees Excel/Python,Ingenieur en Statistique Appliquee,True
+ETU_0907,L,10.06,11.49,10.28,13.68,15.67,13.29,10.94,7.77,8.82,14.54,8.64,0.0,11.91,"Algorithmique, Gestion",Cybersecurite,1,Analyse de Donnees Excel/Python,Juriste d'Entreprise,True
+ETU_0908,D,7.26,10.63,8.8,11.56,14.98,9.1,14.77,10.1,,11.69,10.53,0.53,11.0,"Anglais, Economie, Physique",Finance & Comptabilite,5,Montage Reseau,Directeur de Restauration,True
+ETU_0909,A1,10.71,17.35,7.44,11.2,15.79,14.04,13.42,11.69,,10.95,,0.0,12.75,"Anglais, Physique, Gestion",Marketing & Strategie,1,Aucun,Manager d'Hotel / Resort,True
+ETU_0910,C,13.68,13.4,11.04,11.51,14.5,11.28,12.84,18.4,,9.81,12.89,2.89,13.09,"Mathematiques, Anglais",Marketing & Strategie,1,Analyse de Donnees Excel/Python,Specialiste Media Numerique & IA,True
+ETU_0911,L,16.29,14.68,12.16,5.84,11.72,15.47,11.27,10.52,9.11,9.38,,0.0,12.13,"Algorithmique, Francais, Physique",IA & Data,4,Analyse de Donnees Excel/Python,Consultant en Developpement,False
+ETU_0912,OSE,11.27,12.58,18.98,11.59,4.27,9.36,18.11,9.78,15.14,7.15,,0.0,11.62,"Mathematiques, Francais",Finance & Comptabilite,1,Application Web/Mobile,Conseiller Juridique,True
+ETU_0913,C,9.26,10.84,14.1,8.99,5.84,9.85,9.62,14.93,,15.67,9.51,0.0,10.27,"Mathematiques, Anglais",IA & Data,2,Analyse de Donnees Excel/Python,Ingenieur Telecom & TIC,True
+ETU_0914,OSE,12.92,16.47,7.61,13.03,10.1,13.11,10.08,14.62,7.9,11.0,,0.0,11.61,Gestion,IA & Data,5,Montage Reseau,Ingenieur Genie Logiciel,False
+ETU_0915,A2,14.32,13.64,14.11,5.55,10.14,8.04,16.65,9.17,,5.33,,0.0,10.54,Physique,Cybersecurite,4,Application Web/Mobile,Promoteur Agri-business,False
+ETU_0916,A1,11.98,12.63,15.79,12.46,13.38,13.95,9.07,7.96,,11.58,,0.0,12.54,"Anglais, Mathematiques, Economie",Marketing & Strategie,5,Application Web/Mobile,Ingenieur Telecom & TIC,True
+ETU_0917,D,11.31,8.01,3.86,10.09,12.13,10.19,7.17,6.89,,4.82,,0.0,8.7,"Physique, Francais",Developpement Web/Mobile,1,Application Web/Mobile,Ingenieur Electromecanique,False
+ETU_0918,A2,13.23,14.62,5.75,11.83,14.3,19.42,10.49,11.28,,11.89,12.7,2.7,13.43,"Francais, Anglais",IA & Data,1,Analyse de Donnees Excel/Python,Responsable Qualite & Securite Industrielle,False
+ETU_0919,S,13.29,10.55,14.87,7.19,18.6,12.56,15.06,13.51,6.72,13.42,,0.0,13.21,"Algorithmique, Mathematiques",Developpement Web/Mobile,5,Analyse de Donnees Excel/Python,Responsable Planification,False
+ETU_0920,A2,13.59,13.39,18.91,12.43,18.77,10.26,10.33,8.73,,11.56,9.7,0.0,13.27,Francais,Marketing & Strategie,3,Montage Reseau,Consultant en Developpement,True
+ETU_0921,C,13.35,11.24,13.45,7.77,7.69,14.99,6.67,5.91,,14.05,,0.0,10.48,Algorithmique,Finance & Comptabilite,1,Gestion d'un Projet/Club,Consultant Environnement & Tourisme,True
+ETU_0922,S,8.02,9.15,8.35,12.67,12.83,17.33,9.76,20.0,9.41,10.33,11.65,1.65,13.26,Gestion,Developpement Web/Mobile,5,Montage Reseau,Chef d'Exploitation Agricole/Elevage,True
+ETU_0923,TECHNIQUE,7.86,7.48,7.85,,,16.15,13.56,,,15.54,15.59,5.59,12.05,Algorithmique,Reseaux Systems,3,Gestion d'un Projet/Club,Expert en BTP,True
+ETU_0924,C,12.88,9.41,11.59,7.97,10.94,10.2,14.24,15.69,,13.24,,0.0,11.9,"Economie, Physique, Mathematiques",Reseaux Systems,2,Montage Reseau,Agent de Voyages / Tour Operateur,False
+ETU_0925,D,17.62,15.62,13.31,7.43,7.42,12.93,6.12,11.62,,13.31,5.09,0.0,11.44,"Gestion, Economie, Algorithmique",Reseaux Systems,3,Analyse de Donnees Excel/Python,Administrateur de Base de Donnees,True
+ETU_0926,S,12.91,7.59,17.44,7.7,7.41,15.15,13.74,14.48,11.3,6.68,,0.0,12.62,"Algorithmique, Francais, Anglais",IA & Data,5,Application Web/Mobile,Consultant en Strategie d'Entreprise,False
+ETU_0927,C,19.0,15.28,11.07,9.52,11.65,10.57,12.07,7.61,,12.02,,0.0,12.24,Physique,Finance & Comptabilite,4,Aucun,Analyste Economique,True
+ETU_0928,C,9.32,11.36,9.63,9.95,9.37,10.91,12.02,12.58,,10.52,10.25,0.25,10.85,Algorithmique,Reseaux Systems,1,Gestion d'un Projet/Club,Conseiller Agricole,True
+ETU_0929,OSE,12.01,8.85,9.38,7.34,2.1,15.66,8.79,4.5,11.13,12.65,10.29,0.29,9.86,"Anglais, Algorithmique, Economie",Reseaux Systems,4,Aucun,Comptable / Chef Comptable,True
+ETU_0930,OSE,6.75,11.49,12.15,7.03,6.6,7.37,10.73,10.77,18.08,2.92,12.63,2.63,9.88,"Algorithmique, Economie",Developpement Web/Mobile,5,Aucun,Organisateur d'Evenements (MICE),True
+ETU_0931,C,9.06,9.34,13.25,16.99,15.72,9.83,13.66,15.82,,12.84,10.91,0.91,12.49,Anglais,Finance & Comptabilite,5,Gestion d'un Projet/Club,Chef de projet informatique,True
+ETU_0932,OSE,13.15,12.02,16.87,9.62,8.05,10.39,8.22,13.39,8.25,15.02,,0.0,10.76,"Francais, Algorithmique",Cybersecurite,1,Application Web/Mobile,Consultant en Droit des Affaires,True
+ETU_0933,S,12.23,7.3,6.27,5.2,3.65,13.83,5.62,14.91,12.12,10.15,,0.0,10.0,Physique,IA & Data,2,Analyse de Donnees Excel/Python,Ingenieur Agroalimentaire,True
+ETU_0934,OSE,10.76,8.34,8.76,7.95,14.76,9.08,7.71,11.62,10.16,11.53,,0.0,9.86,"Gestion, Anglais, Algorithmique",Marketing & Strategie,5,Montage Reseau,Comptable / Chef Comptable,True
+ETU_0935,C,17.11,6.93,8.04,8.31,14.31,11.64,7.4,14.38,,12.68,11.31,1.31,11.15,"Economie, Physique",IA & Data,4,Montage Reseau,Agent de Voyages / Tour Operateur,False
+ETU_0936,D,8.65,3.78,12.8,5.98,7.14,3.47,8.58,15.79,,11.43,,0.0,8.49,Francais,IA & Data,3,Montage Reseau,Chef de Production Alimentaire,True
+ETU_0937,OSE,8.04,8.81,11.98,15.52,11.99,12.97,12.49,4.67,10.44,9.39,7.22,0.0,11.47,Francais,Marketing & Strategie,1,Gestion d'un Projet/Club,Responsable Planification,True
+ETU_0938,TECHNIQUE,9.9,11.45,10.9,,,12.37,10.75,,,6.72,,0.0,10.81,"Economie, Physique",IA & Data,4,Application Web/Mobile,Ingenieur Genie Logiciel,True
+ETU_0939,S,7.72,10.25,5.49,6.62,11.73,11.35,16.49,14.36,5.51,13.16,,0.0,11.76,"Anglais, Mathematiques",Cybersecurite,4,Analyse de Donnees Excel/Python,Data Scientist / Data Analyst,True
+ETU_0940,C,9.93,13.67,11.11,8.28,6.01,8.76,13.63,15.95,,2.44,8.76,0.0,10.57,Algorithmique,IA & Data,2,Aucun,Analyste Quantitatif (Banques/Assurances),True
+ETU_0941,S,9.23,4.95,12.24,15.32,7.69,12.32,13.32,14.07,8.56,10.7,,0.0,11.76,"Physique, Anglais, Mathematiques",IA & Data,1,Application Web/Mobile,Ingenieur Agronome,True
+ETU_0942,S,12.3,8.61,11.0,8.74,11.59,16.84,15.53,16.14,14.3,11.49,10.37,0.37,13.92,"Physique, Algorithmique, Gestion",Reseaux Systems,2,Analyse de Donnees Excel/Python,Analyste Economique,False
+ETU_0943,OSE,8.59,9.91,9.19,11.81,15.09,4.66,5.54,10.21,11.15,7.21,15.3,5.3,9.87,"Physique, Anglais, Francais",Cybersecurite,4,Gestion d'un Projet/Club,Auditeur Financier,True
+ETU_0944,A1,13.94,16.99,12.55,10.19,18.33,13.57,12.51,17.35,,12.21,,0.0,14.36,Economie,Marketing & Strategie,3,Gestion d'un Projet/Club,Consultant en Strategie d'Entreprise,True
+ETU_0945,C,7.12,9.84,11.63,7.01,5.91,14.98,16.87,13.26,,8.9,,0.0,11.88,"Algorithmique, Physique, Mathematiques",Reseaux Systems,1,Aucun,Ingenieur Petrolier,True
+ETU_0946,A1,13.47,17.34,16.82,6.1,14.0,8.42,10.99,14.19,,17.96,,0.0,12.93,"Economie, Gestion",Developpement Web/Mobile,3,Gestion d'un Projet/Club,Ingenieur Electronique,False
+ETU_0947,L,13.42,13.73,8.19,6.72,16.27,10.74,7.18,8.16,6.3,10.76,,0.0,11.2,Physique,IA & Data,1,Aucun,Conseiller Juridique,True
+ETU_0948,S,5.13,16.98,16.86,14.96,11.56,13.77,14.81,10.08,8.59,8.45,,0.0,12.3,"Physique, Gestion, Algorithmique",Developpement Web/Mobile,5,Application Web/Mobile,Chercheur en R&D Alimentaire,True
+ETU_0949,D,18.58,8.93,4.12,14.74,11.68,13.2,8.28,6.87,,9.66,,0.0,11.03,Economie,IA & Data,4,Montage Reseau,Chef de Production Alimentaire,True
+ETU_0950,D,11.11,7.14,12.97,12.17,11.35,7.4,7.79,9.46,,8.74,,0.0,9.35,Economie,IA & Data,2,Analyse de Donnees Excel/Python,Responsable Marketing / Commercial,True
+ETU_0951,A2,10.65,14.68,10.36,3.97,15.56,7.81,15.3,8.25,,7.62,,0.0,10.37,Physique,Marketing & Strategie,3,Gestion d'un Projet/Club,Gestionnaire de Reserves / Parcs,True
+ETU_0952,C,9.51,12.06,10.39,10.14,10.93,14.24,13.88,19.34,,8.96,,0.0,12.76,Physique,Reseaux Systems,3,Aucun,Consultant IA,True
+ETU_0953,A1,15.74,10.07,9.73,19.31,10.42,16.16,10.31,9.01,,9.36,,0.0,13.16,"Anglais, Algorithmique",IA & Data,3,Analyse de Donnees Excel/Python,Agent de Voyages / Tour Operateur,True
+ETU_0954,C,10.28,10.3,10.82,12.03,3.87,14.02,14.24,13.73,,9.88,,0.0,11.86,"Anglais, Algorithmique",Developpement Web/Mobile,4,Analyse de Donnees Excel/Python,Administrateur de Base de Donnees,True
+ETU_0955,C,9.56,10.77,14.79,7.75,8.37,15.77,18.87,20.0,,5.42,,0.0,13.73,Francais,Reseaux Systems,1,Application Web/Mobile,Actuaire,True
+ETU_0956,D,9.03,13.73,16.62,5.64,12.93,12.78,8.7,7.92,,14.63,,0.0,10.46,Francais,Developpement Web/Mobile,4,Gestion d'un Projet/Club,Ingenieur Pharmacologue,True
+ETU_0957,A1,16.77,18.91,13.6,7.54,11.36,9.86,6.89,6.37,,17.84,,0.0,12.74,Mathematiques,Cybersecurite,3,Application Web/Mobile,Organisateur d'Evenements (MICE),True
+ETU_0958,S,11.56,8.23,8.43,12.82,13.83,15.41,15.47,12.59,8.6,11.02,,0.0,12.9,Economie,Cybersecurite,3,Gestion d'un Projet/Club,Ingenieur Agroalimentaire,True
+ETU_0959,OSE,10.21,11.72,19.01,10.64,13.28,10.52,11.46,10.23,6.94,11.81,,0.0,10.85,"Anglais, Algorithmique",Marketing & Strategie,4,Aucun,Chef de Projet (ONG / Entreprises),True
+ETU_0960,A2,9.33,20.0,16.58,11.21,15.03,9.79,6.55,15.07,,14.03,,0.0,12.41,"Francais, Mathematiques, Algorithmique",IA & Data,4,Gestion d'un Projet/Club,Chercheur en R&D Alimentaire,False
+ETU_0961,A1,8.61,13.73,12.5,14.4,16.09,15.12,6.59,7.76,,14.4,,0.0,12.69,Mathematiques,IA & Data,3,Analyse de Donnees Excel/Python,Specialiste IoT / IA materielle,False
+ETU_0962,OSE,8.43,6.44,9.82,9.88,15.32,11.18,9.18,9.99,10.27,10.36,14.71,4.71,10.36,"Algorithmique, Anglais, Gestion",Reseaux Systems,5,Analyse de Donnees Excel/Python,Responsable Labo Pharmaceutique,False
+ETU_0963,L,8.15,9.59,10.86,7.37,9.7,15.62,12.83,9.8,8.44,9.93,,0.0,9.5,Economie,Developpement Web/Mobile,5,Aucun,Ingenieur Electromecanique,False
+ETU_0964,TECHNIQUE,15.67,8.98,15.35,,,15.51,8.14,,,11.74,6.33,0.0,12.51,"Francais, Mathematiques, Algorithmique",Reseaux Systems,4,Application Web/Mobile,Ingenieur Electronique,True
+ETU_0965,S,17.06,6.23,3.49,14.05,14.91,9.58,8.11,9.84,8.05,17.2,,0.0,10.51,"Gestion, Anglais, Mathematiques",Finance & Comptabilite,3,Montage Reseau,Responsable Labo Pharmaceutique,True
+ETU_0966,TECHNIQUE,9.0,11.44,0.0,,,10.03,10.33,,,17.19,,0.0,9.17,"Anglais, Gestion",IA & Data,2,Montage Reseau,Architecte / Projeteur,True
+ETU_0967,A2,10.52,20.0,18.62,10.94,11.18,10.91,11.35,6.15,,10.78,17.4,7.4,11.96,"Gestion, Anglais",Finance & Comptabilite,3,Aucun,Ingenieur Genie Logiciel,False
+ETU_0968,S,12.62,7.58,6.16,12.62,7.5,6.7,8.55,10.19,11.68,10.21,14.77,4.77,9.22,Francais,Marketing & Strategie,4,Aucun,Chef de projet informatique,True
+ETU_0969,C,12.8,10.91,9.59,10.96,7.92,12.85,14.5,16.46,,7.31,10.29,0.29,12.38,Algorithmique,IA & Data,5,Aucun,Ingenieur en Automatisme & Robotique,True
+ETU_0970,D,12.81,9.03,16.03,16.35,15.77,13.17,9.53,11.31,,9.04,11.89,1.89,12.34,"Gestion, Anglais, Algorithmique",Marketing & Strategie,4,Aucun,Directeur de Restauration,True
+ETU_0971,S,10.98,10.31,11.99,11.88,12.97,15.7,13.23,13.08,10.5,12.46,3.69,0.0,12.96,"Francais, Mathematiques, Gestion",Developpement Web/Mobile,3,Gestion d'un Projet/Club,Ingenieur Minier,True
+ETU_0972,S,6.23,10.29,11.17,13.18,4.99,12.77,18.03,17.75,13.48,12.38,,0.0,13.36,"Gestion, Economie, Mathematiques",Marketing & Strategie,4,Analyse de Donnees Excel/Python,Developpeur Web/Mobile,True
+ETU_0973,C,16.29,6.57,9.47,3.83,11.74,8.87,13.32,9.35,,14.79,10.35,0.35,10.76,Gestion,Marketing & Strategie,1,Analyse de Donnees Excel/Python,Chercheur en R&D Alimentaire,True
+ETU_0974,A1,13.54,12.08,17.18,5.16,8.43,8.0,8.13,5.16,,4.53,,0.0,9.76,"Francais, Algorithmique, Anglais",Reseaux Systems,2,Montage Reseau,Data Scientist / Data Analyst,False
+ETU_0975,D,10.38,12.65,7.59,14.19,8.09,14.3,7.77,1.18,,12.69,,0.0,9.32,Anglais,Marketing & Strategie,4,Analyse de Donnees Excel/Python,Consultant en Strategie d'Entreprise,True
+ETU_0976,D,7.27,9.25,10.94,13.87,13.29,9.29,9.28,12.58,,8.42,11.78,1.78,10.45,"Physique, Gestion",Marketing & Strategie,4,Analyse de Donnees Excel/Python,Chef de projet informatique,True
+ETU_0977,A1,17.27,17.62,15.73,8.67,16.88,11.42,9.12,11.47,,14.39,19.13,9.13,14.82,Francais,Developpement Web/Mobile,5,Analyse de Donnees Excel/Python,Consultant en Droit des Affaires,True
+ETU_0978,C,12.86,15.22,3.28,13.78,9.79,17.45,13.29,14.53,,11.76,,0.0,13.65,"Mathematiques, Anglais",IA & Data,1,Montage Reseau,Conseiller Agricole,True
+ETU_0979,OSE,7.28,12.79,8.84,13.14,10.3,15.61,7.92,15.54,13.94,8.96,11.17,1.17,12.25,Algorithmique,IA & Data,3,Application Web/Mobile,Consultant en Droit des Affaires,True
+ETU_0980,S,10.99,6.77,6.19,9.88,9.27,16.09,17.68,17.67,8.05,7.69,,0.0,13.41,Anglais,Developpement Web/Mobile,2,Analyse de Donnees Excel/Python,Responsable Qualite & Securite Alimentaire,True
+ETU_0981,D,4.15,6.11,13.36,4.49,8.85,9.16,11.4,11.32,,11.9,6.74,0.0,8.88,"Physique, Economie, Gestion",Marketing & Strategie,3,Application Web/Mobile,Responsable Qualite & Securite Alimentaire,True
+ETU_0982,D,9.87,7.66,11.24,10.9,14.03,14.36,10.39,11.52,,11.65,13.09,3.09,11.56,Francais,Cybersecurite,5,Application Web/Mobile,Auditeur Financier,True
+ETU_0983,L,11.94,11.22,14.16,8.41,14.83,14.57,10.41,8.38,7.98,9.22,9.26,0.0,11.69,Gestion,Marketing & Strategie,3,Gestion d'un Projet/Club,Conseiller Juridique,True
+ETU_0984,D,11.16,13.79,12.67,20.0,8.0,11.38,15.92,15.7,,3.67,,0.0,13.28,"Anglais, Algorithmique",IA & Data,1,Aucun,Designer UI/UX,True
+ETU_0985,L,12.99,15.57,17.58,13.99,11.1,11.09,7.17,13.12,5.38,12.9,8.16,0.0,13.22,"Economie, Mathematiques",IA & Data,4,Application Web/Mobile,Consultant en Droit des Affaires,True
+ETU_0986,C,14.81,5.82,15.86,11.78,11.49,16.52,11.8,16.36,,9.18,,0.0,13.13,Mathematiques,Developpement Web/Mobile,3,Montage Reseau,Data Scientist / Data Analyst,True
+ETU_0987,C,5.34,12.7,9.66,13.11,14.79,16.05,10.34,12.67,,11.9,,0.0,12.0,"Physique, Mathematiques, Economie",IA & Data,3,Gestion d'un Projet/Club,Ingenieur Agronome,True
+ETU_0988,L,16.37,14.98,11.29,7.26,6.76,7.72,14.17,10.3,14.57,8.33,10.03,0.03,11.58,Gestion,IA & Data,4,Application Web/Mobile,Specialiste Contentieux & Contrats,True
+ETU_0989,C,15.83,12.74,10.94,15.84,15.81,10.94,17.13,15.02,,11.35,9.69,0.0,14.3,"Algorithmique, Physique, Gestion",IA & Data,4,Analyse de Donnees Excel/Python,Responsable Labo Pharmaceutique,True
+ETU_0990,C,12.0,16.07,8.93,15.27,10.52,10.58,19.5,17.45,,9.87,,0.0,14.08,"Francais, Gestion",Marketing & Strategie,4,Analyse de Donnees Excel/Python,Ingenieur Agroalimentaire,True
+ETU_0991,D,17.58,12.34,7.2,6.4,14.89,6.87,16.99,0.85,,15.48,12.95,2.95,10.63,Gestion,Reseaux Systems,4,Aucun,Chercheur en R&D Alimentaire,True
+ETU_0992,D,9.53,6.02,13.25,14.32,8.06,8.09,3.56,8.89,,7.27,,0.0,8.18,"Economie, Francais",Developpement Web/Mobile,5,Montage Reseau,Organisateur d'Evenements (MICE),True
+ETU_0993,S,5.17,12.05,7.27,7.67,5.88,20.0,13.72,17.12,6.66,9.86,13.21,3.21,13.0,"Francais, Anglais",Cybersecurite,5,Analyse de Donnees Excel/Python,Ingenieur en Automatisme & Robotique,True
+ETU_0994,OSE,11.24,19.35,7.78,6.06,9.14,6.95,8.37,8.19,13.01,5.96,16.08,6.08,9.95,"Francais, Gestion",Developpement Web/Mobile,3,Gestion d'un Projet/Club,Gestionnaire de Reserves / Parcs,True
+ETU_0995,D,11.51,2.73,9.96,13.79,6.34,11.98,11.6,11.64,,9.28,14.55,4.55,10.65,"Physique, Gestion, Anglais",Developpement Web/Mobile,1,Gestion d'un Projet/Club,Responsable de Maintenance Industrielle,False
+ETU_0996,OSE,9.94,9.93,12.88,13.96,13.66,14.05,3.21,6.4,8.7,7.71,,0.0,11.17,"Economie, Gestion",Finance & Comptabilite,1,Analyse de Donnees Excel/Python,Guide Ecotouristique,True
+ETU_0997,TECHNIQUE,7.98,8.93,7.77,,,13.29,4.58,,,16.67,,0.0,9.2,Francais,Developpement Web/Mobile,5,Montage Reseau,Agent de Voyages / Tour Operateur,False
+ETU_0998,D,11.31,8.64,9.8,6.5,9.53,12.16,9.46,10.59,,6.46,,0.0,9.93,Algorithmique,Cybersecurite,4,Aucun,Chef de Production Alimentaire,True
+ETU_0999,S,9.77,10.56,10.59,9.56,4.82,7.03,15.78,12.96,13.86,9.17,,0.0,10.85,"Anglais, Mathematiques, Physique",IA & Data,5,Aucun,Analyste Quantitatif (Banques/Assurances),True
+ETU_1000,C,16.8,7.71,4.02,8.06,7.72,15.45,15.42,10.59,,9.17,13.15,3.15,12.58,"Anglais, Francais, Algorithmique",Cybersecurite,4,Gestion d'un Projet/Club,Ingenieur Procedes Chimiques,True
