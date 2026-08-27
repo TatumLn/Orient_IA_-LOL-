@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect, useCallback, useMemo } from "react";
+import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import {
   Send,
   Paperclip,
@@ -1195,6 +1195,7 @@ export default function App() {
   const resetChat = () => {
     setMessages([]);
     setInput("");
+    setStudentContext(null);
     setIsTyping(false);
   };
 
