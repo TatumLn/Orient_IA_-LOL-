@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://orientia.mg/ontology/schemas/parcours.schema.json",
+  "title": "Parcours",
+  "description": "Parcours ou filiere pedagogique (Licence ou Master). Represente l'offre de formation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "niveau",
+    "mention",
+    "diplome",
+    "matieres_principales",
+    "competences_developpees",
+    "prerequis",
+    "debouches",
+    "source_ids"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]{4,6}$",
+      "description": "Code unique du parcours (ex: ISAIA)."
+    },
+    "nom": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nom complet du parcours (forme canonique)."
+    },
+    "parcours": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Intitule du parcours tel que present dans les sources (ex: 'Intelligence Artificielle'). Accepte en complement ou a la place de 'nom'."
+    },
+    "niveau": {
+      "type": "string",
+      "enum": ["Licence", "Master"],
+      "description": "Niveau du diplome delivre."
+    },
+    "mention": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Mention ou departement rattachant le parcours (ex: Informatique)."
+    },
+    "diplome": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Intitule exact du diplome obtenu."
+    },
+    "matieres_principales": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "description": "Matieres enseignees dans le parcours."
+    },
+    "competences_developpees": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "description": "Competences acquises en fin de parcours."
+    },
+    "prerequis": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1,
+            "description": "Prerequis libre (issu d'extraction LLM, ex: 'Licence informatique')."
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["type", "valeur"],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": ["diplome", "matiere", "competence", "note"],
+                "description": "Nature du prerequis."
+              },
+              "valeur": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Valeur attendue (ex: 'Licence en informatique', 'mathématiques')."
+              },
+              "seuil": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 20,
+                "description": "Note minimale requise (uniquement pour type=note)."
+              }
+            },
+            "allOf": [
+              {
+                "if": { "properties": { "type": { "const": "note" } } },
+                "then": { "required": ["seuil"] }
+              }
+            ]
+          }
+        ]
+      },
+      "minItems": 1,
+      "description": "Conditions a remplir pour integrer le parcours (chaque item : chaine libre OU objet structure)."
+    },
+    "debouches": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "description": "Metiers ou debouches professionnels."
+    },
+    "passerelles": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/parcoursRef" },
+      "description": "Parcours accessibles apres celuil-ci."
+    },
+    "source_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^src_\\d+$" },
+      "minItems": 1,
+      "description": "Sources documentaires ayant alimente la fiche."
+    }
+  },
+  "$defs": {
+    "parcoursRef": {
+      "type": "string",
+      "pattern": "^[A-Z]{4,6}$",
+      "description": "Reference vers un autre parcours (par son id)."
+    }
+  }
+}

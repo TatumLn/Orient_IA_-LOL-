@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://orientia.mg/ontology/schemas/recommandation.schema.json",
+  "title": "Recommandation",
+  "description": "Sortie de l'agent d'orientation. Soumis aux guardrails (G1-G6).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "etudiant_id",
+    "parcours_id",
+    "score_global",
+    "score_prerequis",
+    "score_notes",
+    "score_interets",
+    "score_competences",
+    "score_debouches",
+    "justification",
+    "source_ids"
+  ],
+  "properties": {
+    "etudiant_id": {
+      "type": "string",
+      "pattern": "^profil_\\d+$"
+    },
+    "parcours_id": {
+      "type": "string",
+      "pattern": "^[A-Z]{4,6}$"
+    },
+    "rang": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Rang de la recommandation dans la liste (1 = meilleur)."
+    },
+    "score_global": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Score pondere global (somme des scores * poids)."
+    },
+    "score_prerequis": {
+      "type": "number", "minimum": 0, "maximum": 1
+    },
+    "score_notes": {
+      "type": "number", "minimum": 0, "maximum": 1
+    },
+    "score_interets": {
+      "type": "number", "minimum": 0, "maximum": 1
+    },
+    "score_competences": {
+      "type": "number", "minimum": 0, "maximum": 1
+    },
+    "score_debouches": {
+      "type": "number", "minimum": 0, "maximum": 1
+    },
+    "justification": {
+      "type": "string",
+      "minLength": 20,
+      "description": "Explication obligatoire (G2) des raisons de la recommandation."
+    },
+    "source_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^src_\\d+$" },
+      "minItems": 1,
+      "description": "Sources citant le parcours recommande (G6)."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "src_001",
+    "titre": "Brochure ISPM 2024-2025",
+    "url": "https://ispm.mg",
+    "date_consultation": "2025-01-15",
+    "statut": "officiel",
+    "donnees_extraites": [
+      "Liste des mentions et filières",
+      "Séries BAC recommandées",
+      "Description des parcours",
+      "Débouchés professionnels"
+    ],
+    "limites": [
+      "Pas de détails sur les compétences spécifiques par niveau",
+      "Informations parfois incomplètes sur les prérequis L1/L2"
+    ]
+  },
+  {
+    "id": "src_002",
+    "titre": "Site officiel de l'ISPM",
+    "url": "https://ispm.mg",
+    "date_consultation": "2025-01-15",
+    "statut": "officiel",
+    "donnees_extraites": [
+      "Maquettes de formation",
+      "Programmes pédagogiques",
+      "Règlement des examens"
+    ],
+    "limites": [
+      "Contenu parfois non à jour",
+      "Accès limité à certaines sections"
+    ]
+  },
+  {
+    "id": "src_003",
+    "titre": "Enquête terrain ISPM (étudiants et professionnels)",
+    "url": "N/A (collecte directe)",
+    "date_consultation": "2025-06-01",
+    "statut": "interne",
+    "donnees_extraites": [
+      "85 réponses (71 étudiants, 14 professionnels)",
+      "Satisfaction par parcours",
+      "Adéquation formation-emploi"
+    ],
+    "limites": [
+      "Volume limité (85 réponses)",
+      "Auto-sélection des répondants",
+      "Biais de représentativité"
+    ]
+  }
+]

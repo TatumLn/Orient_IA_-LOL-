@@ -1,0 +1,15 @@
+{
+  "extraction_id": "ext_0007",
+  "scrape_id": "raw_0007",
+  "extracted_by": "llm+human_review",
+  "confidence": "moyenne",
+  "validated": false,
+  "extracted_fields": {
+    "mention": "Informatique",
+    "parcours": "Intelligence Artificielle",
+    "matieres_principales": ["Machine Learning", "NLP"],
+    "prerequis": ["Licence informatique"],
+    "debouches": ["Data Scientist"]
+  },
+  "reviewer_notes": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "profil_00042",
+  "matieres_preferees": ["mathématiques", "informatique"],
+  "resultats_scolaires": {"mathematiques": 15, "informatique": 17, "francais": 12},
+  "competences_declarees": ["programmation", "analyse de données"],
+  "centres_interet": ["IA", "jeux vidéo"],
+  "projets_realises": ["projet scolaire de robotique"],
+  "preferences_professionnelles": ["recherche", "développement technique"],
+  "environnement_travail_souhaite": "bureau / R&D",
+  "parcours_recommande": "ISAIA",
+  "source": "synthetique",
+  "origine": {
+    "type": "etudiant",
+    "satisfaction_apres_coup": null
+  }
+}
