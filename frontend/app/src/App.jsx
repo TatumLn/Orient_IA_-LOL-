@@ -44,7 +44,7 @@ const LOGO_SRC = logoIspm;
 const TOKENS = {
   bgDeep: "#06150F",
   bgDeep2: "#0B2419",
-  
+
   emerald: "#22C55E",
   teal: "#14B8A6",
   mint: "#6EE7B7",
@@ -660,22 +660,21 @@ function Bubble({ msg, onAction }) {
   return (
     <div className={`w-full flex ${isUser ? "justify-end" : "justify-start"} fade-in-up`}>
       <div
-        className={`max-w-[85%] sm:max-w-[78%] px-4 py-3 text-[14px] leading-relaxed ${
-          isUser ? "rounded-2xl rounded-br-md" : "rounded-2xl rounded-bl-md"
-        }`}
+        className={`max-w-[85%] sm:max-w-[78%] px-4 py-3 text-[14px] leading-relaxed ${isUser ? "rounded-2xl rounded-br-md" : "rounded-2xl rounded-bl-md"
+          }`}
         style={
           isUser
             ? {
-                background: `linear-gradient(135deg, ${TOKENS.emerald}, ${TOKENS.teal})`,
-                color: "#06150F",
-                fontWeight: 500,
-              }
+              background: `linear-gradient(135deg, ${TOKENS.emerald}, ${TOKENS.teal})`,
+              color: "#06150F",
+              fontWeight: 500,
+            }
             : {
-                background: TOKENS.glass,
-                border: `1px solid ${TOKENS.glassBorder}`,
-                color: TOKENS.textPrimary,
-                backdropFilter: "blur(16px)",
-              }
+              background: TOKENS.glass,
+              border: `1px solid ${TOKENS.glassBorder}`,
+              color: TOKENS.textPrimary,
+              backdropFilter: "blur(16px)",
+            }
         }
       >
         {msg.typing ? (
@@ -787,9 +786,8 @@ function ProfileWizardModal({ onClose, onSubmitProfil }) {
                 <button
                   key={s}
                   onClick={() => setSerie(s)}
-                  className={`py-2 px-3 rounded-lg text-xs font-bold transition-all border ${
-                    serie === s ? "bg-emerald-500 text-slate-950 border-emerald-400 shadow-md" : "bg-black/30 text-emerald-100 border-emerald-900/40"
-                  }`}
+                  className={`py-2 px-3 rounded-lg text-xs font-bold transition-all border ${serie === s ? "bg-emerald-500 text-slate-950 border-emerald-400 shadow-md" : "bg-black/30 text-emerald-100 border-emerald-900/40"
+                    }`}
                 >
                   Série {s}
                 </button>
@@ -828,9 +826,8 @@ function ProfileWizardModal({ onClose, onSubmitProfil }) {
                 <button
                   key={opt}
                   onClick={() => setInteret(opt)}
-                  className={`p-3 rounded-lg text-xs font-semibold text-left transition-all border ${
-                    interet === opt ? "bg-teal-500 text-slate-950 border-teal-300" : "bg-black/30 text-emerald-100 border-emerald-900/40"
-                  }`}
+                  className={`p-3 rounded-lg text-xs font-semibold text-left transition-all border ${interet === opt ? "bg-teal-500 text-slate-950 border-teal-300" : "bg-black/30 text-emerald-100 border-emerald-900/40"
+                    }`}
                 >
                   {opt}
                 </button>
