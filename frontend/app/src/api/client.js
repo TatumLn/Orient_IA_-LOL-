@@ -35,3 +35,25 @@ export async function scanReleveNotes(imageFile) {
 
   return await response.json();
 }
+
+/**
+ * Envoie un message au service de chat Gemini (OrientIA)
+ */
+export async function sendChatMessage(message, history = [], studentContext = null) {
+  const response = await fetch(`${API_BASE_URL}/chat/message`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      message,
+      history,
+      student_context: studentContext,
+    }),
+  });
+
+  if (!response.ok) {
+    throw new Error("Erreur lors de la communication avec l'assistant IA.");
+  }
+
+  return await response.json();
+}
+

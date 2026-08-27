@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect, useCallback, useMemo } from "react";
+import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import {
   Send,
   Plus,
@@ -12,7 +12,7 @@ import {
   LifeBuoy,
   RotateCcw,
 } from "lucide-react";
-import { evaluateOrientation, scanReleveNotes } from "./api/client";
+import { evaluateOrientation, scanReleveNotes, sendChatMessage } from "./api/client";
 
 
 const LOGO_SRC =
@@ -41,54 +41,7 @@ const CHIPS = [
   { icon: LifeBuoy, label: "Support technique" },
 ];
 
-const KB = [
-  {
-    keys: ["emploi du temps", "horaire", "planning", "cours"],
-    reply:
-      "Ton emploi du temps de la semaine est disponible dans l'espace « Scolarité ». Les cours du matin commencent à 7h30 et les séances de TP sont généralement placées l'après-midi. Veux-tu que je t'affiche le planning d'une filière précise ?",
-  },
-  {
-    keys: ["note", "résultat", "resultat", "moyenne", "bulletin"],
-    reply:
-      "Les résultats du dernier semestre sont publiés par le service de scolarité. En général, le relevé de notes détaillé sort environ deux semaines après la fin des examens. Dis-moi ton niveau et ta filière pour que je t'oriente vers le bon relevé.",
-  },
-  {
-    keys: ["biblioth", "livre", "document", "mémoire"],
-    reply:
-      "La bibliothèque de l'ISPM est ouverte du lundi au vendredi. Le catalogue en ligne permet de réserver un ouvrage avant de passer le récupérer. Cherches-tu un support de cours, un mémoire ou une référence technique ?",
-  },
-  {
-    keys: ["inscription", "inscrire", "réinscription", "reinscription"],
-    reply:
-      "Les inscriptions et réinscriptions se font au service de scolarité, dossier à l'appui (relevés, pièce d'identité, photos). Je peux te lister les pièces exactes à préparer si tu me précises si c'est une première inscription ou un renouvellement.",
-  },
-  {
-    keys: ["bourse", "financ", "frais", "paiement"],
-    reply:
-      "Pour les bourses et les échéances de paiement, le service financier communique un calendrier en début d'année académique. Veux-tu les modalités de paiement en plusieurs tranches ou les critères d'éligibilité à une bourse ?",
-  },
-  {
-    keys: ["aide", "support", "problème", "probleme", "bug", "connexion"],
-    reply:
-      "Je suis là pour ça. Décris-moi précisément le souci rencontré (accès à un service, un document, une plateforme) et je t'aiguille vers la bonne procédure ou le bon contact du support ISPM.",
-  },
-  {
-    keys: ["bonjour", "salut", "bonsoir", "coucou"],
-    reply:
-      "Bonjour ! Ravi de t'aider. Tu peux me parler de ton emploi du temps, de tes résultats, de la bibliothèque, d'une inscription ou de tout autre sujet lié à la vie à l'ISPM.",
-  },
-  {
-    keys: ["merci"],
-    reply: "Avec plaisir. Autre chose pour toi ?",
-  },
-];
 
-function getBotReply(text) {
-  const t = text.toLowerCase();
-  const hit = KB.find((entry) => entry.keys.some((k) => t.includes(k)));
-  if (hit) return hit.reply;
-  return "Je note ta question. Je peux t'aider sur l'emploi du temps, les résultats, la bibliothèque, les inscriptions ou le support technique — dis-m'en un peu plus et je creuse le sujet avec toi.";
-}
 
 function formatTime(date) {
   return date.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
@@ -221,6 +174,7 @@ export default function App() {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const [isTyping, setIsTyping] = useState(false);
+  const [studentContext, setStudentContext] = useState(null);
   const scrollRef = useRef(null);
   const inputRef = useRef(null);
   const fileInputRef = useRef(null);
@@ -241,7 +195,7 @@ export default function App() {
         setMessages((prev) => [...prev, {
           id: crypto.randomUUID(),
           role: "bot",
-          text: `❌ ${ocrResult.erreur || "Ce document n'est pas un relevé de notes scolaire."}`,
+          text: `Le document fourni n'a pas été reconnu comme un relevé de notes scolaire ou universitaire valide. ${ocrResult.erreur || ""}`,
           time: new Date(),
         }]);
         return;
@@ -294,13 +248,28 @@ export default function App() {
       const evalResult = await evaluateOrientation(profil);
       const top3 = evalResult.filieres.slice(0, 3);
 
-      
-      const summaryText = `✅ **Relevé de notes analysé avec succès par l'IA !**\n\n` +
-        `• **Établissement** : ${ocrResult.etablissement || "N/A"}\n` +
-        `• **Série** : ${ocrResult.serie || "N/A"} | **Mention** : ${ocrResult.mention || "N/A"}\n` +
-        `• **Moyenne pondérée ISPM** : ${evalResult.moyenne_ponderee}/20\n\n` +
-        `🎓 **Top 3 des filières recommandées :**\n` +
-        top3.map((f, i) => `${i + 1}. **${f.code_filiere}** (${f.nom_filiere}) - ${f.probabilite}% de pertinence\n   _${f.justification}_`).join("\n");
+      const contextData = {
+        etablissement: ocrResult.etablissement || "Non renseigné",
+        serie: ocrResult.serie || "N/A",
+        mention: ocrResult.mention || "N/A",
+        moyenne_ponderee: evalResult.moyenne_ponderee,
+        top_filieres: top3.map(f => `${f.code_filiere} (${f.nom_filiere}): ${f.probabilite}% - ${f.justification}`).join("; ")
+      };
+      setStudentContext(contextData);
+
+      const summaryText =
+        `RAPPORT D'ANALYSE D'ORIENTATION - ISPM\n\n` +
+        `1. SYNTHÈSE DU RELEVÉ DE NOTES\n` +
+        `- Établissement : ${ocrResult.etablissement || "Non renseigné"}\n` +
+        `- Série du Baccalauréat : ${ocrResult.serie || "N/A"}\n` +
+        `- Mention : ${ocrResult.mention || "N/A"}\n` +
+        `- Moyenne générale / pondérée ISPM : ${evalResult.moyenne_ponderee}/20\n\n` +
+        `2. RECOMMANDATIONS DES FILIÈRES (SYSTÈME EXPERT ISPM)\n` +
+        top3.map((f, i) =>
+          `${i + 1}. ${f.code_filiere} - ${f.nom_filiere}\n` +
+          `   - Indice de pertinence : ${f.probabilite}%\n` +
+          `   - Évaluation pédagogique : ${f.justification}`
+        ).join("\n\n");
 
       setMessages((prev) => [...prev, {
         id: crypto.randomUUID(),
@@ -313,7 +282,7 @@ export default function App() {
       setMessages((prev) => [...prev, {
         id: crypto.randomUUID(),
         role: "bot",
-        text: `❌ Erreur d'analyse : ${error.message || "Impossible de contacter le serveur backend."}`,
+        text: `Une erreur est survenue lors de l'analyse du document : ${error.message || "Serveur backend indisponible."}`,
         time: new Date(),
       }]);
     }
@@ -326,7 +295,7 @@ export default function App() {
     }
   }, [messages, isTyping]);
 
-  const sendMessage = useCallback((raw) => {
+  const sendMessage = useCallback(async (raw) => {
     const text = raw.trim();
     if (!text) return;
 
@@ -335,18 +304,32 @@ export default function App() {
     setInput("");
     setIsTyping(true);
 
-    const delay = 700 + Math.random() * 700;
-    setTimeout(() => {
+    try {
+      const historyPayload = messages.map((m) => ({
+        role: m.role === "user" ? "user" : "assistant",
+        content: m.text,
+      }));
+
+      const res = await sendChatMessage(text, historyPayload, studentContext);
       setIsTyping(false);
+
       const botMsg = {
         id: crypto.randomUUID(),
         role: "bot",
-        text: getBotReply(text),
+        text: res.response,
         time: new Date(),
       };
       setMessages((prev) => [...prev, botMsg]);
-    }, delay);
-  }, []);
+    } catch (error) {
+      setIsTyping(false);
+      setMessages((prev) => [...prev, {
+        id: crypto.randomUUID(),
+        role: "bot",
+        text: `Une erreur est survenue lors de la communication avec l'assistant : ${error.message || "Service backend indisponible."}`,
+        time: new Date(),
+      }]);
+    }
+  }, [messages, studentContext]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -356,6 +339,7 @@ export default function App() {
   const resetChat = () => {
     setMessages([]);
     setInput("");
+    setStudentContext(null);
     setIsTyping(false);
     inputRef.current?.focus();
   };
