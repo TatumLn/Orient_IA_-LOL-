@@ -447,6 +447,6 @@ Le Vite proxy redirige automatiquement les appels `/api/*` vers le backend `loca
 
 ## Vidéo de présentation
 
-[Voir la vidéo]
+[Voir la vidéo](https://drive.google.com/file/d/1EDVcta9ukRq-6czxssqzP_ov05oWGBGr/view?usp=sharing)
 
 **Projet OrientIA — Institut Supérieur Polytechnique de Madagascar (ISPM)**
