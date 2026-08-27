@@ -1,22 +1,42 @@
 from fastapi import APIRouter, HTTPException
-from app.domains.chat.schemas import ChatRequest, ChatResponse
-from app.domains.chat.service import ChatService
+from app.domains.rag.schemas import ChatMessage, ChatResponse
+from app.domains.rag.orchestrator import orchestrator
+from app.domains.rag.vectorstore import vector_store
+import traceback
 
 router = APIRouter()
-chat_service = ChatService()
+
+
+@router.on_event("startup")
+async def index_corpus():
+    try:
+        count = vector_store.index_corpus()
+        if count > 0:
+            print(f"[RAG] {count} nouvelles filières indexées dans ChromaDB.")
+        else:
+            print(f"[RAG] Corpus déjà indexé ({vector_store.count()} documents).")
+    except Exception as e:
+        print(f"[RAG] Erreur d'indexation : {e}")
+        traceback.print_exc()
+
 
 @router.post("/message", response_model=ChatResponse)
-async def send_chat_message(request: ChatRequest):
+async def send_message(msg: ChatMessage):
     """
-    Reçoit un message de l'étudiant, consulte le modèle Gemini 2.5 Flash avec le contexte ISPM,
-    et renvoie une réponse pédagogique, sobre et professionnelle en Malagasy ou en Français.
+    Envoie un message à l'assistant ORIENT'IA et retourne une réponse basée sur le RAG.
     """
     try:
-        response = chat_service.generate_response(
-            message=request.message,
-            history=request.history,
-            student_context=request.student_context
-        )
+        response = orchestrator.process(msg)
         return response
     except Exception as e:
-        raise HTTPException(status_code=500, detail=f"Erreur du service de chat : {str(e)}")
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=f"Erreur de l'assistant : {str(e)}")
+
+
+@router.get("/corpus/status")
+async def corpus_status():
+    """Retourne le statut du corpus RAG."""
+    return {
+        "total_chunks": vector_store.count(),
+        "status": "ok" if vector_store.count() > 0 else "empty",
+    }

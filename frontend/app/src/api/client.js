@@ -37,23 +37,27 @@ export async function scanReleveNotes(imageFile) {
 }
 
 /**
- * Envoie un message au service de chat Gemini (OrientIA)
+ * Envoie un message à l'assistant RAG ORIENT'IA
  */
-export async function sendChatMessage(message, history = [], studentContext = null) {
+export async function sendChatMessage(message, history = []) {
   const response = await fetch(`${API_BASE_URL}/chat/message`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      message,
-      history,
-      student_context: studentContext,
-    }),
+    body: JSON.stringify({ message, history }),
   });
 
   if (!response.ok) {
-    throw new Error("Erreur lors de la communication avec l'assistant IA.");
+    throw new Error("Erreur lors de la communication avec l'assistant.");
   }
 
   return await response.json();
 }
 
+/**
+ * Vérifie le statut du corpus RAG
+ */
+export async function getCorpusStatus() {
+  const response = await fetch(`${API_BASE_URL}/chat/corpus/status`);
+  if (!response.ok) throw new Error("Erreur de statut corpus.");
+  return await response.json();
+}

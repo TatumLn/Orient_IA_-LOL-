@@ -1,13 +1,564 @@
-{
-  "id": "ISAIA",
-  "mention": "Informatique",
-  "parcours": "Intelligence Artificielle",
-  "niveau": "Master",
-  "diplome": "Master en Intelligence Artificielle",
-  "matieres_principales": ["Machine Learning", "NLP", "Vision par ordinateur", "Mathématiques appliquées"],
-  "competences_developpees": ["modélisation statistique", "programmation Python", "déploiement de modèles"],
-  "prerequis": ["Licence en informatique ou équivalent", "bases en mathématiques"],
-  "debouches": ["Data Scientist", "Ingénieur ML", "Chercheur en IA"],
-  "passerelles": ["ISGSI", "IGGLIA"],
-  "source_ids": ["src_001", "src_004"]
-}
+[
+  {
+    "id": "IGGLIA",
+    "type": "filiere",
+    "titre": "Informatique de Gestion, Génie Logiciel et Intelligence Artificielle",
+    "mention": "Informatique et Télécommunications",
+    "domaine": "Technique",
+    "description": "Filière axée sur la formation d'Ingénieurs et de Techniciens Supérieurs capables de maîtriser toutes les techniques informatiques relatives à la gestion des entreprises, au développement logiciel et aux applications modernes d'intelligence artificielle.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["C", "S", "D", "OSE", "TECHNIQUE"],
+    "matieres_cles": ["Mathématiques", "Informatique/Algorithmique", "Anglais", "Logique"],
+    "seuil_min": 11.0,
+    "competences_developpees": [
+      "Programmation (Python, Java, C++)",
+      "Développement web et mobile",
+      "Conception de bases de données",
+      "Génie logiciel et méthodologies Agile",
+      "Intelligence artificielle et Machine Learning",
+      "Gestion de projets informatiques"
+    ],
+    "prerequis": [
+      "Série BAC C, D, S, OSE ou TECHNIQUE",
+      "Avoir suivi les cours de mathématiques et informatique au lycée",
+      "Connaissances de base en algorithmique (recommandé)"
+    ],
+    "debouches_professionnels": [
+      "Développeur Web/Mobile",
+      "Ingénieur Génie Logiciel",
+      "Consultant en Intelligence Artificielle",
+      "Administrateur de Base de Données",
+      "Chef de projet informatique",
+      "Data Engineer"
+    ],
+    "passerelles": ["ESIIA", "IMTICIA", "ISAIA"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "ESIIA",
+    "type": "filiere",
+    "titre": "Électronique, Système Informatique et Intelligence Artificielle",
+    "mention": "Informatique et Télécommunications",
+    "domaine": "Technique",
+    "description": "Formation d'Ingénieurs et Techniciens Supérieurs maîtrisant l'électronique, la structure des ordinateurs, les systèmes embarqués, les réseaux de télécommunication et l'intelligence artificielle appliquée à l'électronique.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["C", "S", "TECHNIQUE"],
+    "matieres_cles": ["Physique-Chimie", "Mathématiques", "Informatique", "Électronique"],
+    "seuil_min": 11.0,
+    "competences_developpees": [
+      "Électronique analogique et numérique",
+      "Systèmes embarqués et microcontrôleurs",
+      "Réseaux et télécommunications",
+      "Traitement du signal",
+      "Intelligence artificielle embarquée",
+      "IoT (Internet of Things)"
+    ],
+    "prerequis": [
+      "Série BAC C, S ou TECHNIQUE (électronique/électrotechnique)",
+      "Bon niveau en physique-chimie",
+      "Intérêt pour le matériel informatique (hardware)"
+    ],
+    "debouches_professionnels": [
+      "Ingénieur Électronique",
+      "Administrateur Réseaux & Télécoms",
+      "Ingénieur Systèmes Embarqués",
+      "Spécialiste IoT",
+      "Technicien de maintenance informatique"
+    ],
+    "passerelles": ["IGGLIA", "EMII"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "IMTICIA",
+    "type": "filiere",
+    "titre": "Informatique Multimédia, Technologie de L'information et de la Communication et Intelligence Artificielle",
+    "mention": "Informatique et Télécommunications",
+    "domaine": "Technique / Multimédia",
+    "description": "Filière dont la finalité est la formation des étudiants dans l'informatique multimédia, les réseaux télécoms, la création numérique, le web interactif et les nouvelles technologies d'IA.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["C", "D", "S", "OSE", "TECHNIQUE"],
+    "matieres_cles": ["Informatique", "Mathématiques", "Design/Arts visuels", "Anglais"],
+    "seuil_min": 10.5,
+    "competences_developpees": [
+      "Développement web et applications interactives",
+      "Design UI/UX et interfaces multimédias",
+      "Création de contenus numériques (vidéo, audio, 3D)",
+      "Réseaux télécoms et TIC",
+      "Intelligence artificielle pour le multimédia",
+      "Gestion de projets numériques"
+    ],
+    "prerequis": [
+      "Série BAC C, D, S, OSE ou TECHNIQUE",
+      "Sensibilité artistique et créative (recommandé)",
+      "Connaissances de base en informatique"
+    ],
+    "debouches_professionnels": [
+      "Développeur Multimédia / Web",
+      "Designer UI/UX",
+      "Ingénieur Télécom & TIC",
+      "Spécialiste Média Numérique",
+      "Créateur de contenus interactifs"
+    ],
+    "passerelles": ["IGGLIA", "ESIIA", "ISAIA"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "ISAIA",
+    "type": "filiere",
+    "titre": "Informatique, Statistique Appliquée et Intelligence Artificielle",
+    "mention": "Informatique et Télécommunications",
+    "domaine": "Technique / Data Science",
+    "description": "Cursus focalisé sur l'application des méthodes statistiques et informatiques avancées dans divers domaines de l'économie, de la banque et de la data science.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["C", "D", "S", "OSE"],
+    "matieres_cles": ["Mathématiques", "Statistiques", "Informatique", "Économie"],
+    "seuil_min": 12.0,
+    "competences_developpees": [
+      "Analyse de données et statistiques avancées",
+      "Programmation Python/R pour la data science",
+      "Machine Learning et Deep Learning",
+      "Visualisation de données",
+      "Modélisation prédictive",
+      "Big Data et bases de données massives"
+    ],
+    "prerequis": [
+      "Série BAC C, D, S ou OSE",
+      "Excellent niveau en mathématiques",
+      "Intérêt pour l'analyse quantitative"
+    ],
+    "debouches_professionnels": [
+      "Data Scientist / Data Analyst",
+      "Ingénieur en Statistique Appliquée",
+      "Actuaire",
+      "Analyste Quantitatif (Banques/Assurances)",
+      "Spécialiste Big Data"
+    ],
+    "passerelles": ["IGGLIA", "IMTICIA"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "EMII",
+    "type": "filiere",
+    "titre": "Électro-Mécanique et Informatique Industrielle",
+    "mention": "Génie Industriel",
+    "domaine": "Industriel",
+    "description": "Formation de jeunes capables de maîtriser l'électromécanique, les systèmes automatisés, l'informatique industrielle et la robotique pour le développement industriel.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["C", "S", "TECHNIQUE"],
+    "matieres_cles": ["Physique-Chimie", "Mathématiques", "Mécanique", "Électricité"],
+    "seuil_min": 11.0,
+    "competences_developpees": [
+      "Électromécanique industrielle",
+      "Automatisme et systèmes automatisés",
+      "Robotique industrielle",
+      "Informatique industrielle (SCADA, PLC)",
+      "Maintenance industrielle",
+      "Gestion de la production"
+    ],
+    "prerequis": [
+      "Série BAC C, S ou TECHNIQUE (mécanique/électrotechnique)",
+      "Bon niveau en physique-chimie",
+      "Intérêt pour les machines et l'industrie"
+    ],
+    "debouches_professionnels": [
+      "Ingénieur Électromécanique",
+      "Responsable de Maintenance Industrielle",
+      "Ingénieur en Automatisme & Robotique",
+      "Chef de Projet Industriel",
+      "Technicien de production"
+    ],
+    "passerelles": ["ESIIA", "GCA", "ICMP"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "ICMP",
+    "type": "filiere",
+    "titre": "Industries Chimiques, Minières et Pétrolières",
+    "mention": "Génie Industriel",
+    "domaine": "Industriel / Chimie",
+    "description": "Filière dédiée à l'apprentissage et la maîtrise des procédés d'extraction, de transformation et de raffinage dans les secteurs de la chimie, des mines et du pétrole.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["C", "D", "S"],
+    "matieres_cles": ["Chimie", "Physique", "Géologie", "Mathématiques"],
+    "seuil_min": 11.5,
+    "competences_developpees": [
+      "Procédés chimiques industriels",
+      "Géologie et exploration minière",
+      "Techniques d'extraction et de raffinage",
+      "Sécurité industrielle",
+      "Analyse et contrôle qualité",
+      "Gestion environnementale industrielle"
+    ],
+    "prerequis": [
+      "Série BAC C, D ou S",
+      "Excellente connaissance en chimie",
+      "Intérêt pour les ressources naturelles"
+    ],
+    "debouches_professionnels": [
+      "Ingénieur Procédés Chimiques",
+      "Ingénieur Minier",
+      "Ingénieur Pétrolier",
+      "Responsable Qualité & Sécurité Industrielle",
+      "Géologue d'exploitation"
+    ],
+    "passerelles": ["EMII", "IAA", "PIP"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "GCA",
+    "type": "filiere",
+    "titre": "Génie Civil et Architecture",
+    "mention": "Génie Civil et Architecture",
+    "domaine": "Technique / Construction",
+    "description": "Formation de jeunes capables de concevoir, dimensionner et diriger des travaux d'infrastructure, de bâtiments, d'ouvrages d'art et d'aménagement urbain et rural.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["C", "D", "S", "TECHNIQUE"],
+    "matieres_cles": ["Mathématiques", "Physique", "Dessin Technique", "Géométrie"],
+    "seuil_min": 11.0,
+    "competences_developpees": [
+      "Calcul de structures",
+      "Conception et dessin architectural (AutoCAD, Revit)",
+      "Conduite de travaux",
+      "Géotechnique et fondations",
+      "Matériaux de construction",
+      "Gestion de projets BTP"
+    ],
+    "prerequis": [
+      "Série BAC C, D, S ou TECHNIQUE (génie civil)",
+      "Bon niveau en mathématiques et physique",
+      "Sens du dessin technique (recommandé)"
+    ],
+    "debouches_professionnels": [
+      "Ingénieur Génie Civil",
+      "Architecte / Projeteur",
+      "Conducteur de Travaux",
+      "Expert en BTP",
+      "Urbaniste",
+      "Chef de chantier"
+    ],
+    "passerelles": ["EMII"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "CAA",
+    "type": "filiere",
+    "titre": "Commerce et Administration des Affaires",
+    "mention": "Droit et Techniques des Affaires",
+    "domaine": "Tertiaire",
+    "description": "Formation basée sur le marketing, les techniques commerciales, l'organisation et le management moderne des entreprises dans un contexte mondialisé.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["A1", "A2", "L", "C", "D", "G", "OSE"],
+    "matieres_cles": ["Économie", "Gestion", "Marketing", "Français/Anglais", "Communication"],
+    "seuil_min": 10.0,
+    "competences_developpees": [
+      "Marketing et communication",
+      "Techniques de vente et négociation",
+      "Gestion commerciale",
+      "Management d'équipe",
+      "Commerce international",
+      "Marketing digital"
+    ],
+    "prerequis": [
+      "Série BAC A1, A2, L, C, D, G ou OSE",
+      "Bonnes capacités de communication",
+      "Intérêt pour le commerce et l'entreprise"
+    ],
+    "debouches_professionnels": [
+      "Responsable Marketing / Commercial",
+      "Manager des Ventes",
+      "Chef de Produit",
+      "Consultant en Stratégie d'Entreprise",
+      "Entrepreneur"
+    ],
+    "passerelles": ["EMP", "FIC", "DTJA", "TEE", "TEH"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "EMP",
+    "type": "filiere",
+    "titre": "Économie et Management de Projet",
+    "mention": "Droit et Techniques des Affaires",
+    "domaine": "Tertiaire",
+    "description": "Filière formant des économistes et des managers capables de réaliser des analyses économiques rigoureuses et de monter, gérer et évaluer des projets publics ou privés.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["C", "D", "A1", "A2", "L", "OSE", "G"],
+    "matieres_cles": ["Économie", "Mathématiques financières", "Gestion de projets", "Sociologie"],
+    "seuil_min": 10.5,
+    "competences_developpees": [
+      "Analyse économique et financière",
+      "Gestion de projets (cycle en V, méthodes agiles)",
+      "Planification stratégique",
+      "Évaluation d'impact",
+      "Montage de dossiers de financement",
+      "Gestion d'équipe"
+    ],
+    "prerequis": [
+      "Série BAC C, D, A1, A2, L, OSE ou G",
+      "Intérêt pour l'économie et la gestion",
+      "Esprit d'analyse"
+    ],
+    "debouches_professionnels": [
+      "Chef de Projet (ONG / Entreprises)",
+      "Analyste Économique",
+      "Consultant en Développement",
+      "Responsable Planification",
+      "Gestionnaire de projets sociaux"
+    ],
+    "passerelles": ["CAA", "FIC", "DTJA"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "FIC",
+    "type": "filiere",
+    "titre": "Finances et Comptabilité",
+    "mention": "Droit et Techniques des Affaires",
+    "domaine": "Tertiaire",
+    "description": "Objectif de former des spécialistes dans les différentes techniques quantitatives de la gestion financière, de la comptabilité analytique, de l'audit et du contrôle de gestion.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["C", "D", "G", "OSE", "A1", "A2", "L"],
+    "matieres_cles": ["Comptabilité", "Mathématiques financières", "Fiscalité", "Gestion"],
+    "seuil_min": 10.0,
+    "competences_developpees": [
+      "Comptabilité générale et analytique",
+      "Gestion financière et trésorerie",
+      "Audit et contrôle de gestion",
+      "Fiscalité nationale et internationale",
+      "Logiciels comptables (Sage, SAP)",
+      "Analyse financière"
+    ],
+    "prerequis": [
+      "Série BAC C, D, G, OSE, A1, A2 ou L",
+      "Rigueur et précision",
+      "Aisance avec les chiffres"
+    ],
+    "debouches_professionnels": [
+      "Comptable / Chef Comptable",
+      "Auditeur Financier",
+      "Contrôleur de Gestion",
+      "Directeur Financier (CFO)",
+      "Expert-comptable"
+    ],
+    "passerelles": ["CAA", "EMP", "DTJA"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "DTJA",
+    "type": "filiere",
+    "titre": "Droit et Techniques Juridiques des Affaires",
+    "mention": "Droit et Techniques des Affaires",
+    "domaine": "Tertiaire / Droit",
+    "description": "Formation de juristes d'affaires maîtrisant les techniques juridiques nationales et internationales, enrichie par la maîtrise des outils informatiques.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["A1", "A2", "L", "C", "D", "OSE"],
+    "matieres_cles": ["Droit", "Français", "Anglais", "Culture générale", "Rédaction"],
+    "seuil_min": 10.0,
+    "competences_developpees": [
+      "Droit des affaires et droit commercial",
+      "Rédaction juridique de contrats",
+      "Contentieux et arbitrage",
+      "Droit du travail",
+      "Droit international",
+      "Outils juridiques informatiques"
+    ],
+    "prerequis": [
+      "Série BAC A1, A2, L, C, D ou OSE",
+      "Bonnes capacités rédactionnelles",
+      "Esprit d'analyse et de synthèse"
+    ],
+    "debouches_professionnels": [
+      "Juriste d'Entreprise",
+      "Conseiller Juridique",
+      "Spécialiste Contentieux & Contrats",
+      "Consultant en Droit des Affaires",
+      "Notaire"
+    ],
+    "passerelles": ["CAA", "EMP", "FIC"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "IAA",
+    "type": "filiere",
+    "titre": "Industrie Agroalimentaire",
+    "mention": "Biotechnologie et Agronomie",
+    "domaine": "Biologie",
+    "description": "Formation de cadres de qualité pour la transformation, la conservation, la sécurité sanitaire et la création de produits agroalimentaires.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["D", "C", "S"],
+    "matieres_cles": ["SVT (Biologie)", "Chimie", "Physique", "Microbiologie"],
+    "seuil_min": 11.0,
+    "competences_developpees": [
+      "Technologies agroalimentaires",
+      "Microbiologie alimentaire",
+      "Sécurité et qualité des aliments (HACCP)",
+      "Chimie alimentaire",
+      "Conservation et transformation",
+      "Normes et réglementation alimentaire"
+    ],
+    "prerequis": [
+      "Série BAC D, C ou S",
+      "Bonnes connaissances en biologie et chimie",
+      "Intérêt pour les sciences alimentaires"
+    ],
+    "debouches_professionnels": [
+      "Ingénieur Agroalimentaire",
+      "Responsable Qualité & Sécurité Alimentaire",
+      "Chef de Production Alimentaire",
+      "Chercheur en R&D Alimentaire",
+      "Contrôleur sanitaire"
+    ],
+    "passerelles": ["AEE", "PIP"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "AEE",
+    "type": "filiere",
+    "titre": "Agriculture et Élevage",
+    "mention": "Biotechnologie et Agronomie",
+    "domaine": "Biologie / Agri-business",
+    "description": "Formation axée sur l'application des technologies modernes au monde rural, le développement agricole durable, la zootechnie et l'agri-business.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["D", "C", "S"],
+    "matieres_cles": ["SVT (Botanique & Zoologie)", "Écologie", "Chimie", "Gestion Agricole"],
+    "seuil_min": 10.5,
+    "competences_developpees": [
+      "Agronomie tropicale",
+      "Zootechnie et élevage",
+      "Gestion des exploitations agricoles",
+      "Développement rural durable",
+      "Agri-business et commercialisation",
+      "Gestion des ressources en eau"
+    ],
+    "prerequis": [
+      "Série BAC D, C, S ou Agricole",
+      "Intérêt pour le monde rural et l'agriculture",
+      "Connaissances de base en biologie"
+    ],
+    "debouches_professionnels": [
+      "Ingénieur Agronome",
+      "Conseiller Agricole",
+      "Promoteur Agri-business",
+      "Chef d'Exploitation Agricole/Élevage",
+      "Spécialiste développement rural"
+    ],
+    "passerelles": ["IAA", "PIP", "TEE"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "PIP",
+    "type": "filiere",
+    "titre": "Pharmacologie et Industries Pharmaceutiques",
+    "mention": "Biotechnologie et Agronomie",
+    "domaine": "Biologie / Pharmacie",
+    "description": "Filière valorisant les propriétés thérapeutiques des plantes médicinales endémiques de Madagascar par une approche scientifique et la formulation pharmacologique.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["D", "C", "S"],
+    "matieres_cles": ["Chimie Organique", "SVT / Biologie Végétale", "Biochimie", "Physique"],
+    "seuil_min": 12.0,
+    "competences_developpees": [
+      "Pharmacognosie et plantes médicinales",
+      "Chimie pharmaceutique",
+      "Formulation galénique",
+      "Contrôle qualité des médicaments",
+      "Recherche en phyto-médicaments",
+      "Réglementation pharmaceutique"
+    ],
+    "prerequis": [
+      "Série BAC D, C ou S",
+      "Excellentes connaissances en chimie et biologie",
+      "Intérêt pour la recherche pharmaceutique"
+    ],
+    "debouches_professionnels": [
+      "Ingénieur Pharmacologue",
+      "Responsable Labo Pharmaceutique",
+      "Chercheur en Phyto-médicaments",
+      "Contrôleur de Qualité Médicamenteuse",
+      "Pharmacien d'officine"
+    ],
+    "passerelles": ["IAA", "AEE"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "TEE",
+    "type": "filiere",
+    "titre": "Tourisme et Environnement",
+    "mention": "Tourisme",
+    "domaine": "Tourisme / Environnement",
+    "description": "Formation sensibilisant et enseignant la richesse de la biodiversité malagasy et de la culture pour former des professionnels de l'écotourisme et du développement durable.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["A1", "A2", "L", "D", "C", "OSE"],
+    "matieres_cles": ["SVT / Écologie", "Géographie/Histoire", "Français", "Anglais", "Communication"],
+    "seuil_min": 10.0,
+    "competences_developpees": [
+      "Gestion du tourisme durable",
+      "Écologie et biodiversité",
+      "Communication et accueil touristique",
+      "Guide touristique et patrimoine",
+      "Gestion de réserves naturelles",
+      "Événementiel touristique"
+    ],
+    "prerequis": [
+      "Série BAC A1, A2, L, D, C ou OSE",
+      "Bonnes capacités linguistiques (français, anglais)",
+      "Intérêt pour la nature et l'environnement"
+    ],
+    "debouches_professionnels": [
+      "Guide Écotouristique",
+      "Gestionnaire de Réserves / Parcs",
+      "Chef de Projet Écotourisme",
+      "Consultant Environnement & Tourisme",
+      "Animateur culturel"
+    ],
+    "passerelles": ["TEH", "AEE", "CAA"],
+    "sources": ["src_001"]
+  },
+  {
+    "id": "TEH",
+    "type": "filiere",
+    "titre": "Tourisme et Hôtellerie",
+    "mention": "Tourisme",
+    "domaine": "Tourisme / Hôtellerie",
+    "description": "Formation de professionnels capables de maîtriser l'organisation touristique, le management hôtelier, le guidage et l'art culinaire national et international.",
+    "niveaux": ["L1", "L2", "L3", "M1", "M2"],
+    "diplomes": ["Licence", "Master"],
+    "series_bac_autorisees": ["A1", "A2", "L", "G", "D", "OSE"],
+    "matieres_cles": ["Langues Vivantes", "Communication", "Gestion Hôtelière", "Histoire/Géographie"],
+    "seuil_min": 10.0,
+    "competences_developpees": [
+      "Management hôtelier",
+      "Accueil et réception",
+      "Art culinaire et restauration",
+      "Organisation d'événements (MICE)",
+      "Langues étrangères",
+      "Gestion financière hôtelière"
+    ],
+    "prerequis": [
+      "Série BAC A1, A2, L, G, D ou OSE",
+      "Sens de l'accueil et du service",
+      "Maîtrise des langues étrangères"
+    ],
+    "debouches_professionnels": [
+      "Manager d'Hôtel / Resort",
+      "Directeur de Restauration",
+      "Organisateur d'Événements (MICE)",
+      "Agent de Voyages / Tour Opérateur",
+      "Entrepreneur dans le tourisme"
+    ],
+    "passerelles": ["TEE", "CAA", "EMP"],
+    "sources": ["src_001"]
+  }
+]
