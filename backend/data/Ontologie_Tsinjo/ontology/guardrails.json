@@ -1,0 +1,32 @@
+{
+  "$id": "https://orientia.mg/ontology/guardrails.json",
+  "title": "Guardrails Orient'IA",
+  "description": "Poids de scoring et regles de garde-fou pour l'agent d'orientation. Fichier de configuration (donnees), pas un schema.",
+
+  "poids": {
+    "score_prerequis": 0.25,
+    "score_notes": 0.20,
+    "score_interets": 0.20,
+    "score_competences": 0.15,
+    "score_debouches": 0.20
+  },
+
+  "seuils": {
+    "score_prerequis_min": 0.5,
+    "score_global_min": 0.3,
+    "max_recommandations": 5
+  },
+
+  "regles": [
+    { "id": "G1", "description": "Rejeter tout parcours avec score_prerequis < seuils.score_prerequis_min.", "bloquant": true },
+    { "id": "G2", "description": "Chaque recommandation doit avoir une justification non vide (>= 20 caracteres).", "bloquant": true },
+    { "id": "G3", "description": "Ne recommander que des parcours dont le niveau est >= niveau_actuel de l'etudiant (progression).", "bloquant": true },
+    { "id": "G4", "description": "Maximum seuils.max_recommandations parcours, tries par score_global decroissant.", "bloquant": true },
+    { "id": "G5", "description": "Si score_global < seuils.score_global_min pour tous, renvoyer 'aucune filiere adaptee' + conseil.", "bloquant": false },
+    { "id": "G6", "description": "Citer au moins une source_id par recommandation.", "bloquant": true }
+  ],
+
+  "niveaux": {
+    "ordre": ["L1", "L2", "L3", "M1", "M2"]
+  }
+}

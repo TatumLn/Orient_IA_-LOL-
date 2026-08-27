@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://orientia.mg/ontology/schemas/competence.schema.json",
+  "title": "Competence",
+  "description": "Competence ou savoir-faire developpe ou requis.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "nom"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^comp_\\w+$",
+      "description": "Identifiant unique de la competence."
+    },
+    "nom": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nom de la competence (ex: programmation Python)."
+    },
+    "categorie": {
+      "type": "string",
+      "enum": ["technique", "methodologique", "transversale", "relationnelle"],
+      "description": "Famille de competence."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "scrape_id": "raw_0007",
+  "url": "https://ispm-madagascar.mg/formations/ia",
+  "date_scraped": "2026-08-26T14:32:00",
+  "html_hash": "a1b2c3d4",
+  "title_extracted": "Master IA - ISPM",
+  "raw_text": "Le parcours Intelligence Artificielle forme des étudiants...",
+  "raw_tables": [
+    {"headers": ["Semestre", "Matière", "Volume horaire"], "rows": [["S1", "Machine Learning", "40h"]]}
+  ],
+  "links_found": ["https://ispm-madagascar.mg/admissions", "..."],
+  "status": "success",
+  "http_status": 200
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://orientia.mg/ontology/schemas/source.schema.json",
+  "title": "Source",
+  "description": "Source documentaire ou provenance de donnees pedagogiques.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "titre", "origine", "statut"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^src_\\d+$",
+      "description": "Identifiant unique de la source."
+    },
+    "titre": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Titre du document source."
+    },
+    "origine": {
+      "type": "string",
+      "minLength": 1,
+      "description": "URL ou institution d'origine."
+    },
+    "date_consultation": {
+      "type": "string",
+      "format": "date",
+      "description": "Date de consultation de la source."
+    },
+    "statut": {
+      "type": "string",
+      "enum": ["officiel", "non-officiel", "a-verifier"],
+      "description": "Niveau de confiance de la source."
+    },
+    "donnees_extraites": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Champs extraits de cette source."
+    },
+    "limites": {
+      "type": "string",
+      "description": "Limites connues de la source."
+    }
+  }
+}

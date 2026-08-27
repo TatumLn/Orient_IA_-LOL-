@@ -1,0 +1,9 @@
+{
+  "id": "src_001",
+  "titre": "Maquette pédagogique Master IA - ISPM",
+  "origine": "https://ispm-madagascar.mg/formations/ia",
+  "date_consultation": "2026-08-26",
+  "statut": "officiel",
+  "donnees_extraites": ["matières", "prérequis", "débouchés"],
+  "limites": "brochure datée de 2024, débouchés possiblement non actualisés"
+}

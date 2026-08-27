@@ -1,0 +1,13 @@
+{
+  "id": "ISAIA",
+  "mention": "Informatique",
+  "parcours": "Intelligence Artificielle",
+  "niveau": "Master",
+  "diplome": "Master en Intelligence Artificielle",
+  "matieres_principales": ["Machine Learning", "NLP", "Vision par ordinateur", "Mathématiques appliquées"],
+  "competences_developpees": ["modélisation statistique", "programmation Python", "déploiement de modèles"],
+  "prerequis": ["Licence en informatique ou équivalent", "bases en mathématiques"],
+  "debouches": ["Data Scientist", "Ingénieur ML", "Chercheur en IA"],
+  "passerelles": ["ISGSI", "IGGLIA"],
+  "source_ids": ["src_001", "src_004"]
+}

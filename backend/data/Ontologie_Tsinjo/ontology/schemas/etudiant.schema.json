@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://orientia.mg/ontology/schemas/etudiant.schema.json",
+  "title": "Etudiant",
+  "description": "Profil d'un etudiant utilise comme entree pour l'orientation. Valide les donnees utilisateur.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "matieres_preferees",
+    "resultats_scolaires",
+    "competences_declarees",
+    "centres_interet",
+    "preferences_professionnelles"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^profil_\\d+$",
+      "description": "Identifiant unique de l'etudiant (ex: profil_00042)."
+    },
+    "niveau_actuel": {
+      "type": "string",
+      "enum": ["L1", "L2", "L3", "M1", "M2"],
+      "description": "Niveau scolaire actuel de l'etudiant. Requis pour le guardrail G3 (progression)."
+    },
+    "matieres_preferees": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "description": "Matieres que l'etudiant prefere."
+    },
+    "resultats_scolaires": {
+      "type": "object",
+      "description": "Notes obtenues par matiere (echelle 0-20).",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 20
+      },
+      "minProperties": 1
+    },
+    "competences_declarees": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "description": "Competences autodeclarees par l'etudiant."
+    },
+    "centres_interet": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "description": "Centres d'interet personnels."
+    },
+    "projets_realises": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Projets scolaires ou personnels realises."
+    },
+    "preferences_professionnelles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "description": "Types de metiers ou orientations souhaitees."
+    },
+    "environnement_travail_souhaite": {
+      "type": "string",
+      "description": "Environnement de travail desire (ex: bureau / R&D)."
+    },
+    "parcours_recommande": {
+      "type": "string",
+      "description": "Parcours precedentement recommande (optionnel, pour retroaction)."
+    },
+    "source": {
+      "type": "string",
+      "description": "Origine des donnees du profil (ex: 'synthetique', 'reel')."
+    },
+    "origine": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["etudiant", "alumni", "synthetique", "autre"]
+        },
+        "satisfaction_apres_coup": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Satisfaction apres avoir suivi le parcours recommande (0-5)."
+        }
+      }
+    }
+  }
+}
